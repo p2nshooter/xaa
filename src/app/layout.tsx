@@ -59,15 +59,20 @@ export default async function RootLayout({ children }: { children: React.ReactNo
       <head>
         {/* Catches the browser's install offer before React starts (lib/pwa-early.ts). */}
         <script dangerouslySetInnerHTML={{ __html: PWA_EARLY }} />
-        {/* One google-adsense-account meta tag per authorised account (src/lib/adsense.ts); one loader, the primary. */}
+        {/* One google-adsense-account meta tag per authorised account (src/lib/adsense.ts); and one code snippet per account below. */}
         {AD_ACCOUNTS.map((account) => (
           <meta key={account} name="google-adsense-account" content={account} />
         ))}
-        <script
-          async
-          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${SITE.adClient}`}
-          crossOrigin="anonymous"
-        />
+        {/* One AdSense code snippet per account, the primary first (owner, 27 Nov 2026: "check box nya bergeser ke cuplikan
+            adsense … bikinin cuplikanya manual"), so every account can verify the site by the code-snippet method. */}
+        {AD_ACCOUNTS.map((account) => (
+          <script
+            key={`ads-${account}`}
+            async
+            src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${account}`}
+            crossOrigin="anonymous"
+          />
+        ))}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
