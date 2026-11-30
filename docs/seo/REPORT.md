@@ -1,49 +1,49 @@
 # SEO audit — all domains
 
-Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Actions). ✅ done · ❌ not done · ⚠️ partly done · 📝 manual work for a person · — not applicable.
+Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Actions). ✅ done · ❌ not done · ⚠️ partly done · 📝 manual work for a person · — not applicable.
 
 | Domain | Score | ✅ | ❌ | ⚠️ | 📝 | Repo |
 |---|---|---|---|---|---|---|
-| [xaa.es](https://xaa.es) | 94% | 65 | 1 | 7 | 9 | p2nshooter/xaa |
-| [axto.io](https://axto.io) | 84% | 55 | 6 | 12 | 9 | p2nshooter/guardian-ai |
-| [axto.dev](https://axto.dev) | 87% | 59 | 6 | 6 | 10 | p2nshooter/axtodev |
-| [axto.us](https://axto.us) | 95% | 65 | 1 | 5 | 10 | p2nshooter/axto.us |
-| [ulyah.com](https://ulyah.com) | 90% | 62 | 4 | 6 | 10 | p2nshooter/ulyah.com |
-| [xad.es](https://xad.es) | 90% | 59 | 2 | 11 | 10 | p2nshooter/ulyah.com |
+| [xaa.es](https://xaa.es) | 92% | 65 | 3 | 5 | 9 | p2nshooter/xaa |
+| [axto.io](https://axto.io) | 86% | 58 | 5 | 10 | 9 | p2nshooter/guardian-ai |
+| [axto.dev](https://axto.dev) | 86% | 58 | 7 | 6 | 10 | p2nshooter/axtodev |
+| [axto.us](https://axto.us) | 94% | 65 | 2 | 4 | 10 | p2nshooter/axto.us |
+| [ulyah.com](https://ulyah.com) | 91% | 61 | 2 | 9 | 10 | p2nshooter/ulyah.com |
+| [xad.es](https://xad.es) | 89% | 58 | 2 | 12 | 10 | p2nshooter/ulyah.com |
 | [jai.lat](https://jai.lat) | 87% | 56 | 6 | 5 | 11 | p2nshooter/Jai |
 | [lie.skin](https://lie.skin) | 87% | 56 | 6 | 5 | 11 | p2nshooter/Lie |
-| [oldco.in](https://oldco.in) | 87% | 56 | 6 | 5 | 11 | p2nshooter/oldco.in |
-| [profity.in](https://profity.in) | 87% | 55 | 6 | 6 | 11 | p2nshooter/profity.in |
+| [oldco.in](https://oldco.in) | 87% | 55 | 6 | 6 | 11 | p2nshooter/oldco.in |
+| [profity.in](https://profity.in) | 87% | 56 | 6 | 5 | 11 | p2nshooter/profity.in |
 | [1fr.fr](https://1fr.fr) | 88% | 56 | 4 | 8 | 11 | p2nshooter/ulyah.com |
-| [tilawa.de](https://tilawa.de) | 88% | 56 | 4 | 8 | 11 | p2nshooter/ulyah.com |
-| [byodd.de](https://byodd.de) | 93% | 61 | 4 | 2 | 11 | p2nshooter/ulyah.com |
-| [byoxy.de](https://byoxy.de) | 93% | 61 | 4 | 2 | 11 | p2nshooter/ulyah.com |
-| [byoy.de](https://byoy.de) | 93% | 61 | 4 | 2 | 11 | p2nshooter/ulyah.com |
-| [nexvilo.de](https://nexvilo.de) | 93% | 61 | 4 | 2 | 11 | p2nshooter/ulyah.com |
-| [qarf.de](https://qarf.de) | 93% | 61 | 4 | 2 | 11 | p2nshooter/ulyah.com |
-| [qulen.de](https://qulen.de) | 93% | 61 | 4 | 2 | 11 | p2nshooter/ulyah.com |
-| [qurm.de](https://qurm.de) | 93% | 61 | 4 | 2 | 11 | p2nshooter/ulyah.com |
-| [rubiy.de](https://rubiy.de) | 93% | 61 | 4 | 2 | 11 | p2nshooter/ulyah.com |
-| [velnixo.de](https://velnixo.de) | 93% | 61 | 4 | 2 | 11 | p2nshooter/ulyah.com |
-| [zavik.de](https://zavik.de) | 93% | 61 | 4 | 2 | 11 | p2nshooter/ulyah.com |
-| [zevok.de](https://zevok.de) | 93% | 61 | 4 | 2 | 11 | p2nshooter/ulyah.com |
-| [zoevian.de](https://zoevian.de) | 93% | 61 | 4 | 2 | 11 | p2nshooter/ulyah.com |
-| [zolun.de](https://zolun.de) | 93% | 61 | 4 | 2 | 11 | p2nshooter/ulyah.com |
-| [zufiq.de](https://zufiq.de) | 93% | 61 | 4 | 2 | 11 | p2nshooter/ulyah.com |
-| [zuvik.de](https://zuvik.de) | 93% | 61 | 4 | 2 | 11 | p2nshooter/ulyah.com |
+| [tilawa.de](https://tilawa.de) | 88% | 55 | 4 | 9 | 11 | p2nshooter/ulyah.com |
+| [byodd.de](https://byodd.de) | 93% | 62 | 4 | 2 | 10 | p2nshooter/ulyah.com |
+| [byoxy.de](https://byoxy.de) | 93% | 62 | 4 | 2 | 10 | p2nshooter/ulyah.com |
+| [byoy.de](https://byoy.de) | 93% | 62 | 4 | 2 | 10 | p2nshooter/ulyah.com |
+| [nexvilo.de](https://nexvilo.de) | 93% | 62 | 4 | 2 | 10 | p2nshooter/ulyah.com |
+| [qarf.de](https://qarf.de) | 93% | 62 | 4 | 2 | 10 | p2nshooter/ulyah.com |
+| [qulen.de](https://qulen.de) | 93% | 62 | 4 | 2 | 10 | p2nshooter/ulyah.com |
+| [qurm.de](https://qurm.de) | 93% | 62 | 4 | 2 | 10 | p2nshooter/ulyah.com |
+| [rubiy.de](https://rubiy.de) | 93% | 62 | 4 | 2 | 10 | p2nshooter/ulyah.com |
+| [velnixo.de](https://velnixo.de) | 93% | 62 | 4 | 2 | 10 | p2nshooter/ulyah.com |
+| [zavik.de](https://zavik.de) | 93% | 62 | 4 | 2 | 10 | p2nshooter/ulyah.com |
+| [zevok.de](https://zevok.de) | 93% | 62 | 4 | 2 | 10 | p2nshooter/ulyah.com |
+| [zoevian.de](https://zoevian.de) | 93% | 62 | 4 | 2 | 10 | p2nshooter/ulyah.com |
+| [zolun.de](https://zolun.de) | 93% | 62 | 4 | 2 | 10 | p2nshooter/ulyah.com |
+| [zufiq.de](https://zufiq.de) | 93% | 62 | 4 | 2 | 10 | p2nshooter/ulyah.com |
+| [zuvik.de](https://zuvik.de) | 93% | 62 | 4 | 2 | 10 | p2nshooter/ulyah.com |
 | [crone.skin](https://crone.skin) | 97% | 64 | 1 | 2 | 11 | p2nshooter/ulyah.com |
-| [dai.lat](https://dai.lat) | 97% | 64 | 1 | 2 | 11 | p2nshooter/ulyah.com |
-| [pab.lat](https://pab.lat) | 97% | 64 | 1 | 2 | 11 | p2nshooter/ulyah.com |
-| [rough.lat](https://rough.lat) | 97% | 64 | 1 | 2 | 11 | p2nshooter/ulyah.com |
+| [dai.lat](https://dai.lat) | 97% | 65 | 1 | 2 | 10 | p2nshooter/ulyah.com |
+| [pab.lat](https://pab.lat) | 97% | 65 | 1 | 2 | 10 | p2nshooter/ulyah.com |
+| [rough.lat](https://rough.lat) | 97% | 65 | 1 | 2 | 10 | p2nshooter/ulyah.com |
 | [saved.lat](https://saved.lat) | 97% | 64 | 1 | 2 | 11 | p2nshooter/ulyah.com |
-| [dawo.es](https://dawo.es) | 97% | 64 | 1 | 2 | 11 | p2nshooter/ulyah.com |
-| [qkb.es](https://qkb.es) | 97% | 64 | 1 | 2 | 11 | p2nshooter/ulyah.com |
-| [rough.es](https://rough.es) | 97% | 64 | 1 | 2 | 11 | p2nshooter/ulyah.com |
+| [dawo.es](https://dawo.es) | 97% | 65 | 1 | 2 | 10 | p2nshooter/ulyah.com |
+| [qkb.es](https://qkb.es) | 97% | 65 | 1 | 2 | 10 | p2nshooter/ulyah.com |
+| [rough.es](https://rough.es) | 97% | 65 | 1 | 2 | 10 | p2nshooter/ulyah.com |
 | [xko.es](https://xko.es) | 97% | 65 | 1 | 2 | 10 | p2nshooter/ulyah.com |
 | [odaily.xyz](https://odaily.xyz) | 97% | 64 | 1 | 2 | 11 | p2nshooter/ulyah.com |
 | [xdaily.xyz](https://xdaily.xyz) | 97% | 64 | 1 | 2 | 11 | p2nshooter/ulyah.com |
 
-## xaa.es — 94%
+## xaa.es — 92%
 
 **Not done yet (8):** Server response time; Fonts optimised (preload / font-display: swap); Meta description (50–160 chars); Titles ≤ 60 characters on every sampled page; Descriptions ≤ 160 characters on every sampled page; Performance score (mobile); LCP ≤ 2.5 s; INP ≤ 200 ms (TBT as lab proxy)
 
@@ -70,17 +70,17 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ⚠️ | Server response time | 959 ms (from a GitHub runner) |
+| ❌ | Server response time | 2498 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | private, no-cache, no-store, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ⚠️ | Fonts optimised (preload / font-display: swap) |  |
 | ✅ | Web app manifest | /manifest.webmanifest |
 | ✅ | Canonical on every sampled page | 0 without |
 | ✅ | Sitemap URLs load (no broken pages) | 0/8 failing |
-| ⚠️ | Performance score (mobile) | 69/100 — Lighthouse (runner) |
-| ⚠️ | LCP ≤ 2.5 s | 3.35 s lab |
+| ⚠️ | Performance score (mobile) | 52/100 — Lighthouse (runner) |
+| ❌ | LCP ≤ 2.5 s | 5.00 s lab |
 | ✅ | CLS ≤ 0.1 | 0.000 lab |
-| ❌ | INP ≤ 200 ms (TBT as lab proxy) | TBT 811 ms lab (no field data yet) |
+| ❌ | INP ≤ 200 ms (TBT as lab proxy) | TBT 1255 ms lab (no field data yet) |
 
 **3. On-page SEO**
 
@@ -220,9 +220,9 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## axto.io — 84%
+## axto.io — 86%
 
-**Not done yet (18):** No redirect chains (≤1 hop to the final URL); Missing pages return a real 404; Server response time; WebP / AVIF images; Fonts optimised (preload / font-display: swap); Title tag (10–60 chars); Meta description (50–160 chars); About page; Contact page; Privacy policy; Terms & conditions; llms.txt for AI assistants; security.txt (RFC 9116); Unique meta description on every page; Titles ≤ 60 characters on every sampled page; Descriptions ≤ 160 characters on every sampled page; Performance score (mobile); LCP ≤ 2.5 s
+**Not done yet (15):** No redirect chains (≤1 hop to the final URL); Missing pages return a real 404; WebP / AVIF images; Fonts optimised (preload / font-display: swap); Title tag (10–60 chars); Meta description (50–160 chars); About page; Contact page; Privacy policy; Terms & conditions; llms.txt for AI assistants; security.txt (RFC 9116); Titles ≤ 60 characters on every sampled page; Descriptions ≤ 160 characters on every sampled page; LCP ≤ 2.5 s
 
 
 **1. Foundation**
@@ -234,7 +234,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | One canonical host (www ↔ apex redirect) | www.axto.io → https://axto.io/en |
 | ✅ | Google Search Console | Domain property verified |
 | 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
-| ✅ | robots.txt present | 10 lines |
+| ✅ | robots.txt present | 12 lines |
 | ✅ | Clean, readable URLs |  |
 | ❌ | Missing pages return a real 404 | HTTP 200 (soft 404) |
 
@@ -247,32 +247,32 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1 |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ⚠️ | Server response time | 814 ms (from a GitHub runner) |
+| ✅ | Server response time | 600 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=60 |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ⚠️ | Fonts optimised (preload / font-display: swap) |  |
 | ✅ | Web app manifest | /manifest.webmanifest |
 | ✅ | Canonical on every sampled page | 0 without |
 | ✅ | Sitemap URLs load (no broken pages) | 0/8 failing |
-| ⚠️ | Performance score (mobile) | 80/100 — Lighthouse (runner) |
-| ❌ | LCP ≤ 2.5 s | 4.90 s lab |
+| ✅ | Performance score (mobile) | 90/100 — Lighthouse (runner) |
+| ⚠️ | LCP ≤ 2.5 s | 3.54 s lab |
 | ✅ | CLS ≤ 0.1 | 0.000 lab |
-| ✅ | INP ≤ 200 ms (TBT as lab proxy) | TBT 113 ms lab (no field data yet) |
+| ✅ | INP ≤ 200 ms (TBT as lab proxy) | TBT 48 ms lab (no field data yet) |
 
 **3. On-page SEO**
 
 | | Check | Detail |
 |---|---|---|
 | ⚠️ | Title tag (10–60 chars) | 63: AXTO — A living digital museum — moving works, limited editions |
-| ⚠️ | Meta description (50–160 chars) | 272: $1 exclusive NFTs for gifts & communities: Qur'an & hadith calligraphy, living digital clo… |
+| ⚠️ | Meta description (50–160 chars) | 351: $1 exclusive NFTs for gifts & communities: Qur'an & hadith calligraphy, living digital clo… |
 | ✅ | Exactly one H1 | 1 H1 |
-| ✅ | H2–H6 structure | 7 H2 |
+| ✅ | H2–H6 structure | 8 H2 |
 | ✅ | Unique title on every page | 9 pages sampled; 0 duplicate, 0 missing |
-| ⚠️ | Unique meta description on every page | 1 duplicate, 0 missing |
+| ✅ | Unique meta description on every page | 0 duplicate, 0 missing |
 | ✅ | One H1 on every sampled page | 0 page(s) with 0 or several H1 |
 | ⚠️ | Titles ≤ 60 characters on every sampled page | 2/9, e.g. 63: AXTO — A living digital museum — moving works, limited editions |
-| ⚠️ | Descriptions ≤ 160 characters on every sampled page | 7/9 longer |
-| ✅ | Breadcrumbs on inner pages | 6/8 |
+| ⚠️ | Descriptions ≤ 160 characters on every sampled page | 1/9 longer |
+| ✅ | Breadcrumbs on inner pages | 8/8 |
 
 **4. Content SEO**
 
@@ -293,10 +293,10 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | Lazy-loading below-the-fold images | 8/14 lazy |
+| ✅ | Lazy-loading below-the-fold images | 14/20 lazy |
 | ⚠️ | WebP / AVIF images | no WebP/AVIF found on the home page |
-| ✅ | Images carry width & height (no layout shift) | 15/15 |
-| ✅ | Alt text on images | 0/15 missing alt |
+| ✅ | Images carry width & height (no layout shift) | 21/21 |
+| ✅ | Alt text on images | 0/21 missing alt |
 | ✅ | Descriptive image file names |  |
 | ✅ | apple-touch-icon (PNG) |  |
 
@@ -311,7 +311,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | Internal links from the home page | 23 unique |
+| ✅ | Internal links from the home page | 31 unique |
 | 📝 | Topic clusters: pillar pages + supporting articles |  |
 
 **10. Off-page SEO**
@@ -346,7 +346,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Clickjacking protection (X-Frame-Options / frame-ancestors) |  |
 | ✅ | Referrer-Policy | strict-origin-when-cross-origin |
 | ✅ | Permissions-Policy |  |
-| ✅ | Content-Security-Policy | default-src 'self'; script-src 'nonce-P7Ger2uU0NdT0/yqGSkNDw==' 'strict-dynamic' |
+| ✅ | Content-Security-Policy | default-src 'self'; script-src 'nonce-41Myb5XR5/eF4MBB1qiEKg==' 'strict-dynamic' |
 | ✅ | No mixed content |  |
 | ⚠️ | security.txt (RFC 9116) | HTTP 200 |
 
@@ -397,9 +397,9 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## axto.dev — 87%
+## axto.dev — 86%
 
-**Not done yet (12):** One canonical host (www ↔ apex redirect); WebP / AVIF images; og:url; HSTS header; X-Content-Type-Options: nosniff; Clickjacking protection (X-Frame-Options / frame-ancestors); Referrer-Policy; Permissions-Policy; Content-Security-Policy; apple-touch-icon (PNG); Breadcrumbs on inner pages; LCP ≤ 2.5 s
+**Not done yet (13):** One canonical host (www ↔ apex redirect); WebP / AVIF images; og:url; HSTS header; X-Content-Type-Options: nosniff; Clickjacking protection (X-Frame-Options / frame-ancestors); Referrer-Policy; Permissions-Policy; Content-Security-Policy; apple-touch-icon (PNG); Breadcrumbs on inner pages; Performance score (mobile); LCP ≤ 2.5 s
 
 
 **1. Foundation**
@@ -424,17 +424,17 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1 |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 406 ms (from a GitHub runner) |
+| ✅ | Server response time | 672 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | s-maxage=31536000 |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
 | ✅ | Web app manifest | /manifest.webmanifest |
 | ✅ | Canonical on every sampled page | 0 without |
 | ✅ | Sitemap URLs load (no broken pages) | 0/8 failing |
-| ✅ | Performance score (mobile) | 92/100 — Lighthouse (runner) |
-| ⚠️ | LCP ≤ 2.5 s | 2.90 s lab |
+| ⚠️ | Performance score (mobile) | 81/100 — Lighthouse (runner) |
+| ❌ | LCP ≤ 2.5 s | 4.69 s lab |
 | ✅ | CLS ≤ 0.1 | 0.000 lab |
-| ✅ | INP ≤ 200 ms (TBT as lab proxy) | TBT 167 ms lab (no field data yet) |
+| ✅ | INP ≤ 200 ms (TBT as lab proxy) | TBT 109 ms lab (no field data yet) |
 
 **3. On-page SEO**
 
@@ -574,7 +574,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## axto.us — 95%
+## axto.us — 94%
 
 **Not done yet (6):** One canonical host (www ↔ apex redirect); WebP / AVIF images; Content-Security-Policy; Performance score (mobile); LCP ≤ 2.5 s; CLS ≤ 0.1
 
@@ -601,17 +601,17 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 72 ms (from a GitHub runner) |
+| ✅ | Server response time | 96 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
 | ✅ | Web app manifest | /site.webmanifest |
 | ✅ | Canonical on every sampled page | 0 without |
 | ✅ | Sitemap URLs load (no broken pages) | 0/8 failing |
-| ⚠️ | Performance score (mobile) | 84/100 — Lighthouse (runner) |
-| ⚠️ | LCP ≤ 2.5 s | 2.77 s lab |
+| ⚠️ | Performance score (mobile) | 61/100 — Lighthouse (runner) |
+| ❌ | LCP ≤ 2.5 s | 5.83 s lab |
 | ⚠️ | CLS ≤ 0.1 | 0.163 lab |
-| ✅ | INP ≤ 200 ms (TBT as lab proxy) | TBT 77 ms lab (no field data yet) |
+| ✅ | INP ≤ 200 ms (TBT as lab proxy) | TBT 52 ms lab (no field data yet) |
 
 **3. On-page SEO**
 
@@ -751,9 +751,9 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## ulyah.com — 90%
+## ulyah.com — 91%
 
-**Not done yet (10):** Canonical URL on the home page; Meta description (50–160 chars); Permissions-Policy; Content-Security-Policy; Descriptions ≤ 160 characters on every sampled page; Canonical on every sampled page; Breadcrumbs on inner pages; Performance score (mobile); LCP ≤ 2.5 s; INP ≤ 200 ms (TBT as lab proxy)
+**Not done yet (11):** Canonical URL on the home page; Server response time; Meta description (50–160 chars); Permissions-Policy; Content-Security-Policy; Descriptions ≤ 160 characters on every sampled page; Canonical on every sampled page; Breadcrumbs on inner pages; Performance score (mobile); LCP ≤ 2.5 s; INP ≤ 200 ms (TBT as lab proxy)
 
 
 **1. Foundation**
@@ -778,17 +778,17 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1 |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 547 ms (from a GitHub runner) |
+| ⚠️ | Server response time | 882 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | no-cache, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
 | ✅ | Web app manifest | /manifest.webmanifest?locale=id |
 | ⚠️ | Canonical on every sampled page | 1 without |
 | ✅ | Sitemap URLs load (no broken pages) | 0/8 failing |
-| ❌ | Performance score (mobile) | 47/100 — Lighthouse (runner) |
-| ❌ | LCP ≤ 2.5 s | 13.23 s lab |
+| ⚠️ | Performance score (mobile) | 55/100 — Lighthouse (runner) |
+| ❌ | LCP ≤ 2.5 s | 12.77 s lab |
 | ✅ | CLS ≤ 0.1 | 0.000 lab |
-| ❌ | INP ≤ 200 ms (TBT as lab proxy) | TBT 873 ms lab (no field data yet) |
+| ⚠️ | INP ≤ 200 ms (TBT as lab proxy) | TBT 480 ms lab (no field data yet) |
 
 **3. On-page SEO**
 
@@ -928,9 +928,9 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## xad.es — 90%
+## xad.es — 89%
 
-**Not done yet (13):** Canonical URL on the home page; WebP / AVIF images; Title tag (10–60 chars); Meta description (50–160 chars); Permissions-Policy; Content-Security-Policy; Titles ≤ 60 characters on every sampled page; Descriptions ≤ 160 characters on every sampled page; Canonical on every sampled page; Breadcrumbs on inner pages; Performance score (mobile); LCP ≤ 2.5 s; INP ≤ 200 ms (TBT as lab proxy)
+**Not done yet (14):** Canonical URL on the home page; Server response time; WebP / AVIF images; Title tag (10–60 chars); Meta description (50–160 chars); Permissions-Policy; Content-Security-Policy; Titles ≤ 60 characters on every sampled page; Descriptions ≤ 160 characters on every sampled page; Canonical on every sampled page; Breadcrumbs on inner pages; Performance score (mobile); LCP ≤ 2.5 s; INP ≤ 200 ms (TBT as lab proxy)
 
 
 **1. Foundation**
@@ -955,17 +955,17 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1 |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 672 ms (from a GitHub runner) |
+| ⚠️ | Server response time | 843 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | no-cache, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
 | ✅ | Web app manifest | /manifest.webmanifest?locale=en |
 | ⚠️ | Canonical on every sampled page | 1 without |
 | ✅ | Sitemap URLs load (no broken pages) | 0/8 failing |
-| ⚠️ | Performance score (mobile) | 75/100 — Lighthouse (runner) |
-| ❌ | LCP ≤ 2.5 s | 4.78 s lab |
+| ⚠️ | Performance score (mobile) | 69/100 — Lighthouse (runner) |
+| ❌ | LCP ≤ 2.5 s | 6.46 s lab |
 | ✅ | CLS ≤ 0.1 | 0.000 lab |
-| ⚠️ | INP ≤ 200 ms (TBT as lab proxy) | TBT 279 ms lab (no field data yet) |
+| ⚠️ | INP ≤ 200 ms (TBT as lab proxy) | TBT 300 ms lab (no field data yet) |
 
 **3. On-page SEO**
 
@@ -1132,7 +1132,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1 |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 582 ms (from a GitHub runner) |
+| ✅ | Server response time | 557 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | s-maxage=31536000 |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -1306,7 +1306,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1 |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 730 ms (from a GitHub runner) |
+| ✅ | Server response time | 664 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | s-maxage=31536000 |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -1455,7 +1455,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 
 ## oldco.in — 87%
 
-**Not done yet (11):** One canonical host (www ↔ apex redirect); WebP / AVIF images; og:url; HSTS header; X-Content-Type-Options: nosniff; Clickjacking protection (X-Frame-Options / frame-ancestors); Referrer-Policy; Permissions-Policy; Content-Security-Policy; apple-touch-icon (PNG); Breadcrumbs on inner pages
+**Not done yet (12):** One canonical host (www ↔ apex redirect); Server response time; WebP / AVIF images; og:url; HSTS header; X-Content-Type-Options: nosniff; Clickjacking protection (X-Frame-Options / frame-ancestors); Referrer-Policy; Permissions-Policy; Content-Security-Policy; apple-touch-icon (PNG); Breadcrumbs on inner pages
 
 
 **1. Foundation**
@@ -1480,7 +1480,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1 |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 658 ms (from a GitHub runner) |
+| ⚠️ | Server response time | 882 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | s-maxage=31536000 |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -1629,7 +1629,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 
 ## profity.in — 87%
 
-**Not done yet (12):** One canonical host (www ↔ apex redirect); Server response time; WebP / AVIF images; og:url; HSTS header; X-Content-Type-Options: nosniff; Clickjacking protection (X-Frame-Options / frame-ancestors); Referrer-Policy; Permissions-Policy; Content-Security-Policy; apple-touch-icon (PNG); Breadcrumbs on inner pages
+**Not done yet (11):** One canonical host (www ↔ apex redirect); WebP / AVIF images; og:url; HSTS header; X-Content-Type-Options: nosniff; Clickjacking protection (X-Frame-Options / frame-ancestors); Referrer-Policy; Permissions-Policy; Content-Security-Policy; apple-touch-icon (PNG); Breadcrumbs on inner pages
 
 
 **1. Foundation**
@@ -1654,7 +1654,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1 |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ⚠️ | Server response time | 806 ms (from a GitHub runner) |
+| ✅ | Server response time | 662 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | s-maxage=31536000 |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -1828,7 +1828,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1 |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 580 ms (from a GitHub runner) |
+| ✅ | Server response time | 576 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | no-cache, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -1977,7 +1977,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 
 ## tilawa.de — 88%
 
-**Not done yet (12):** Canonical URL on the home page; WebP / AVIF images; Meta description (50–160 chars); Permissions-Policy; Content-Security-Policy; About page; Privacy policy; Terms & conditions; Titles ≤ 60 characters on every sampled page; Descriptions ≤ 160 characters on every sampled page; Canonical on every sampled page; Breadcrumbs on inner pages
+**Not done yet (13):** Canonical URL on the home page; Server response time; WebP / AVIF images; Meta description (50–160 chars); Permissions-Policy; Content-Security-Policy; About page; Privacy policy; Terms & conditions; Titles ≤ 60 characters on every sampled page; Descriptions ≤ 160 characters on every sampled page; Canonical on every sampled page; Breadcrumbs on inner pages
 
 
 **1. Foundation**
@@ -2002,7 +2002,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1 |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 785 ms (from a GitHub runner) |
+| ⚠️ | Server response time | 1171 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | no-cache, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -2176,7 +2176,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 181 ms (from a GitHub runner) |
+| ✅ | Server response time | 123 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -2231,13 +2231,13 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | Language declared (<html lang>) | de |
-| 📝 | hreflang for language versions | none — needed only if the site serves several languages |
+| ✅ | hreflang for language versions | de, en, x-default |
 
 **9. Internal linking**
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | Internal links from the home page | 64 unique |
+| ✅ | Internal links from the home page | 65 unique |
 | 📝 | Topic clusters: pillar pages + supporting articles |  |
 
 **10. Off-page SEO**
@@ -2288,7 +2288,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | robots.txt declares the sitemap | https://byodd.de/sitemap.xml |
-| ✅ | XML sitemap | HTTP 200 https://byodd.de/sitemap.xml — 63 URLs |
+| ✅ | XML sitemap | HTTP 200 https://byodd.de/sitemap.xml — 126 URLs |
 | ✅ | Sitemap lists only canonical-host URLs |  |
 
 **17. Social / sharing**
@@ -2350,7 +2350,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 150 ms (from a GitHub runner) |
+| ✅ | Server response time | 159 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -2405,13 +2405,13 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | Language declared (<html lang>) | de |
-| 📝 | hreflang for language versions | none — needed only if the site serves several languages |
+| ✅ | hreflang for language versions | de, en, x-default |
 
 **9. Internal linking**
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | Internal links from the home page | 69 unique |
+| ✅ | Internal links from the home page | 70 unique |
 | 📝 | Topic clusters: pillar pages + supporting articles |  |
 
 **10. Off-page SEO**
@@ -2462,7 +2462,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | robots.txt declares the sitemap | https://byoxy.de/sitemap.xml |
-| ✅ | XML sitemap | HTTP 200 https://byoxy.de/sitemap.xml — 68 URLs |
+| ✅ | XML sitemap | HTTP 200 https://byoxy.de/sitemap.xml — 136 URLs |
 | ✅ | Sitemap lists only canonical-host URLs |  |
 
 **17. Social / sharing**
@@ -2524,7 +2524,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 326 ms (from a GitHub runner) |
+| ✅ | Server response time | 100 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -2579,13 +2579,13 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | Language declared (<html lang>) | de |
-| 📝 | hreflang for language versions | none — needed only if the site serves several languages |
+| ✅ | hreflang for language versions | de, en, x-default |
 
 **9. Internal linking**
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | Internal links from the home page | 69 unique |
+| ✅ | Internal links from the home page | 70 unique |
 | 📝 | Topic clusters: pillar pages + supporting articles |  |
 
 **10. Off-page SEO**
@@ -2636,7 +2636,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | robots.txt declares the sitemap | https://byoy.de/sitemap.xml |
-| ✅ | XML sitemap | HTTP 200 https://byoy.de/sitemap.xml — 68 URLs |
+| ✅ | XML sitemap | HTTP 200 https://byoy.de/sitemap.xml — 136 URLs |
 | ✅ | Sitemap lists only canonical-host URLs |  |
 
 **17. Social / sharing**
@@ -2698,7 +2698,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 164 ms (from a GitHub runner) |
+| ✅ | Server response time | 146 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -2753,13 +2753,13 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | Language declared (<html lang>) | de |
-| 📝 | hreflang for language versions | none — needed only if the site serves several languages |
+| ✅ | hreflang for language versions | de, en, x-default |
 
 **9. Internal linking**
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | Internal links from the home page | 63 unique |
+| ✅ | Internal links from the home page | 64 unique |
 | 📝 | Topic clusters: pillar pages + supporting articles |  |
 
 **10. Off-page SEO**
@@ -2810,7 +2810,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | robots.txt declares the sitemap | https://nexvilo.de/sitemap.xml |
-| ✅ | XML sitemap | HTTP 200 https://nexvilo.de/sitemap.xml — 62 URLs |
+| ✅ | XML sitemap | HTTP 200 https://nexvilo.de/sitemap.xml — 124 URLs |
 | ✅ | Sitemap lists only canonical-host URLs |  |
 
 **17. Social / sharing**
@@ -2872,7 +2872,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 486 ms (from a GitHub runner) |
+| ✅ | Server response time | 147 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -2927,13 +2927,13 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | Language declared (<html lang>) | de |
-| 📝 | hreflang for language versions | none — needed only if the site serves several languages |
+| ✅ | hreflang for language versions | de, en, x-default |
 
 **9. Internal linking**
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | Internal links from the home page | 59 unique |
+| ✅ | Internal links from the home page | 60 unique |
 | 📝 | Topic clusters: pillar pages + supporting articles |  |
 
 **10. Off-page SEO**
@@ -2984,7 +2984,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | robots.txt declares the sitemap | https://qarf.de/sitemap.xml |
-| ✅ | XML sitemap | HTTP 200 https://qarf.de/sitemap.xml — 58 URLs |
+| ✅ | XML sitemap | HTTP 200 https://qarf.de/sitemap.xml — 116 URLs |
 | ✅ | Sitemap lists only canonical-host URLs |  |
 
 **17. Social / sharing**
@@ -3046,7 +3046,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 203 ms (from a GitHub runner) |
+| ✅ | Server response time | 160 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -3101,13 +3101,13 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | Language declared (<html lang>) | de |
-| 📝 | hreflang for language versions | none — needed only if the site serves several languages |
+| ✅ | hreflang for language versions | de, en, x-default |
 
 **9. Internal linking**
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | Internal links from the home page | 60 unique |
+| ✅ | Internal links from the home page | 61 unique |
 | 📝 | Topic clusters: pillar pages + supporting articles |  |
 
 **10. Off-page SEO**
@@ -3158,7 +3158,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | robots.txt declares the sitemap | https://qulen.de/sitemap.xml |
-| ✅ | XML sitemap | HTTP 200 https://qulen.de/sitemap.xml — 58 URLs |
+| ✅ | XML sitemap | HTTP 200 https://qulen.de/sitemap.xml — 116 URLs |
 | ✅ | Sitemap lists only canonical-host URLs |  |
 
 **17. Social / sharing**
@@ -3220,7 +3220,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 323 ms (from a GitHub runner) |
+| ✅ | Server response time | 178 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -3275,13 +3275,13 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | Language declared (<html lang>) | de |
-| 📝 | hreflang for language versions | none — needed only if the site serves several languages |
+| ✅ | hreflang for language versions | de, en, x-default |
 
 **9. Internal linking**
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | Internal links from the home page | 64 unique |
+| ✅ | Internal links from the home page | 65 unique |
 | 📝 | Topic clusters: pillar pages + supporting articles |  |
 
 **10. Off-page SEO**
@@ -3332,7 +3332,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | robots.txt declares the sitemap | https://qurm.de/sitemap.xml |
-| ✅ | XML sitemap | HTTP 200 https://qurm.de/sitemap.xml — 63 URLs |
+| ✅ | XML sitemap | HTTP 200 https://qurm.de/sitemap.xml — 126 URLs |
 | ✅ | Sitemap lists only canonical-host URLs |  |
 
 **17. Social / sharing**
@@ -3394,7 +3394,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 149 ms (from a GitHub runner) |
+| ✅ | Server response time | 159 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -3449,13 +3449,13 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | Language declared (<html lang>) | de |
-| 📝 | hreflang for language versions | none — needed only if the site serves several languages |
+| ✅ | hreflang for language versions | de, en, x-default |
 
 **9. Internal linking**
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | Internal links from the home page | 59 unique |
+| ✅ | Internal links from the home page | 60 unique |
 | 📝 | Topic clusters: pillar pages + supporting articles |  |
 
 **10. Off-page SEO**
@@ -3506,7 +3506,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | robots.txt declares the sitemap | https://rubiy.de/sitemap.xml |
-| ✅ | XML sitemap | HTTP 200 https://rubiy.de/sitemap.xml — 58 URLs |
+| ✅ | XML sitemap | HTTP 200 https://rubiy.de/sitemap.xml — 116 URLs |
 | ✅ | Sitemap lists only canonical-host URLs |  |
 
 **17. Social / sharing**
@@ -3568,7 +3568,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 198 ms (from a GitHub runner) |
+| ✅ | Server response time | 176 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -3623,13 +3623,13 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | Language declared (<html lang>) | de |
-| 📝 | hreflang for language versions | none — needed only if the site serves several languages |
+| ✅ | hreflang for language versions | de, en, x-default |
 
 **9. Internal linking**
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | Internal links from the home page | 68 unique |
+| ✅ | Internal links from the home page | 69 unique |
 | 📝 | Topic clusters: pillar pages + supporting articles |  |
 
 **10. Off-page SEO**
@@ -3680,7 +3680,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | robots.txt declares the sitemap | https://velnixo.de/sitemap.xml |
-| ✅ | XML sitemap | HTTP 200 https://velnixo.de/sitemap.xml — 67 URLs |
+| ✅ | XML sitemap | HTTP 200 https://velnixo.de/sitemap.xml — 134 URLs |
 | ✅ | Sitemap lists only canonical-host URLs |  |
 
 **17. Social / sharing**
@@ -3742,7 +3742,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 267 ms (from a GitHub runner) |
+| ✅ | Server response time | 196 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -3797,13 +3797,13 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | Language declared (<html lang>) | de |
-| 📝 | hreflang for language versions | none — needed only if the site serves several languages |
+| ✅ | hreflang for language versions | de, en, x-default |
 
 **9. Internal linking**
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | Internal links from the home page | 64 unique |
+| ✅ | Internal links from the home page | 65 unique |
 | 📝 | Topic clusters: pillar pages + supporting articles |  |
 
 **10. Off-page SEO**
@@ -3854,7 +3854,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | robots.txt declares the sitemap | https://zavik.de/sitemap.xml |
-| ✅ | XML sitemap | HTTP 200 https://zavik.de/sitemap.xml — 63 URLs |
+| ✅ | XML sitemap | HTTP 200 https://zavik.de/sitemap.xml — 126 URLs |
 | ✅ | Sitemap lists only canonical-host URLs |  |
 
 **17. Social / sharing**
@@ -3916,7 +3916,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 206 ms (from a GitHub runner) |
+| ✅ | Server response time | 230 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -3971,13 +3971,13 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | Language declared (<html lang>) | de |
-| 📝 | hreflang for language versions | none — needed only if the site serves several languages |
+| ✅ | hreflang for language versions | de, en, x-default |
 
 **9. Internal linking**
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | Internal links from the home page | 64 unique |
+| ✅ | Internal links from the home page | 65 unique |
 | 📝 | Topic clusters: pillar pages + supporting articles |  |
 
 **10. Off-page SEO**
@@ -4028,7 +4028,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | robots.txt declares the sitemap | https://zevok.de/sitemap.xml |
-| ✅ | XML sitemap | HTTP 200 https://zevok.de/sitemap.xml — 63 URLs |
+| ✅ | XML sitemap | HTTP 200 https://zevok.de/sitemap.xml — 126 URLs |
 | ✅ | Sitemap lists only canonical-host URLs |  |
 
 **17. Social / sharing**
@@ -4090,7 +4090,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 152 ms (from a GitHub runner) |
+| ✅ | Server response time | 299 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -4145,13 +4145,13 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | Language declared (<html lang>) | de |
-| 📝 | hreflang for language versions | none — needed only if the site serves several languages |
+| ✅ | hreflang for language versions | de, en, x-default |
 
 **9. Internal linking**
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | Internal links from the home page | 63 unique |
+| ✅ | Internal links from the home page | 64 unique |
 | 📝 | Topic clusters: pillar pages + supporting articles |  |
 
 **10. Off-page SEO**
@@ -4202,7 +4202,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | robots.txt declares the sitemap | https://zoevian.de/sitemap.xml |
-| ✅ | XML sitemap | HTTP 200 https://zoevian.de/sitemap.xml — 62 URLs |
+| ✅ | XML sitemap | HTTP 200 https://zoevian.de/sitemap.xml — 124 URLs |
 | ✅ | Sitemap lists only canonical-host URLs |  |
 
 **17. Social / sharing**
@@ -4264,7 +4264,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 158 ms (from a GitHub runner) |
+| ✅ | Server response time | 103 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -4319,13 +4319,13 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | Language declared (<html lang>) | de |
-| 📝 | hreflang for language versions | none — needed only if the site serves several languages |
+| ✅ | hreflang for language versions | de, en, x-default |
 
 **9. Internal linking**
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | Internal links from the home page | 59 unique |
+| ✅ | Internal links from the home page | 60 unique |
 | 📝 | Topic clusters: pillar pages + supporting articles |  |
 
 **10. Off-page SEO**
@@ -4376,7 +4376,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | robots.txt declares the sitemap | https://zolun.de/sitemap.xml |
-| ✅ | XML sitemap | HTTP 200 https://zolun.de/sitemap.xml — 58 URLs |
+| ✅ | XML sitemap | HTTP 200 https://zolun.de/sitemap.xml — 116 URLs |
 | ✅ | Sitemap lists only canonical-host URLs |  |
 
 **17. Social / sharing**
@@ -4438,7 +4438,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 160 ms (from a GitHub runner) |
+| ✅ | Server response time | 245 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -4493,13 +4493,13 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | Language declared (<html lang>) | de |
-| 📝 | hreflang for language versions | none — needed only if the site serves several languages |
+| ✅ | hreflang for language versions | de, en, x-default |
 
 **9. Internal linking**
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | Internal links from the home page | 60 unique |
+| ✅ | Internal links from the home page | 61 unique |
 | 📝 | Topic clusters: pillar pages + supporting articles |  |
 
 **10. Off-page SEO**
@@ -4550,7 +4550,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | robots.txt declares the sitemap | https://zufiq.de/sitemap.xml |
-| ✅ | XML sitemap | HTTP 200 https://zufiq.de/sitemap.xml — 58 URLs |
+| ✅ | XML sitemap | HTTP 200 https://zufiq.de/sitemap.xml — 116 URLs |
 | ✅ | Sitemap lists only canonical-host URLs |  |
 
 **17. Social / sharing**
@@ -4612,7 +4612,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 164 ms (from a GitHub runner) |
+| ✅ | Server response time | 279 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -4667,13 +4667,13 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | Language declared (<html lang>) | de |
-| 📝 | hreflang for language versions | none — needed only if the site serves several languages |
+| ✅ | hreflang for language versions | de, en, x-default |
 
 **9. Internal linking**
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | Internal links from the home page | 58 unique |
+| ✅ | Internal links from the home page | 59 unique |
 | 📝 | Topic clusters: pillar pages + supporting articles |  |
 
 **10. Off-page SEO**
@@ -4724,7 +4724,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | robots.txt declares the sitemap | https://zuvik.de/sitemap.xml |
-| ✅ | XML sitemap | HTTP 200 https://zuvik.de/sitemap.xml — 57 URLs |
+| ✅ | XML sitemap | HTTP 200 https://zuvik.de/sitemap.xml — 114 URLs |
 | ✅ | Sitemap lists only canonical-host URLs |  |
 
 **17. Social / sharing**
@@ -4786,7 +4786,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 241 ms (from a GitHub runner) |
+| ✅ | Server response time | 95 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -4960,7 +4960,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 93 ms (from a GitHub runner) |
+| ✅ | Server response time | 213 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -5015,13 +5015,13 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | Language declared (<html lang>) | es |
-| 📝 | hreflang for language versions | none — needed only if the site serves several languages |
+| ✅ | hreflang for language versions | es, en, x-default |
 
 **9. Internal linking**
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | Internal links from the home page | 58 unique |
+| ✅ | Internal links from the home page | 59 unique |
 | 📝 | Topic clusters: pillar pages + supporting articles |  |
 
 **10. Off-page SEO**
@@ -5072,7 +5072,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | robots.txt declares the sitemap | https://dai.lat/sitemap.xml |
-| ✅ | XML sitemap | HTTP 200 https://dai.lat/sitemap.xml — 57 URLs |
+| ✅ | XML sitemap | HTTP 200 https://dai.lat/sitemap.xml — 114 URLs |
 | ✅ | Sitemap lists only canonical-host URLs |  |
 
 **17. Social / sharing**
@@ -5134,7 +5134,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 75 ms (from a GitHub runner) |
+| ✅ | Server response time | 103 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -5189,13 +5189,13 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | Language declared (<html lang>) | es |
-| 📝 | hreflang for language versions | none — needed only if the site serves several languages |
+| ✅ | hreflang for language versions | es, en, x-default |
 
 **9. Internal linking**
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | Internal links from the home page | 58 unique |
+| ✅ | Internal links from the home page | 59 unique |
 | 📝 | Topic clusters: pillar pages + supporting articles |  |
 
 **10. Off-page SEO**
@@ -5246,7 +5246,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | robots.txt declares the sitemap | https://pab.lat/sitemap.xml |
-| ✅ | XML sitemap | HTTP 200 https://pab.lat/sitemap.xml — 57 URLs |
+| ✅ | XML sitemap | HTTP 200 https://pab.lat/sitemap.xml — 114 URLs |
 | ✅ | Sitemap lists only canonical-host URLs |  |
 
 **17. Social / sharing**
@@ -5308,7 +5308,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 399 ms (from a GitHub runner) |
+| ✅ | Server response time | 182 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -5363,13 +5363,13 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | Language declared (<html lang>) | es |
-| 📝 | hreflang for language versions | none — needed only if the site serves several languages |
+| ✅ | hreflang for language versions | es, en, x-default |
 
 **9. Internal linking**
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | Internal links from the home page | 82 unique |
+| ✅ | Internal links from the home page | 83 unique |
 | 📝 | Topic clusters: pillar pages + supporting articles |  |
 
 **10. Off-page SEO**
@@ -5420,7 +5420,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | robots.txt declares the sitemap | https://rough.lat/sitemap.xml |
-| ✅ | XML sitemap | HTTP 200 https://rough.lat/sitemap.xml — 81 URLs |
+| ✅ | XML sitemap | HTTP 200 https://rough.lat/sitemap.xml — 162 URLs |
 | ✅ | Sitemap lists only canonical-host URLs |  |
 
 **17. Social / sharing**
@@ -5482,7 +5482,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 107 ms (from a GitHub runner) |
+| ✅ | Server response time | 143 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -5656,7 +5656,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 85 ms (from a GitHub runner) |
+| ✅ | Server response time | 103 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -5711,13 +5711,13 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | Language declared (<html lang>) | es |
-| 📝 | hreflang for language versions | none — needed only if the site serves several languages |
+| ✅ | hreflang for language versions | es, en, x-default |
 
 **9. Internal linking**
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | Internal links from the home page | 63 unique |
+| ✅ | Internal links from the home page | 64 unique |
 | 📝 | Topic clusters: pillar pages + supporting articles |  |
 
 **10. Off-page SEO**
@@ -5768,7 +5768,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | robots.txt declares the sitemap | https://dawo.es/sitemap.xml |
-| ✅ | XML sitemap | HTTP 200 https://dawo.es/sitemap.xml — 62 URLs |
+| ✅ | XML sitemap | HTTP 200 https://dawo.es/sitemap.xml — 124 URLs |
 | ✅ | Sitemap lists only canonical-host URLs |  |
 
 **17. Social / sharing**
@@ -5830,7 +5830,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 82 ms (from a GitHub runner) |
+| ✅ | Server response time | 134 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -5885,13 +5885,13 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | Language declared (<html lang>) | es |
-| 📝 | hreflang for language versions | none — needed only if the site serves several languages |
+| ✅ | hreflang for language versions | es, en, x-default |
 
 **9. Internal linking**
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | Internal links from the home page | 58 unique |
+| ✅ | Internal links from the home page | 59 unique |
 | 📝 | Topic clusters: pillar pages + supporting articles |  |
 
 **10. Off-page SEO**
@@ -5942,7 +5942,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | robots.txt declares the sitemap | https://qkb.es/sitemap.xml |
-| ✅ | XML sitemap | HTTP 200 https://qkb.es/sitemap.xml — 57 URLs |
+| ✅ | XML sitemap | HTTP 200 https://qkb.es/sitemap.xml — 114 URLs |
 | ✅ | Sitemap lists only canonical-host URLs |  |
 
 **17. Social / sharing**
@@ -6004,7 +6004,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 84 ms (from a GitHub runner) |
+| ✅ | Server response time | 90 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -6059,13 +6059,13 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | Language declared (<html lang>) | es |
-| 📝 | hreflang for language versions | none — needed only if the site serves several languages |
+| ✅ | hreflang for language versions | es, en, x-default |
 
 **9. Internal linking**
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | Internal links from the home page | 58 unique |
+| ✅ | Internal links from the home page | 59 unique |
 | 📝 | Topic clusters: pillar pages + supporting articles |  |
 
 **10. Off-page SEO**
@@ -6116,7 +6116,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | robots.txt declares the sitemap | https://rough.es/sitemap.xml |
-| ✅ | XML sitemap | HTTP 200 https://rough.es/sitemap.xml — 57 URLs |
+| ✅ | XML sitemap | HTTP 200 https://rough.es/sitemap.xml — 114 URLs |
 | ✅ | Sitemap lists only canonical-host URLs |  |
 
 **17. Social / sharing**
@@ -6178,7 +6178,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 102 ms (from a GitHub runner) |
+| ✅ | Server response time | 151 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -6352,7 +6352,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 70 ms (from a GitHub runner) |
+| ✅ | Server response time | 145 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -6526,7 +6526,7 @@ Generated 2026-11-23T12:09:58.101Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 91 ms (from a GitHub runner) |
+| ✅ | Server response time | 390 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
