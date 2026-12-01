@@ -5,7 +5,7 @@
 # into wrangler.jsonc (D1 is only read once, by the D1 → R2 migration).
 #
 # Run from two places:
-#   - .github/workflows/deploy.yml  → bootstrap in CI, using CLOUDFLARE_API_TOKEN
+#   - .github/workflows/deploy.yml  → bootstrap in CI, using CLOUDFLARE_API_KEY (+ CLOUDFLARE_EMAIL)
 #   - by hand, after `npx wrangler login`, to bootstrap from a laptop
 #
 # Safe to run repeatedly: existing resources are just read back. If
@@ -21,11 +21,11 @@ PLACEHOLDER="REPLACE_WITH_D1_DATABASE_ID"
 
 # Without credentials wrangler fails with a wall of text and the commands after
 # it silently receive empty output. Checked up front so the reason is obvious.
-if [ -z "${CLOUDFLARE_API_TOKEN:-}" ] && ! npx wrangler whoami >/dev/null 2>&1; then
+if [ -z "${CLOUDFLARE_API_KEY:-}" ] && ! npx wrangler whoami >/dev/null 2>&1; then
   cat >&2 <<'MSG'
 No Cloudflare credentials.
 
-  - In GitHub Actions : set the CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID secrets.
+  - In GitHub Actions : set the CLOUDFLARE_API_KEY (+ CLOUDFLARE_EMAIL) and CLOUDFLARE_ACCOUNT_ID secrets.
   - On your own machine: run `npx wrangler login` first.
 
 The token needs D1:Read (legacy copy), Workers R2 Storage:Edit and Workers Scripts:Edit.
