@@ -119,6 +119,10 @@ Arti tanda:
 | 78 | (8 Nov 2026, ulyah.com `docs/ADSENSE-BLUEPRINT.md` §23.6) „Masukin kode adsense ini juga di semua situs seperti yg sudah d kerjakan … google.com, pub-4504974645924459 … pub-6284085719914185 … Ini jg … pub-7345352440829958 … Ini jg … pub-5254913739159445“ | Akun tumpukan ke-18 s.d. ke-21: `src/lib/adsense.ts` (21 akun), `public/ads.txt`, `scripts/check-adsense.mjs`. Loader tetap satu. | ✅ |
 | 79 | (14 Nov 2026, ulyah.com `docs/ADSENSE-BLUEPRINT.md` §23.7) „Masukin kode adsense ini juga di semua website google.com, pub-6701063918838796, DIRECT, f08c47fec0942fa0“ | Akun tumpukan ke-22: `src/lib/adsense.ts` (22 akun), `public/ads.txt`, `scripts/check-adsense.mjs`. Loader tetap satu. | ✅ |
 | 80 | (24 Nov 2026, ulyah.com `docs/ADSENSE-BLUEPRINT.md` §23.10) „setiap domain pasang 5 kode adsense ini aja + bikinin tag meta nya, hapus kode adsense yg lain … pastikan sampai live“ — pub-4906992051458194, pub-6560360898389273, pub-5928074389292014, pub-6701063918838796, pub-5092800160376210 | ✅ 24 Nov: `src/lib/adsense.ts` 5 akun, `public/ads.txt` 5 baris, 5 tag meta, 1 loader (akun utama tetap); `scripts/check-adsense.mjs` memeriksa 5 akun |
+| 81 | (29 Nov 2026, foto nomor 5 kartu „Fintech / Neobank Core €300,000 – €900,000“) „jgn ada layanan fintech di xaa.es“ | ✅ 30 Nov: templat `fintech-core` dihapus dari `src/content/templates.ts` (halaman templat, harga, lelang lot, sitemap ikut hilang karena semua membaca daftar yang sama). Tidak ada lagi layanan fintech/neobank di xaa.es |
+| 82 | (30 Nov 2026) „Tolong bikinin https://xaa.es/pinterest/callback nya yg universal, supaya bisa di pakai di website manapun, dan bisa ngelakuin semuanya di pinterest“ · „masukan di R2 CF gabung dengan yg lain supaya bisa di gunakan oleh website yg lain, jgn lupa callbacknya jg di input ke R2 … universal dan kumplit … Jgn pernah di bocor rahasia perusahaan“ | 🔄 30 Nov: `src/app/pinterest/callback/route.ts` dibangun — hanya meneruskan `code`+`state` (tanpa menyimpan apa pun) ke hub aisign.my.id; hub menukar kode dengan kunci aplikasi dari R2 privat (redirect_uri tetap `https://xaa.es/pinterest/callback`), menyimpan token per akun di R2, lalu kembali ke situs asal yang tercatat di `state` bertanda tangan. Kunci Pinterest sudah tersegel ke R2 privat (repo axto `private/social-credentials.json.enc`) |
+| 83 | (29–30 Nov 2026) Autopost terpusat: xaa.es, axto.io, luaja.com dan situs artikel diposting dari satu hub **aisign.my.id** (riwayat per akun), tanpa membuka rahasia perusahaan; untuk sementara fokus pemasaran NFT axto.io | 🔄 hub dibangun di repo axto (`aisign/`), xaa.es menyusul setelah NFT |
+| 84 | (29 Nov 2026) „masukin ke blueprint ny masing2 sampai di mana pekerjaanya dan apa yg belum di kerjakan hususnya web bisnis termasuk axto.io xaa.es …“ | ✅ ringkasan §16 |
 | 69 | (28 Okt 2026, guardian-ai REQUESTS 128) "Tolong CSS xaa.es di rombak warnanya font nya background nya agar lebih premium, high class, indah, cantik selayaknya istana raja nabi sulaiman dan seperti di syurga website dengan animasi2 aliran sungai syurga" | ✅ 29 Okt: istana kristal di atas air yang mengalir — token warna, Playfair Display, pola bintang, sungai bergerak di hero, aula gelap dan footer (§15) | §15 |
 | 68 | (28 Okt 2026, guardian-ai REQUESTS 126–127) White label: "Bikin bisnis white label axto.io, 100% white label bisa menggunakan brand sendiri … Biaya white label $500k … 30% … tahun ke dua dan seterusnya biaya tahunan turun menjadi $100k … 20% dari setiap transaksi" dan "Xaa.es juga dengan sistem yg sama" | ❌ dibatalkan pemilik 29 Okt (permintaan 71); diganti rancangan induk | guardian-ai §36 |
 | 67 | (28 Okt 2026, guardian-ai REQUESTS 125) "Harga akuisis axto dan xaa jgn start langsung gede gitu, start $10, setiap minggu naikin $250k", lalu dikonfirmasi pemilik: US$10 juta (bukan US$10), dihitung sejak 28 Okt melewati semua putaran, dan "Start $10jt, setiap minggu naikin $100k" | ✅ tawaran pembuka tidak lagi diundi US$10–100 juta: tangga mingguan, US$10.000.000 sejak 28 Okt 2026 00:00 WIB ditambah US$100.000 setiap minggu penuh, sama untuk semua dan tidak mulai ulang di putaran baru; setiap tawaran minimal tangga hari itu; papan dan hero menyebut kenaikan berikutnya | §14 |
@@ -771,4 +775,19 @@ bintang delapan geometris, marmer, emas, air, cahaya. Tidak ada gambar makhluk.
   - e2e lelang situs 39/39, portal 41/41, lelang lot 40/40;
   - browser 1440 px dan 390 px di beranda, layanan, lelang, acquire, templat, masuk, daftar, portal, meja admin,
     lelang situs dan pengaturan: tanpa gulir samping, tanpa galat konsol.
+
+## 16. Posisi pekerjaan xaa.es per 30 Nov 2026 (permintaan 84)
+
+**Sudah live:** situs ID/EN dengan tampilan istana kristal (§15), portal member & meja admin, lelang lot templat dan lelang
+situs (§14), menu situs AdSense (§13), pembayaran manual rekening ulyah.com (§12), menu Company tersembunyi (§11), AdSense 5
+akun + 5 cuplikan kode + 5 tag meta + ads.txt (audit live 29 Nov: OK), semua data di R2 (`xaa-data`), cadangan harian.
+
+**Belum selesai / tertunda** (status 🔄/⏳ di tabel atas):
+- Templat SaaS untuk dijual: hanya templat yang bundelnya sudah diunggah yang bisa dibeli; sisanya „Masih dikembangkan“
+  (permintaan 72, 65, 38 — produk 0/18 bundel lengkap).
+- SEO seluruh situs lalu lelang domain-saja (permintaan 57, 58).
+- Rancangan induk bisnis (afiliasi, reseller, white label — permintaan 71) baru sebagian.
+- Callback Pinterest universal & autopost dari aisign.my.id (permintaan 82, 83).
+- Status AdSense xaa.es di akun pemilik: „Sedang disiapkan“, ads.txt „Tidak ditemukan“ — tidak ada penghalang teknis
+  (diagnosis 30 Nov di ulyah.com `docs/ADSENSE-BLUEPRINT.md` §23.12); menunggu crawler AdSense membaca ulang.
 
