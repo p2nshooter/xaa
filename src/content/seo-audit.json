@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-23T12:09:58.101Z",
+ "generatedAt": "2026-11-30T13:20:39.691Z",
  "sites": [
   {
    "domain": "xaa.es",
@@ -137,8 +137,8 @@
      "section": "2",
      "id": "ttfb",
      "label": "Server response time",
-     "status": "warn",
-     "detail": "959 ms (from a GitHub runner)"
+     "status": "fail",
+     "detail": "2498 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -502,14 +502,14 @@
      "id": "perf_score",
      "label": "Performance score (mobile)",
      "status": "warn",
-     "detail": "69/100 — Lighthouse (runner)"
+     "detail": "52/100 — Lighthouse (runner)"
     },
     {
      "section": "2",
      "id": "lcp",
      "label": "LCP ≤ 2.5 s",
-     "status": "warn",
-     "detail": "3.35 s lab"
+     "status": "fail",
+     "detail": "5.00 s lab"
     },
     {
      "section": "2",
@@ -523,7 +523,7 @@
      "id": "inp",
      "label": "INP ≤ 200 ms (TBT as lab proxy)",
      "status": "fail",
-     "detail": "TBT 811 ms lab (no field data yet)"
+     "detail": "TBT 1255 ms lab (no field data yet)"
     },
     {
      "section": "4",
@@ -646,10 +646,10 @@
      "h1": 1
     }
    ],
-   "score": 94,
+   "score": 92,
    "pass": 65,
-   "fail": 1,
-   "warn": 7,
+   "fail": 3,
+   "warn": 5,
    "manual": 9
   },
   {
@@ -705,7 +705,7 @@
      "id": "robots",
      "label": "robots.txt present",
      "status": "pass",
-     "detail": "10 lines"
+     "detail": "12 lines"
     },
     {
      "section": "16",
@@ -788,8 +788,8 @@
      "section": "2",
      "id": "ttfb",
      "label": "Server response time",
-     "status": "warn",
-     "detail": "814 ms (from a GitHub runner)"
+     "status": "pass",
+     "detail": "600 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -810,7 +810,7 @@
      "id": "lazy",
      "label": "Lazy-loading below-the-fold images",
      "status": "pass",
-     "detail": "8/14 lazy"
+     "detail": "14/20 lazy"
     },
     {
      "section": "6",
@@ -824,7 +824,7 @@
      "id": "img_dims",
      "label": "Images carry width & height (no layout shift)",
      "status": "pass",
-     "detail": "15/15"
+     "detail": "21/21"
     },
     {
      "section": "2",
@@ -852,7 +852,7 @@
      "id": "meta_description",
      "label": "Meta description (50–160 chars)",
      "status": "warn",
-     "detail": "272: $1 exclusive NFTs for gifts & communities: Qur'an & hadith calligraphy, living digital clo…"
+     "detail": "351: $1 exclusive NFTs for gifts & communities: Qur'an & hadith calligraphy, living digital clo…"
     },
     {
      "section": "3",
@@ -866,14 +866,14 @@
      "id": "h2",
      "label": "H2–H6 structure",
      "status": "pass",
-     "detail": "7 H2"
+     "detail": "8 H2"
     },
     {
      "section": "6",
      "id": "alt",
      "label": "Alt text on images",
      "status": "pass",
-     "detail": "0/15 missing alt"
+     "detail": "0/21 missing alt"
     },
     {
      "section": "6",
@@ -887,7 +887,7 @@
      "id": "internal_links",
      "label": "Internal links from the home page",
      "status": "pass",
-     "detail": "23 unique"
+     "detail": "31 unique"
     },
     {
      "section": "8",
@@ -1006,7 +1006,7 @@
      "id": "csp",
      "label": "Content-Security-Policy",
      "status": "pass",
-     "detail": "default-src 'self'; script-src 'nonce-P7Ger2uU0NdT0/yqGSkNDw==' 'strict-dynamic'"
+     "detail": "default-src 'self'; script-src 'nonce-41Myb5XR5/eF4MBB1qiEKg==' 'strict-dynamic'"
     },
     {
      "section": "14",
@@ -1103,8 +1103,8 @@
      "section": "3",
      "id": "unique_descriptions",
      "label": "Unique meta description on every page",
-     "status": "warn",
-     "detail": "1 duplicate, 0 missing"
+     "status": "pass",
+     "detail": "0 duplicate, 0 missing"
     },
     {
      "section": "3",
@@ -1125,7 +1125,7 @@
      "id": "desc_length_all",
      "label": "Descriptions ≤ 160 characters on every sampled page",
      "status": "warn",
-     "detail": "7/9 longer"
+     "detail": "1/9 longer"
     },
     {
      "section": "2",
@@ -1139,7 +1139,7 @@
      "id": "breadcrumbs",
      "label": "Breadcrumbs on inner pages",
      "status": "pass",
-     "detail": "6/8"
+     "detail": "8/8"
     },
     {
      "section": "2",
@@ -1152,15 +1152,15 @@
      "section": "2",
      "id": "perf_score",
      "label": "Performance score (mobile)",
-     "status": "warn",
-     "detail": "80/100 — Lighthouse (runner)"
+     "status": "pass",
+     "detail": "90/100 — Lighthouse (runner)"
     },
     {
      "section": "2",
      "id": "lcp",
      "label": "LCP ≤ 2.5 s",
-     "status": "fail",
-     "detail": "4.90 s lab"
+     "status": "warn",
+     "detail": "3.54 s lab"
     },
     {
      "section": "2",
@@ -1174,7 +1174,7 @@
      "id": "inp",
      "label": "INP ≤ 200 ms (TBT as lab proxy)",
      "status": "pass",
-     "detail": "TBT 113 ms lab (no field data yet)"
+     "detail": "TBT 48 ms lab (no field data yet)"
     },
     {
      "section": "4",
@@ -1237,70 +1237,70 @@
     {
      "url": "https://axto.io/en",
      "title": "AXTO — A living digital museum — moving works, limited editions",
-     "desc": "$1 exclusive NFTs for gifts & communities: Qur'an & hadith calligraphy, living digital clocks, stamps & figures on Base. Pay in AXTO coin, send to many wallets with no gas, withdraw one by one or in bulk. A member market & public collections from $1 to $10,000 on OpenSea.",
+     "desc": "$1 exclusive NFTs for gifts & communities: Qur'an & hadith calligraphy, living digital clocks, stamps & figures on Base. Pay in AXTO coin or straight with crypto, fill a cart and buy in bulk, send to many wallets with no gas, withdraw one by one or in bulk — gas covered by axto.io. A member market & public collections from $10 to $10,000 on OpenSea.",
      "h1": 1
     },
     {
-     "url": "https://axto.io/id",
+     "url": "https://axto.io/id/mahakarya/1",
      "status": 200,
-     "title": "AXTO — Museum digital hidup — karya bergerak, edisi terbatas",
-     "desc": "NFT eksklusif $1 untuk hadiah & komunitas: kaligrafi Al-Qur'an & hadits, jam digital hidup, prangko & figur di jaringan Base. Bayar koin AXTO, kirim ke banyak wallet tanpa gas, WD satuan atau massal. Pasar member & koleksi publik $1–$10.000 di OpenSea.",
+     "title": "Napas Seratus Ribu Warna — Mahakarya M01 · $1.000.000 · AXTO",
+     "desc": "Sebuah inti cahaya putih hangat menghembuskan napas di tengah gelap nila, dan tiga lengan spiral terurai darinya melintasi seluruh spektrum, setiap rona luruh k",
      "h1": 1
     },
     {
-     "url": "https://axto.io/id/eksklusif",
+     "url": "https://axto.io/id/mahakarya/2",
      "status": 200,
-     "title": "Marketplace Eksklusif axto.io · AXTO",
-     "desc": "Toko resmi axto.io: 5 koleksi × 10.000 karya, setiap karya 10 edisi. Harga tetap $1 per edisi, dibayar koin AXTO — hadiah kecil yang bermakna, mudah dibagikan k",
+     "title": "Taman yang Melukis Dirinya — Mahakarya M02 · $1.000.000 · AXTO",
+     "desc": "Taman yang Melukis Dirinya: cahaya mengalir yang mekar dan melipat dirinya sendiri. Dari jauh, seratus ribu petak menjadi satu lukisan; dari dekat, setiap petak",
      "h1": 1
     },
     {
-     "url": "https://axto.io/id/pasar-member",
+     "url": "https://axto.io/id/mahakarya/3",
      "status": 200,
-     "title": "Pasar Member · AXTO",
-     "desc": "Jual-beli edisi eksklusif antar member dengan koin AXTO. Penjual memilih: harga tetap, lelang, penawaran, atau harga tetap + penawaran. Penjual menerima 90%, fe",
+     "title": "Aurora Piksel Hidup — Mahakarya M03 · $1.000.000 · AXTO",
+     "desc": "Tiga tirai aurora, hijau di tepinya lalu menanjak melalui sian dan ungu menuju magenta, menyapu malam nila yang pekat ke arah korona keemasan yang berpusar. Di",
      "h1": 1
     },
     {
-     "url": "https://axto.io/id/opensea",
+     "url": "https://axto.io/id/mahakarya/4",
      "status": 200,
-     "title": "Marketplace OpenSea AXTO — NFT jam, prangko, kaligrafi Al-Qur'an & hadits, figur · AXTO",
-     "desc": "Koleksi publik NFT AXTO di jaringan Base: jam digital hidup, prangko, kaligrafi Al-Qur'an per surah, kaligrafi hadits & figur animasi — edisi 1–10 per karya, harga tetap $1–$10.000 menurut kelangkaan, segera hadir di OpenSea (jaringan Base).",
+     "title": "Simfoni Cahaya Mengalir — Mahakarya M04 · $1.000.000 · AXTO",
+     "desc": "Tujuh pita cahaya berwarna jingga keemasan, merah saga, biru kobalt, dan krem melintasi langit tengah malam bagai garis paranada yang hidup, bertemu pada satu b",
      "h1": 1
     },
     {
-     "url": "https://axto.io/id/koin",
+     "url": "https://axto.io/id/mahakarya/5",
      "status": 200,
-     "title": "Koin AXTO · AXTO",
-     "desc": "NFT eksklusif $1 untuk hadiah & komunitas: kaligrafi Al-Qur'an & hadits, jam digital hidup, prangko & figur di jaringan Base. Bayar koin AXTO, kirim ke banyak wallet tanpa gas, WD satuan atau massal. Pasar member & koleksi publik $1–$10.000 di OpenSea.",
+     "title": "Mekar Tanpa Akhir — Mahakarya M05 · $1.000.000 · AXTO",
+     "desc": "Mekar Tanpa Akhir: cahaya mengalir yang mekar dan melipat dirinya sendiri. Dari jauh, seratus ribu petak menjadi satu lukisan; dari dekat, setiap petak bergerak",
      "h1": 1
     },
     {
-     "url": "https://axto.io/id/c/time",
+     "url": "https://axto.io/id/mahakarya/6",
      "status": 200,
-     "title": "NFT Jam Digital Hidup — 5.000 karya edisi terbatas · AXTO",
-     "desc": "NFT Jam Digital Hidup di jaringan Base: 5.000 karya pilihan, jam digital yang menunjukkan waktu nyata, edisi 1–10 per karya, harga tetap $1–$10.000 menurut kelangkaan, segera hadir di OpenSea (jaringan Base). Telusuri per galeri & seri.",
+     "title": "Monumen Cahaya Terlipat — Mahakarya M06 · $1.000.000 · AXTO",
+     "desc": "Monumen Cahaya Terlipat: bentuk-bentuk pahatan yang menangkap satu sorot cahaya miring. Dari jauh, seratus ribu petak menjadi satu lukisan; dari dekat, setiap p",
      "h1": 1
     },
     {
-     "url": "https://axto.io/id/c/stamp",
+     "url": "https://axto.io/id/mahakarya/7",
      "status": 200,
-     "title": "NFT Prangko Digital — 5.000 karya edisi terbatas · AXTO",
-     "desc": "NFT Prangko Digital di jaringan Base: 5.000 karya pilihan, prangko digital dari negeri imajiner, diukir vektor, edisi 1–10 per karya, harga tetap $1–$10.000 menurut kelangkaan, segera hadir di OpenSea (jaringan Base). Telusuri per galeri & seri.",
+     "title": "Kolosus Kristal — Mahakarya M07 · $1.000.000 · AXTO",
+     "desc": "Kolosus Kristal: bentuk-bentuk pahatan yang menangkap satu sorot cahaya miring. Dari jauh, seratus ribu petak menjadi satu lukisan; dari dekat, setiap petak ber",
      "h1": 1
     },
     {
-     "url": "https://axto.io/id/c/quran",
+     "url": "https://axto.io/id/mahakarya/8",
      "status": 200,
-     "title": "NFT Kaligrafi Al-Qur'an — 5.000 karya edisi terbatas · AXTO",
-     "desc": "NFT Kaligrafi Al-Qur'an di jaringan Base: 5.000 karya pilihan, kaligrafi Al-Qur'an 3D dengan bacaan qari dan penunjuk kata, edisi 1–10 per karya, harga tetap $1–$10.000 menurut kelangkaan, segera hadir di OpenSea (jaringan Base). Telusuri per galeri & seri.",
+     "title": "Pasang Marmer — Mahakarya M08 · $1.000.000 · AXTO",
+     "desc": "Pasang Marmer: bentuk-bentuk pahatan yang menangkap satu sorot cahaya miring. Dari jauh, seratus ribu petak menjadi satu lukisan; dari dekat, setiap petak berge",
      "h1": 1
     }
    ],
-   "score": 84,
-   "pass": 55,
-   "fail": 6,
-   "warn": 12,
+   "score": 86,
+   "pass": 58,
+   "fail": 5,
+   "warn": 10,
    "manual": 9
   },
   {
@@ -1440,7 +1440,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "406 ms (from a GitHub runner)"
+     "detail": "672 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -1803,15 +1803,15 @@
      "section": "2",
      "id": "perf_score",
      "label": "Performance score (mobile)",
-     "status": "pass",
-     "detail": "92/100 — Lighthouse (runner)"
+     "status": "warn",
+     "detail": "81/100 — Lighthouse (runner)"
     },
     {
      "section": "2",
      "id": "lcp",
      "label": "LCP ≤ 2.5 s",
-     "status": "warn",
-     "detail": "2.90 s lab"
+     "status": "fail",
+     "detail": "4.69 s lab"
     },
     {
      "section": "2",
@@ -1825,7 +1825,7 @@
      "id": "inp",
      "label": "INP ≤ 200 ms (TBT as lab proxy)",
      "status": "pass",
-     "detail": "TBT 167 ms lab (no field data yet)"
+     "detail": "TBT 109 ms lab (no field data yet)"
     },
     {
      "section": "4",
@@ -1948,9 +1948,9 @@
      "h1": 1
     }
    ],
-   "score": 87,
-   "pass": 59,
-   "fail": 6,
+   "score": 86,
+   "pass": 58,
+   "fail": 7,
    "warn": 6,
    "manual": 10
   },
@@ -2091,7 +2091,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "72 ms (from a GitHub runner)"
+     "detail": "96 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -2455,14 +2455,14 @@
      "id": "perf_score",
      "label": "Performance score (mobile)",
      "status": "warn",
-     "detail": "84/100 — Lighthouse (runner)"
+     "detail": "61/100 — Lighthouse (runner)"
     },
     {
      "section": "2",
      "id": "lcp",
      "label": "LCP ≤ 2.5 s",
-     "status": "warn",
-     "detail": "2.77 s lab"
+     "status": "fail",
+     "detail": "5.83 s lab"
     },
     {
      "section": "2",
@@ -2476,7 +2476,7 @@
      "id": "inp",
      "label": "INP ≤ 200 ms (TBT as lab proxy)",
      "status": "pass",
-     "detail": "TBT 77 ms lab (no field data yet)"
+     "detail": "TBT 52 ms lab (no field data yet)"
     },
     {
      "section": "4",
@@ -2599,10 +2599,10 @@
      "h1": 1
     }
    ],
-   "score": 95,
+   "score": 94,
    "pass": 65,
-   "fail": 1,
-   "warn": 5,
+   "fail": 2,
+   "warn": 4,
    "manual": 10
   },
   {
@@ -2741,8 +2741,8 @@
      "section": "2",
      "id": "ttfb",
      "label": "Server response time",
-     "status": "pass",
-     "detail": "547 ms (from a GitHub runner)"
+     "status": "warn",
+     "detail": "882 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -3105,15 +3105,15 @@
      "section": "2",
      "id": "perf_score",
      "label": "Performance score (mobile)",
-     "status": "fail",
-     "detail": "47/100 — Lighthouse (runner)"
+     "status": "warn",
+     "detail": "55/100 — Lighthouse (runner)"
     },
     {
      "section": "2",
      "id": "lcp",
      "label": "LCP ≤ 2.5 s",
      "status": "fail",
-     "detail": "13.23 s lab"
+     "detail": "12.77 s lab"
     },
     {
      "section": "2",
@@ -3126,8 +3126,8 @@
      "section": "2",
      "id": "inp",
      "label": "INP ≤ 200 ms (TBT as lab proxy)",
-     "status": "fail",
-     "detail": "TBT 873 ms lab (no field data yet)"
+     "status": "warn",
+     "detail": "TBT 480 ms lab (no field data yet)"
     },
     {
      "section": "4",
@@ -3250,10 +3250,10 @@
      "h1": 1
     }
    ],
-   "score": 90,
-   "pass": 62,
-   "fail": 4,
-   "warn": 6,
+   "score": 91,
+   "pass": 61,
+   "fail": 2,
+   "warn": 9,
    "manual": 10
   },
   {
@@ -3392,8 +3392,8 @@
      "section": "2",
      "id": "ttfb",
      "label": "Server response time",
-     "status": "pass",
-     "detail": "672 ms (from a GitHub runner)"
+     "status": "warn",
+     "detail": "843 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -3757,14 +3757,14 @@
      "id": "perf_score",
      "label": "Performance score (mobile)",
      "status": "warn",
-     "detail": "75/100 — Lighthouse (runner)"
+     "detail": "69/100 — Lighthouse (runner)"
     },
     {
      "section": "2",
      "id": "lcp",
      "label": "LCP ≤ 2.5 s",
      "status": "fail",
-     "detail": "4.78 s lab"
+     "detail": "6.46 s lab"
     },
     {
      "section": "2",
@@ -3778,7 +3778,7 @@
      "id": "inp",
      "label": "INP ≤ 200 ms (TBT as lab proxy)",
      "status": "warn",
-     "detail": "TBT 279 ms lab (no field data yet)"
+     "detail": "TBT 300 ms lab (no field data yet)"
     },
     {
      "section": "4",
@@ -3901,10 +3901,10 @@
      "h1": 1
     }
    ],
-   "score": 90,
-   "pass": 59,
+   "score": 89,
+   "pass": 58,
    "fail": 2,
-   "warn": 11,
+   "warn": 12,
    "manual": 10
   },
   {
@@ -4044,7 +4044,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "582 ms (from a GitHub runner)"
+     "detail": "557 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -4674,7 +4674,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "730 ms (from a GitHub runner)"
+     "detail": "664 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -5303,8 +5303,8 @@
      "section": "2",
      "id": "ttfb",
      "label": "Server response time",
-     "status": "pass",
-     "detail": "658 ms (from a GitHub runner)"
+     "status": "warn",
+     "detail": "882 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -5792,9 +5792,9 @@
     }
    ],
    "score": 87,
-   "pass": 56,
+   "pass": 55,
    "fail": 6,
-   "warn": 5,
+   "warn": 6,
    "manual": 11
   },
   {
@@ -5933,8 +5933,8 @@
      "section": "2",
      "id": "ttfb",
      "label": "Server response time",
-     "status": "warn",
-     "detail": "806 ms (from a GitHub runner)"
+     "status": "pass",
+     "detail": "662 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -6422,9 +6422,9 @@
     }
    ],
    "score": 87,
-   "pass": 55,
+   "pass": 56,
    "fail": 6,
-   "warn": 6,
+   "warn": 5,
    "manual": 11
   },
   {
@@ -6564,7 +6564,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "580 ms (from a GitHub runner)"
+     "detail": "576 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -7193,8 +7193,8 @@
      "section": "2",
      "id": "ttfb",
      "label": "Server response time",
-     "status": "pass",
-     "detail": "785 ms (from a GitHub runner)"
+     "status": "warn",
+     "detail": "1171 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -7682,9 +7682,9 @@
     }
    ],
    "score": 88,
-   "pass": 56,
+   "pass": 55,
    "fail": 4,
-   "warn": 8,
+   "warn": 9,
    "manual": 11
   },
   {
@@ -7768,7 +7768,7 @@
      "id": "sitemap",
      "label": "XML sitemap",
      "status": "pass",
-     "detail": "HTTP 200 https://byodd.de/sitemap.xml — 63 URLs"
+     "detail": "HTTP 200 https://byodd.de/sitemap.xml — 126 URLs"
     },
     {
      "section": "16",
@@ -7824,7 +7824,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "181 ms (from a GitHub runner)"
+     "detail": "123 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -7922,7 +7922,7 @@
      "id": "internal_links",
      "label": "Internal links from the home page",
      "status": "pass",
-     "detail": "64 unique"
+     "detail": "65 unique"
     },
     {
      "section": "8",
@@ -7935,8 +7935,8 @@
      "section": "8",
      "id": "hreflang",
      "label": "hreflang for language versions",
-     "status": "manual",
-     "detail": "none — needed only if the site serves several languages"
+     "status": "pass",
+     "detail": "de, en, x-default"
     },
     {
      "section": "5",
@@ -8312,10 +8312,10 @@
     }
    ],
    "score": 93,
-   "pass": 61,
+   "pass": 62,
    "fail": 4,
    "warn": 2,
-   "manual": 11
+   "manual": 10
   },
   {
    "domain": "byoxy.de",
@@ -8398,7 +8398,7 @@
      "id": "sitemap",
      "label": "XML sitemap",
      "status": "pass",
-     "detail": "HTTP 200 https://byoxy.de/sitemap.xml — 68 URLs"
+     "detail": "HTTP 200 https://byoxy.de/sitemap.xml — 136 URLs"
     },
     {
      "section": "16",
@@ -8454,7 +8454,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "150 ms (from a GitHub runner)"
+     "detail": "159 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -8552,7 +8552,7 @@
      "id": "internal_links",
      "label": "Internal links from the home page",
      "status": "pass",
-     "detail": "69 unique"
+     "detail": "70 unique"
     },
     {
      "section": "8",
@@ -8565,8 +8565,8 @@
      "section": "8",
      "id": "hreflang",
      "label": "hreflang for language versions",
-     "status": "manual",
-     "detail": "none — needed only if the site serves several languages"
+     "status": "pass",
+     "detail": "de, en, x-default"
     },
     {
      "section": "5",
@@ -8942,10 +8942,10 @@
     }
    ],
    "score": 93,
-   "pass": 61,
+   "pass": 62,
    "fail": 4,
    "warn": 2,
-   "manual": 11
+   "manual": 10
   },
   {
    "domain": "byoy.de",
@@ -9028,7 +9028,7 @@
      "id": "sitemap",
      "label": "XML sitemap",
      "status": "pass",
-     "detail": "HTTP 200 https://byoy.de/sitemap.xml — 68 URLs"
+     "detail": "HTTP 200 https://byoy.de/sitemap.xml — 136 URLs"
     },
     {
      "section": "16",
@@ -9084,7 +9084,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "326 ms (from a GitHub runner)"
+     "detail": "100 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -9182,7 +9182,7 @@
      "id": "internal_links",
      "label": "Internal links from the home page",
      "status": "pass",
-     "detail": "69 unique"
+     "detail": "70 unique"
     },
     {
      "section": "8",
@@ -9195,8 +9195,8 @@
      "section": "8",
      "id": "hreflang",
      "label": "hreflang for language versions",
-     "status": "manual",
-     "detail": "none — needed only if the site serves several languages"
+     "status": "pass",
+     "detail": "de, en, x-default"
     },
     {
      "section": "5",
@@ -9572,10 +9572,10 @@
     }
    ],
    "score": 93,
-   "pass": 61,
+   "pass": 62,
    "fail": 4,
    "warn": 2,
-   "manual": 11
+   "manual": 10
   },
   {
    "domain": "nexvilo.de",
@@ -9658,7 +9658,7 @@
      "id": "sitemap",
      "label": "XML sitemap",
      "status": "pass",
-     "detail": "HTTP 200 https://nexvilo.de/sitemap.xml — 62 URLs"
+     "detail": "HTTP 200 https://nexvilo.de/sitemap.xml — 124 URLs"
     },
     {
      "section": "16",
@@ -9714,7 +9714,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "164 ms (from a GitHub runner)"
+     "detail": "146 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -9812,7 +9812,7 @@
      "id": "internal_links",
      "label": "Internal links from the home page",
      "status": "pass",
-     "detail": "63 unique"
+     "detail": "64 unique"
     },
     {
      "section": "8",
@@ -9825,8 +9825,8 @@
      "section": "8",
      "id": "hreflang",
      "label": "hreflang for language versions",
-     "status": "manual",
-     "detail": "none — needed only if the site serves several languages"
+     "status": "pass",
+     "detail": "de, en, x-default"
     },
     {
      "section": "5",
@@ -10202,10 +10202,10 @@
     }
    ],
    "score": 93,
-   "pass": 61,
+   "pass": 62,
    "fail": 4,
    "warn": 2,
-   "manual": 11
+   "manual": 10
   },
   {
    "domain": "qarf.de",
@@ -10288,7 +10288,7 @@
      "id": "sitemap",
      "label": "XML sitemap",
      "status": "pass",
-     "detail": "HTTP 200 https://qarf.de/sitemap.xml — 58 URLs"
+     "detail": "HTTP 200 https://qarf.de/sitemap.xml — 116 URLs"
     },
     {
      "section": "16",
@@ -10344,7 +10344,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "486 ms (from a GitHub runner)"
+     "detail": "147 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -10442,7 +10442,7 @@
      "id": "internal_links",
      "label": "Internal links from the home page",
      "status": "pass",
-     "detail": "59 unique"
+     "detail": "60 unique"
     },
     {
      "section": "8",
@@ -10455,8 +10455,8 @@
      "section": "8",
      "id": "hreflang",
      "label": "hreflang for language versions",
-     "status": "manual",
-     "detail": "none — needed only if the site serves several languages"
+     "status": "pass",
+     "detail": "de, en, x-default"
     },
     {
      "section": "5",
@@ -10832,10 +10832,10 @@
     }
    ],
    "score": 93,
-   "pass": 61,
+   "pass": 62,
    "fail": 4,
    "warn": 2,
-   "manual": 11
+   "manual": 10
   },
   {
    "domain": "qulen.de",
@@ -10918,7 +10918,7 @@
      "id": "sitemap",
      "label": "XML sitemap",
      "status": "pass",
-     "detail": "HTTP 200 https://qulen.de/sitemap.xml — 58 URLs"
+     "detail": "HTTP 200 https://qulen.de/sitemap.xml — 116 URLs"
     },
     {
      "section": "16",
@@ -10974,7 +10974,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "203 ms (from a GitHub runner)"
+     "detail": "160 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -11072,7 +11072,7 @@
      "id": "internal_links",
      "label": "Internal links from the home page",
      "status": "pass",
-     "detail": "60 unique"
+     "detail": "61 unique"
     },
     {
      "section": "8",
@@ -11085,8 +11085,8 @@
      "section": "8",
      "id": "hreflang",
      "label": "hreflang for language versions",
-     "status": "manual",
-     "detail": "none — needed only if the site serves several languages"
+     "status": "pass",
+     "detail": "de, en, x-default"
     },
     {
      "section": "5",
@@ -11462,10 +11462,10 @@
     }
    ],
    "score": 93,
-   "pass": 61,
+   "pass": 62,
    "fail": 4,
    "warn": 2,
-   "manual": 11
+   "manual": 10
   },
   {
    "domain": "qurm.de",
@@ -11548,7 +11548,7 @@
      "id": "sitemap",
      "label": "XML sitemap",
      "status": "pass",
-     "detail": "HTTP 200 https://qurm.de/sitemap.xml — 63 URLs"
+     "detail": "HTTP 200 https://qurm.de/sitemap.xml — 126 URLs"
     },
     {
      "section": "16",
@@ -11604,7 +11604,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "323 ms (from a GitHub runner)"
+     "detail": "178 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -11702,7 +11702,7 @@
      "id": "internal_links",
      "label": "Internal links from the home page",
      "status": "pass",
-     "detail": "64 unique"
+     "detail": "65 unique"
     },
     {
      "section": "8",
@@ -11715,8 +11715,8 @@
      "section": "8",
      "id": "hreflang",
      "label": "hreflang for language versions",
-     "status": "manual",
-     "detail": "none — needed only if the site serves several languages"
+     "status": "pass",
+     "detail": "de, en, x-default"
     },
     {
      "section": "5",
@@ -12092,10 +12092,10 @@
     }
    ],
    "score": 93,
-   "pass": 61,
+   "pass": 62,
    "fail": 4,
    "warn": 2,
-   "manual": 11
+   "manual": 10
   },
   {
    "domain": "rubiy.de",
@@ -12178,7 +12178,7 @@
      "id": "sitemap",
      "label": "XML sitemap",
      "status": "pass",
-     "detail": "HTTP 200 https://rubiy.de/sitemap.xml — 58 URLs"
+     "detail": "HTTP 200 https://rubiy.de/sitemap.xml — 116 URLs"
     },
     {
      "section": "16",
@@ -12234,7 +12234,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "149 ms (from a GitHub runner)"
+     "detail": "159 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -12332,7 +12332,7 @@
      "id": "internal_links",
      "label": "Internal links from the home page",
      "status": "pass",
-     "detail": "59 unique"
+     "detail": "60 unique"
     },
     {
      "section": "8",
@@ -12345,8 +12345,8 @@
      "section": "8",
      "id": "hreflang",
      "label": "hreflang for language versions",
-     "status": "manual",
-     "detail": "none — needed only if the site serves several languages"
+     "status": "pass",
+     "detail": "de, en, x-default"
     },
     {
      "section": "5",
@@ -12722,10 +12722,10 @@
     }
    ],
    "score": 93,
-   "pass": 61,
+   "pass": 62,
    "fail": 4,
    "warn": 2,
-   "manual": 11
+   "manual": 10
   },
   {
    "domain": "velnixo.de",
@@ -12808,7 +12808,7 @@
      "id": "sitemap",
      "label": "XML sitemap",
      "status": "pass",
-     "detail": "HTTP 200 https://velnixo.de/sitemap.xml — 67 URLs"
+     "detail": "HTTP 200 https://velnixo.de/sitemap.xml — 134 URLs"
     },
     {
      "section": "16",
@@ -12864,7 +12864,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "198 ms (from a GitHub runner)"
+     "detail": "176 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -12962,7 +12962,7 @@
      "id": "internal_links",
      "label": "Internal links from the home page",
      "status": "pass",
-     "detail": "68 unique"
+     "detail": "69 unique"
     },
     {
      "section": "8",
@@ -12975,8 +12975,8 @@
      "section": "8",
      "id": "hreflang",
      "label": "hreflang for language versions",
-     "status": "manual",
-     "detail": "none — needed only if the site serves several languages"
+     "status": "pass",
+     "detail": "de, en, x-default"
     },
     {
      "section": "5",
@@ -13352,10 +13352,10 @@
     }
    ],
    "score": 93,
-   "pass": 61,
+   "pass": 62,
    "fail": 4,
    "warn": 2,
-   "manual": 11
+   "manual": 10
   },
   {
    "domain": "zavik.de",
@@ -13438,7 +13438,7 @@
      "id": "sitemap",
      "label": "XML sitemap",
      "status": "pass",
-     "detail": "HTTP 200 https://zavik.de/sitemap.xml — 63 URLs"
+     "detail": "HTTP 200 https://zavik.de/sitemap.xml — 126 URLs"
     },
     {
      "section": "16",
@@ -13494,7 +13494,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "267 ms (from a GitHub runner)"
+     "detail": "196 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -13592,7 +13592,7 @@
      "id": "internal_links",
      "label": "Internal links from the home page",
      "status": "pass",
-     "detail": "64 unique"
+     "detail": "65 unique"
     },
     {
      "section": "8",
@@ -13605,8 +13605,8 @@
      "section": "8",
      "id": "hreflang",
      "label": "hreflang for language versions",
-     "status": "manual",
-     "detail": "none — needed only if the site serves several languages"
+     "status": "pass",
+     "detail": "de, en, x-default"
     },
     {
      "section": "5",
@@ -13982,10 +13982,10 @@
     }
    ],
    "score": 93,
-   "pass": 61,
+   "pass": 62,
    "fail": 4,
    "warn": 2,
-   "manual": 11
+   "manual": 10
   },
   {
    "domain": "zevok.de",
@@ -14068,7 +14068,7 @@
      "id": "sitemap",
      "label": "XML sitemap",
      "status": "pass",
-     "detail": "HTTP 200 https://zevok.de/sitemap.xml — 63 URLs"
+     "detail": "HTTP 200 https://zevok.de/sitemap.xml — 126 URLs"
     },
     {
      "section": "16",
@@ -14124,7 +14124,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "206 ms (from a GitHub runner)"
+     "detail": "230 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -14222,7 +14222,7 @@
      "id": "internal_links",
      "label": "Internal links from the home page",
      "status": "pass",
-     "detail": "64 unique"
+     "detail": "65 unique"
     },
     {
      "section": "8",
@@ -14235,8 +14235,8 @@
      "section": "8",
      "id": "hreflang",
      "label": "hreflang for language versions",
-     "status": "manual",
-     "detail": "none — needed only if the site serves several languages"
+     "status": "pass",
+     "detail": "de, en, x-default"
     },
     {
      "section": "5",
@@ -14612,10 +14612,10 @@
     }
    ],
    "score": 93,
-   "pass": 61,
+   "pass": 62,
    "fail": 4,
    "warn": 2,
-   "manual": 11
+   "manual": 10
   },
   {
    "domain": "zoevian.de",
@@ -14698,7 +14698,7 @@
      "id": "sitemap",
      "label": "XML sitemap",
      "status": "pass",
-     "detail": "HTTP 200 https://zoevian.de/sitemap.xml — 62 URLs"
+     "detail": "HTTP 200 https://zoevian.de/sitemap.xml — 124 URLs"
     },
     {
      "section": "16",
@@ -14754,7 +14754,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "152 ms (from a GitHub runner)"
+     "detail": "299 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -14852,7 +14852,7 @@
      "id": "internal_links",
      "label": "Internal links from the home page",
      "status": "pass",
-     "detail": "63 unique"
+     "detail": "64 unique"
     },
     {
      "section": "8",
@@ -14865,8 +14865,8 @@
      "section": "8",
      "id": "hreflang",
      "label": "hreflang for language versions",
-     "status": "manual",
-     "detail": "none — needed only if the site serves several languages"
+     "status": "pass",
+     "detail": "de, en, x-default"
     },
     {
      "section": "5",
@@ -15242,10 +15242,10 @@
     }
    ],
    "score": 93,
-   "pass": 61,
+   "pass": 62,
    "fail": 4,
    "warn": 2,
-   "manual": 11
+   "manual": 10
   },
   {
    "domain": "zolun.de",
@@ -15328,7 +15328,7 @@
      "id": "sitemap",
      "label": "XML sitemap",
      "status": "pass",
-     "detail": "HTTP 200 https://zolun.de/sitemap.xml — 58 URLs"
+     "detail": "HTTP 200 https://zolun.de/sitemap.xml — 116 URLs"
     },
     {
      "section": "16",
@@ -15384,7 +15384,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "158 ms (from a GitHub runner)"
+     "detail": "103 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -15482,7 +15482,7 @@
      "id": "internal_links",
      "label": "Internal links from the home page",
      "status": "pass",
-     "detail": "59 unique"
+     "detail": "60 unique"
     },
     {
      "section": "8",
@@ -15495,8 +15495,8 @@
      "section": "8",
      "id": "hreflang",
      "label": "hreflang for language versions",
-     "status": "manual",
-     "detail": "none — needed only if the site serves several languages"
+     "status": "pass",
+     "detail": "de, en, x-default"
     },
     {
      "section": "5",
@@ -15872,10 +15872,10 @@
     }
    ],
    "score": 93,
-   "pass": 61,
+   "pass": 62,
    "fail": 4,
    "warn": 2,
-   "manual": 11
+   "manual": 10
   },
   {
    "domain": "zufiq.de",
@@ -15958,7 +15958,7 @@
      "id": "sitemap",
      "label": "XML sitemap",
      "status": "pass",
-     "detail": "HTTP 200 https://zufiq.de/sitemap.xml — 58 URLs"
+     "detail": "HTTP 200 https://zufiq.de/sitemap.xml — 116 URLs"
     },
     {
      "section": "16",
@@ -16014,7 +16014,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "160 ms (from a GitHub runner)"
+     "detail": "245 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -16112,7 +16112,7 @@
      "id": "internal_links",
      "label": "Internal links from the home page",
      "status": "pass",
-     "detail": "60 unique"
+     "detail": "61 unique"
     },
     {
      "section": "8",
@@ -16125,8 +16125,8 @@
      "section": "8",
      "id": "hreflang",
      "label": "hreflang for language versions",
-     "status": "manual",
-     "detail": "none — needed only if the site serves several languages"
+     "status": "pass",
+     "detail": "de, en, x-default"
     },
     {
      "section": "5",
@@ -16502,10 +16502,10 @@
     }
    ],
    "score": 93,
-   "pass": 61,
+   "pass": 62,
    "fail": 4,
    "warn": 2,
-   "manual": 11
+   "manual": 10
   },
   {
    "domain": "zuvik.de",
@@ -16588,7 +16588,7 @@
      "id": "sitemap",
      "label": "XML sitemap",
      "status": "pass",
-     "detail": "HTTP 200 https://zuvik.de/sitemap.xml — 57 URLs"
+     "detail": "HTTP 200 https://zuvik.de/sitemap.xml — 114 URLs"
     },
     {
      "section": "16",
@@ -16644,7 +16644,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "164 ms (from a GitHub runner)"
+     "detail": "279 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -16742,7 +16742,7 @@
      "id": "internal_links",
      "label": "Internal links from the home page",
      "status": "pass",
-     "detail": "58 unique"
+     "detail": "59 unique"
     },
     {
      "section": "8",
@@ -16755,8 +16755,8 @@
      "section": "8",
      "id": "hreflang",
      "label": "hreflang for language versions",
-     "status": "manual",
-     "detail": "none — needed only if the site serves several languages"
+     "status": "pass",
+     "detail": "de, en, x-default"
     },
     {
      "section": "5",
@@ -17132,10 +17132,10 @@
     }
    ],
    "score": 93,
-   "pass": 61,
+   "pass": 62,
    "fail": 4,
    "warn": 2,
-   "manual": 11
+   "manual": 10
   },
   {
    "domain": "crone.skin",
@@ -17274,7 +17274,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "241 ms (from a GitHub runner)"
+     "detail": "95 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -17848,7 +17848,7 @@
      "id": "sitemap",
      "label": "XML sitemap",
      "status": "pass",
-     "detail": "HTTP 200 https://dai.lat/sitemap.xml — 57 URLs"
+     "detail": "HTTP 200 https://dai.lat/sitemap.xml — 114 URLs"
     },
     {
      "section": "16",
@@ -17904,7 +17904,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "93 ms (from a GitHub runner)"
+     "detail": "213 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -18002,7 +18002,7 @@
      "id": "internal_links",
      "label": "Internal links from the home page",
      "status": "pass",
-     "detail": "58 unique"
+     "detail": "59 unique"
     },
     {
      "section": "8",
@@ -18015,8 +18015,8 @@
      "section": "8",
      "id": "hreflang",
      "label": "hreflang for language versions",
-     "status": "manual",
-     "detail": "none — needed only if the site serves several languages"
+     "status": "pass",
+     "detail": "es, en, x-default"
     },
     {
      "section": "5",
@@ -18392,10 +18392,10 @@
     }
    ],
    "score": 97,
-   "pass": 64,
+   "pass": 65,
    "fail": 1,
    "warn": 2,
-   "manual": 11
+   "manual": 10
   },
   {
    "domain": "pab.lat",
@@ -18478,7 +18478,7 @@
      "id": "sitemap",
      "label": "XML sitemap",
      "status": "pass",
-     "detail": "HTTP 200 https://pab.lat/sitemap.xml — 57 URLs"
+     "detail": "HTTP 200 https://pab.lat/sitemap.xml — 114 URLs"
     },
     {
      "section": "16",
@@ -18534,7 +18534,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "75 ms (from a GitHub runner)"
+     "detail": "103 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -18632,7 +18632,7 @@
      "id": "internal_links",
      "label": "Internal links from the home page",
      "status": "pass",
-     "detail": "58 unique"
+     "detail": "59 unique"
     },
     {
      "section": "8",
@@ -18645,8 +18645,8 @@
      "section": "8",
      "id": "hreflang",
      "label": "hreflang for language versions",
-     "status": "manual",
-     "detail": "none — needed only if the site serves several languages"
+     "status": "pass",
+     "detail": "es, en, x-default"
     },
     {
      "section": "5",
@@ -19022,10 +19022,10 @@
     }
    ],
    "score": 97,
-   "pass": 64,
+   "pass": 65,
    "fail": 1,
    "warn": 2,
-   "manual": 11
+   "manual": 10
   },
   {
    "domain": "rough.lat",
@@ -19108,7 +19108,7 @@
      "id": "sitemap",
      "label": "XML sitemap",
      "status": "pass",
-     "detail": "HTTP 200 https://rough.lat/sitemap.xml — 81 URLs"
+     "detail": "HTTP 200 https://rough.lat/sitemap.xml — 162 URLs"
     },
     {
      "section": "16",
@@ -19164,7 +19164,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "399 ms (from a GitHub runner)"
+     "detail": "182 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -19262,7 +19262,7 @@
      "id": "internal_links",
      "label": "Internal links from the home page",
      "status": "pass",
-     "detail": "82 unique"
+     "detail": "83 unique"
     },
     {
      "section": "8",
@@ -19275,8 +19275,8 @@
      "section": "8",
      "id": "hreflang",
      "label": "hreflang for language versions",
-     "status": "manual",
-     "detail": "none — needed only if the site serves several languages"
+     "status": "pass",
+     "detail": "es, en, x-default"
     },
     {
      "section": "5",
@@ -19652,10 +19652,10 @@
     }
    ],
    "score": 97,
-   "pass": 64,
+   "pass": 65,
    "fail": 1,
    "warn": 2,
-   "manual": 11
+   "manual": 10
   },
   {
    "domain": "saved.lat",
@@ -19794,7 +19794,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "107 ms (from a GitHub runner)"
+     "detail": "143 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -20368,7 +20368,7 @@
      "id": "sitemap",
      "label": "XML sitemap",
      "status": "pass",
-     "detail": "HTTP 200 https://dawo.es/sitemap.xml — 62 URLs"
+     "detail": "HTTP 200 https://dawo.es/sitemap.xml — 124 URLs"
     },
     {
      "section": "16",
@@ -20424,7 +20424,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "85 ms (from a GitHub runner)"
+     "detail": "103 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -20522,7 +20522,7 @@
      "id": "internal_links",
      "label": "Internal links from the home page",
      "status": "pass",
-     "detail": "63 unique"
+     "detail": "64 unique"
     },
     {
      "section": "8",
@@ -20535,8 +20535,8 @@
      "section": "8",
      "id": "hreflang",
      "label": "hreflang for language versions",
-     "status": "manual",
-     "detail": "none — needed only if the site serves several languages"
+     "status": "pass",
+     "detail": "es, en, x-default"
     },
     {
      "section": "5",
@@ -20912,10 +20912,10 @@
     }
    ],
    "score": 97,
-   "pass": 64,
+   "pass": 65,
    "fail": 1,
    "warn": 2,
-   "manual": 11
+   "manual": 10
   },
   {
    "domain": "qkb.es",
@@ -20998,7 +20998,7 @@
      "id": "sitemap",
      "label": "XML sitemap",
      "status": "pass",
-     "detail": "HTTP 200 https://qkb.es/sitemap.xml — 57 URLs"
+     "detail": "HTTP 200 https://qkb.es/sitemap.xml — 114 URLs"
     },
     {
      "section": "16",
@@ -21054,7 +21054,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "82 ms (from a GitHub runner)"
+     "detail": "134 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -21152,7 +21152,7 @@
      "id": "internal_links",
      "label": "Internal links from the home page",
      "status": "pass",
-     "detail": "58 unique"
+     "detail": "59 unique"
     },
     {
      "section": "8",
@@ -21165,8 +21165,8 @@
      "section": "8",
      "id": "hreflang",
      "label": "hreflang for language versions",
-     "status": "manual",
-     "detail": "none — needed only if the site serves several languages"
+     "status": "pass",
+     "detail": "es, en, x-default"
     },
     {
      "section": "5",
@@ -21542,10 +21542,10 @@
     }
    ],
    "score": 97,
-   "pass": 64,
+   "pass": 65,
    "fail": 1,
    "warn": 2,
-   "manual": 11
+   "manual": 10
   },
   {
    "domain": "rough.es",
@@ -21628,7 +21628,7 @@
      "id": "sitemap",
      "label": "XML sitemap",
      "status": "pass",
-     "detail": "HTTP 200 https://rough.es/sitemap.xml — 57 URLs"
+     "detail": "HTTP 200 https://rough.es/sitemap.xml — 114 URLs"
     },
     {
      "section": "16",
@@ -21684,7 +21684,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "84 ms (from a GitHub runner)"
+     "detail": "90 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -21782,7 +21782,7 @@
      "id": "internal_links",
      "label": "Internal links from the home page",
      "status": "pass",
-     "detail": "58 unique"
+     "detail": "59 unique"
     },
     {
      "section": "8",
@@ -21795,8 +21795,8 @@
      "section": "8",
      "id": "hreflang",
      "label": "hreflang for language versions",
-     "status": "manual",
-     "detail": "none — needed only if the site serves several languages"
+     "status": "pass",
+     "detail": "es, en, x-default"
     },
     {
      "section": "5",
@@ -22172,10 +22172,10 @@
     }
    ],
    "score": 97,
-   "pass": 64,
+   "pass": 65,
    "fail": 1,
    "warn": 2,
-   "manual": 11
+   "manual": 10
   },
   {
    "domain": "xko.es",
@@ -22314,7 +22314,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "102 ms (from a GitHub runner)"
+     "detail": "151 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -22944,7 +22944,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "70 ms (from a GitHub runner)"
+     "detail": "145 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -23574,7 +23574,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "91 ms (from a GitHub runner)"
+     "detail": "390 ms (from a GitHub runner)"
     },
     {
      "section": "2",
