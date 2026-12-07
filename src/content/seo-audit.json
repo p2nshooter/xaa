@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T13:20:39.691Z",
+ "generatedAt": "2026-12-07T13:01:59.918Z",
  "sites": [
   {
    "domain": "xaa.es",
@@ -82,7 +82,7 @@
      "id": "sitemap",
      "label": "XML sitemap",
      "status": "pass",
-     "detail": "HTTP 200 https://xaa.es/sitemap.xml — 236 URLs"
+     "detail": "HTTP 200 https://xaa.es/sitemap.xml — 233 URLs"
     },
     {
      "section": "16",
@@ -137,8 +137,8 @@
      "section": "2",
      "id": "ttfb",
      "label": "Server response time",
-     "status": "fail",
-     "detail": "2498 ms (from a GitHub runner)"
+     "status": "warn",
+     "detail": "1064 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -502,14 +502,14 @@
      "id": "perf_score",
      "label": "Performance score (mobile)",
      "status": "warn",
-     "detail": "52/100 — Lighthouse (runner)"
+     "detail": "71/100 — Lighthouse (runner)"
     },
     {
      "section": "2",
      "id": "lcp",
      "label": "LCP ≤ 2.5 s",
      "status": "fail",
-     "detail": "5.00 s lab"
+     "detail": "5.19 s lab"
     },
     {
      "section": "2",
@@ -522,8 +522,8 @@
      "section": "2",
      "id": "inp",
      "label": "INP ≤ 200 ms (TBT as lab proxy)",
-     "status": "fail",
-     "detail": "TBT 1255 ms lab (no field data yet)"
+     "status": "warn",
+     "detail": "TBT 242 ms lab (no field data yet)"
     },
     {
      "section": "4",
@@ -646,45 +646,45 @@
      "h1": 1
     }
    ],
-   "score": 92,
+   "score": 94,
    "pass": 65,
-   "fail": 3,
-   "warn": 5,
+   "fail": 1,
+   "warn": 7,
    "manual": 9
   },
   {
    "domain": "axto.io",
    "repo": "p2nshooter/guardian-ai",
    "reachable": true,
-   "finalUrl": "https://axto.io/en",
+   "finalUrl": "https://axto.io/",
    "checks": [
     {
      "section": "1",
      "id": "https",
      "label": "HTTPS with a valid SSL certificate",
      "status": "pass",
-     "detail": "200 https://axto.io/en"
+     "detail": "200 https://axto.io/"
     },
     {
      "section": "1",
      "id": "http_redirect",
      "label": "HTTP redirects to HTTPS",
      "status": "pass",
-     "detail": "301 http://axto.io/ → 302 https://axto.io/ → 200 https://axto.io/en → https://axto.io/en"
+     "detail": "301 http://axto.io/ → 200 https://axto.io/ → https://axto.io/"
     },
     {
      "section": "2",
      "id": "redirect_chain",
      "label": "No redirect chains (≤1 hop to the final URL)",
-     "status": "warn",
-     "detail": "2 hop(s) from http://axto.io/"
+     "status": "pass",
+     "detail": "1 hop(s) from http://axto.io/"
     },
     {
      "section": "1",
      "id": "canonical_host",
      "label": "One canonical host (www ↔ apex redirect)",
      "status": "pass",
-     "detail": "www.axto.io → https://axto.io/en"
+     "detail": "www.axto.io → https://axto.io/"
     },
     {
      "section": "1",
@@ -705,7 +705,7 @@
      "id": "robots",
      "label": "robots.txt present",
      "status": "pass",
-     "detail": "12 lines"
+     "detail": "313 lines"
     },
     {
      "section": "16",
@@ -733,7 +733,7 @@
      "id": "sitemap",
      "label": "XML sitemap",
      "status": "pass",
-     "detail": "HTTP 200 https://axto.io/sitemap.xml — 12 child sitemaps"
+     "detail": "HTTP 200 https://axto.io/sitemap.xml — 598 URLs"
     },
     {
      "section": "16",
@@ -753,22 +753,22 @@
      "section": "1",
      "id": "real_404",
      "label": "Missing pages return a real 404",
-     "status": "fail",
-     "detail": "HTTP 200 (soft 404)"
+     "status": "pass",
+     "detail": "HTTP 404"
     },
     {
      "section": "2",
      "id": "canonical",
      "label": "Canonical URL on the home page",
      "status": "pass",
-     "detail": "https://axto.io/en"
+     "detail": "https://axto.io/"
     },
     {
      "section": "2",
      "id": "mobile",
      "label": "Mobile-friendly viewport",
      "status": "pass",
-     "detail": "width=device-width, initial-scale=1"
+     "detail": "width=device-width,initial-scale=1"
     },
     {
      "section": "2",
@@ -789,14 +789,14 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "600 ms (from a GitHub runner)"
+     "detail": "169 ms (from a GitHub runner)"
     },
     {
      "section": "2",
      "id": "html_cache",
      "label": "Browser/edge caching headers",
      "status": "pass",
-     "detail": "public, max-age=60"
+     "detail": "public, max-age=0, must-revalidate"
     },
     {
      "section": "2",
@@ -810,27 +810,27 @@
      "id": "lazy",
      "label": "Lazy-loading below-the-fold images",
      "status": "pass",
-     "detail": "14/20 lazy"
+     "detail": "61/63 lazy"
     },
     {
      "section": "6",
      "id": "webp",
      "label": "WebP / AVIF images",
-     "status": "warn",
-     "detail": "no WebP/AVIF found on the home page"
+     "status": "pass",
+     "detail": ""
     },
     {
      "section": "6",
      "id": "img_dims",
      "label": "Images carry width & height (no layout shift)",
-     "status": "pass",
-     "detail": "21/21"
+     "status": "warn",
+     "detail": "0/64"
     },
     {
      "section": "2",
      "id": "fonts",
      "label": "Fonts optimised (preload / font-display: swap)",
-     "status": "warn",
+     "status": "pass",
      "detail": ""
     },
     {
@@ -838,21 +838,21 @@
      "id": "indexable",
      "label": "Home page is indexable (no noindex)",
      "status": "pass",
-     "detail": "index, follow, max-image-preview:large"
+     "detail": "index,follow,max-image-preview:large"
     },
     {
      "section": "3",
      "id": "title",
      "label": "Title tag (10–60 chars)",
      "status": "warn",
-     "detail": "63: AXTO — A living digital museum — moving works, limited editions"
+     "detail": "65: AXTO — Museum NFT Hidup: Mahakarya Digital dengan Jaminan Buyback"
     },
     {
      "section": "3",
      "id": "meta_description",
      "label": "Meta description (50–160 chars)",
-     "status": "warn",
-     "detail": "351: $1 exclusive NFTs for gifts & communities: Qur'an & hadith calligraphy, living digital clo…"
+     "status": "pass",
+     "detail": "144: 219 mahakarya 1/1 dan 510.050.000 karya hidup di 56 galeri di jaringan Base. Harga tetap, …"
     },
     {
      "section": "3",
@@ -866,14 +866,14 @@
      "id": "h2",
      "label": "H2–H6 structure",
      "status": "pass",
-     "detail": "8 H2"
+     "detail": "7 H2"
     },
     {
      "section": "6",
      "id": "alt",
      "label": "Alt text on images",
      "status": "pass",
-     "detail": "0/21 missing alt"
+     "detail": "0/64 missing alt"
     },
     {
      "section": "6",
@@ -887,14 +887,14 @@
      "id": "internal_links",
      "label": "Internal links from the home page",
      "status": "pass",
-     "detail": "31 unique"
+     "detail": "92 unique"
     },
     {
      "section": "8",
      "id": "lang_attr",
      "label": "Language declared (<html lang>)",
      "status": "pass",
-     "detail": "en"
+     "detail": "id"
     },
     {
      "section": "8",
@@ -908,7 +908,7 @@
      "id": "jsonld",
      "label": "JSON-LD structured data",
      "status": "pass",
-     "detail": "Organization, WebSite, FAQPage, Question, Answer"
+     "detail": "Organization, WebSite, Museum, ItemList, ListItem, FAQPage, Question, Answer"
     },
     {
      "section": "5",
@@ -929,28 +929,28 @@
      "id": "og_title",
      "label": "og:title",
      "status": "pass",
-     "detail": "AXTO — A living digital museum — moving works, limited editions"
+     "detail": "AXTO — Museum NFT Hidup: Mahakarya Digital dengan Jaminan Buyback"
     },
     {
      "section": "17",
      "id": "og_description",
      "label": "og:description",
      "status": "pass",
-     "detail": "$1 exclusive NFTs for gifts & communities: Qur'an & hadith calligraphy, living digital clo"
+     "detail": "219 mahakarya 1/1 dan 510.050.000 karya hidup di 56 galeri di jaringan Base. Harga tetap, "
     },
     {
      "section": "17",
      "id": "og_image",
      "label": "og:image",
      "status": "pass",
-     "detail": "https://axto.io/logo-512.png"
+     "detail": "https://axto.io/media/art-nature/img/1.webp"
     },
     {
      "section": "17",
      "id": "og_url",
      "label": "og:url",
      "status": "pass",
-     "detail": "https://axto.io/en"
+     "detail": "https://axto.io/"
     },
     {
      "section": "17",
@@ -970,8 +970,8 @@
      "section": "14",
      "id": "hsts",
      "label": "HSTS header",
-     "status": "pass",
-     "detail": "max-age=63072000; includeSubDomains; preload"
+     "status": "fail",
+     "detail": "missing"
     },
     {
      "section": "14",
@@ -1005,657 +1005,6 @@
      "section": "14",
      "id": "csp",
      "label": "Content-Security-Policy",
-     "status": "pass",
-     "detail": "default-src 'self'; script-src 'nonce-41Myb5XR5/eF4MBB1qiEKg==' 'strict-dynamic'"
-    },
-    {
-     "section": "14",
-     "id": "mixed",
-     "label": "No mixed content",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "about",
-     "label": "About page",
-     "status": "fail",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "contact",
-     "label": "Contact page",
-     "status": "fail",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "privacy",
-     "label": "Privacy policy",
-     "status": "fail",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "terms",
-     "label": "Terms & conditions",
-     "status": "fail",
-     "detail": ""
-    },
-    {
-     "section": "19",
-     "id": "analytics",
-     "label": "Analytics installed",
-     "status": "pass",
-     "detail": "other analytics"
-    },
-    {
-     "section": "20",
-     "id": "periodic",
-     "label": "Periodic automated SEO audit",
-     "status": "pass",
-     "detail": "this weekly audit"
-    },
-    {
-     "section": "18",
-     "id": "llms_txt",
-     "label": "llms.txt for AI assistants",
-     "status": "warn",
-     "detail": "HTTP 200"
-    },
-    {
-     "section": "14",
-     "id": "security_txt",
-     "label": "security.txt (RFC 9116)",
-     "status": "warn",
-     "detail": "HTTP 200"
-    },
-    {
-     "section": "2",
-     "id": "manifest",
-     "label": "Web app manifest",
-     "status": "pass",
-     "detail": "/manifest.webmanifest"
-    },
-    {
-     "section": "6",
-     "id": "touch_icon",
-     "label": "apple-touch-icon (PNG)",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "17",
-     "id": "og_image_raster",
-     "label": "og:image is PNG / JPG / WebP (social apps ignore SVG)",
-     "status": "pass",
-     "detail": "https://axto.io/logo-512.png"
-    },
-    {
-     "section": "3",
-     "id": "unique_titles",
-     "label": "Unique title on every page",
-     "status": "pass",
-     "detail": "9 pages sampled; 0 duplicate, 0 missing"
-    },
-    {
-     "section": "3",
-     "id": "unique_descriptions",
-     "label": "Unique meta description on every page",
-     "status": "pass",
-     "detail": "0 duplicate, 0 missing"
-    },
-    {
-     "section": "3",
-     "id": "h1_all",
-     "label": "One H1 on every sampled page",
-     "status": "pass",
-     "detail": "0 page(s) with 0 or several H1"
-    },
-    {
-     "section": "3",
-     "id": "title_length_all",
-     "label": "Titles ≤ 60 characters on every sampled page",
-     "status": "warn",
-     "detail": "2/9, e.g. 63: AXTO — A living digital museum — moving works, limited editions"
-    },
-    {
-     "section": "3",
-     "id": "desc_length_all",
-     "label": "Descriptions ≤ 160 characters on every sampled page",
-     "status": "warn",
-     "detail": "1/9 longer"
-    },
-    {
-     "section": "2",
-     "id": "canonical_all",
-     "label": "Canonical on every sampled page",
-     "status": "pass",
-     "detail": "0 without"
-    },
-    {
-     "section": "3",
-     "id": "breadcrumbs",
-     "label": "Breadcrumbs on inner pages",
-     "status": "pass",
-     "detail": "8/8"
-    },
-    {
-     "section": "2",
-     "id": "broken",
-     "label": "Sitemap URLs load (no broken pages)",
-     "status": "pass",
-     "detail": "0/8 failing"
-    },
-    {
-     "section": "2",
-     "id": "perf_score",
-     "label": "Performance score (mobile)",
-     "status": "pass",
-     "detail": "90/100 — Lighthouse (runner)"
-    },
-    {
-     "section": "2",
-     "id": "lcp",
-     "label": "LCP ≤ 2.5 s",
-     "status": "warn",
-     "detail": "3.54 s lab"
-    },
-    {
-     "section": "2",
-     "id": "cls",
-     "label": "CLS ≤ 0.1",
-     "status": "pass",
-     "detail": "0.000 lab"
-    },
-    {
-     "section": "2",
-     "id": "inp",
-     "label": "INP ≤ 200 ms (TBT as lab proxy)",
-     "status": "pass",
-     "detail": "TBT 48 ms lab (no field data yet)"
-    },
-    {
-     "section": "4",
-     "id": "content_quality",
-     "label": "Original, useful content that answers search intent",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "4",
-     "id": "content_refresh",
-     "label": "Old content updated; thin/duplicate content removed",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "9",
-     "id": "topic_clusters",
-     "label": "Topic clusters: pillar pages + supporting articles",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "10",
-     "id": "backlinks",
-     "label": "Quality, relevant backlinks; no spam/PBN",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "10",
-     "id": "digital_pr",
-     "label": "Digital PR, brand mentions, official social profiles",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "11",
-     "id": "gbp",
-     "label": "Google Business Profile + consistent NAP (if a physical location)",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "authors",
-     "label": "Author profiles, publish/update dates, sources",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "19",
-     "id": "monitoring",
-     "label": "Monitor clicks, CTR, position, indexed pages in Search Console",
-     "status": "manual",
-     "detail": ""
-    }
-   ],
-   "pages": [
-    {
-     "url": "https://axto.io/en",
-     "title": "AXTO — A living digital museum — moving works, limited editions",
-     "desc": "$1 exclusive NFTs for gifts & communities: Qur'an & hadith calligraphy, living digital clocks, stamps & figures on Base. Pay in AXTO coin or straight with crypto, fill a cart and buy in bulk, send to many wallets with no gas, withdraw one by one or in bulk — gas covered by axto.io. A member market & public collections from $10 to $10,000 on OpenSea.",
-     "h1": 1
-    },
-    {
-     "url": "https://axto.io/id/mahakarya/1",
-     "status": 200,
-     "title": "Napas Seratus Ribu Warna — Mahakarya M01 · $1.000.000 · AXTO",
-     "desc": "Sebuah inti cahaya putih hangat menghembuskan napas di tengah gelap nila, dan tiga lengan spiral terurai darinya melintasi seluruh spektrum, setiap rona luruh k",
-     "h1": 1
-    },
-    {
-     "url": "https://axto.io/id/mahakarya/2",
-     "status": 200,
-     "title": "Taman yang Melukis Dirinya — Mahakarya M02 · $1.000.000 · AXTO",
-     "desc": "Taman yang Melukis Dirinya: cahaya mengalir yang mekar dan melipat dirinya sendiri. Dari jauh, seratus ribu petak menjadi satu lukisan; dari dekat, setiap petak",
-     "h1": 1
-    },
-    {
-     "url": "https://axto.io/id/mahakarya/3",
-     "status": 200,
-     "title": "Aurora Piksel Hidup — Mahakarya M03 · $1.000.000 · AXTO",
-     "desc": "Tiga tirai aurora, hijau di tepinya lalu menanjak melalui sian dan ungu menuju magenta, menyapu malam nila yang pekat ke arah korona keemasan yang berpusar. Di",
-     "h1": 1
-    },
-    {
-     "url": "https://axto.io/id/mahakarya/4",
-     "status": 200,
-     "title": "Simfoni Cahaya Mengalir — Mahakarya M04 · $1.000.000 · AXTO",
-     "desc": "Tujuh pita cahaya berwarna jingga keemasan, merah saga, biru kobalt, dan krem melintasi langit tengah malam bagai garis paranada yang hidup, bertemu pada satu b",
-     "h1": 1
-    },
-    {
-     "url": "https://axto.io/id/mahakarya/5",
-     "status": 200,
-     "title": "Mekar Tanpa Akhir — Mahakarya M05 · $1.000.000 · AXTO",
-     "desc": "Mekar Tanpa Akhir: cahaya mengalir yang mekar dan melipat dirinya sendiri. Dari jauh, seratus ribu petak menjadi satu lukisan; dari dekat, setiap petak bergerak",
-     "h1": 1
-    },
-    {
-     "url": "https://axto.io/id/mahakarya/6",
-     "status": 200,
-     "title": "Monumen Cahaya Terlipat — Mahakarya M06 · $1.000.000 · AXTO",
-     "desc": "Monumen Cahaya Terlipat: bentuk-bentuk pahatan yang menangkap satu sorot cahaya miring. Dari jauh, seratus ribu petak menjadi satu lukisan; dari dekat, setiap p",
-     "h1": 1
-    },
-    {
-     "url": "https://axto.io/id/mahakarya/7",
-     "status": 200,
-     "title": "Kolosus Kristal — Mahakarya M07 · $1.000.000 · AXTO",
-     "desc": "Kolosus Kristal: bentuk-bentuk pahatan yang menangkap satu sorot cahaya miring. Dari jauh, seratus ribu petak menjadi satu lukisan; dari dekat, setiap petak ber",
-     "h1": 1
-    },
-    {
-     "url": "https://axto.io/id/mahakarya/8",
-     "status": 200,
-     "title": "Pasang Marmer — Mahakarya M08 · $1.000.000 · AXTO",
-     "desc": "Pasang Marmer: bentuk-bentuk pahatan yang menangkap satu sorot cahaya miring. Dari jauh, seratus ribu petak menjadi satu lukisan; dari dekat, setiap petak berge",
-     "h1": 1
-    }
-   ],
-   "score": 86,
-   "pass": 58,
-   "fail": 5,
-   "warn": 10,
-   "manual": 9
-  },
-  {
-   "domain": "axto.dev",
-   "repo": "p2nshooter/axtodev",
-   "reachable": true,
-   "finalUrl": "https://axto.dev/",
-   "checks": [
-    {
-     "section": "1",
-     "id": "https",
-     "label": "HTTPS with a valid SSL certificate",
-     "status": "pass",
-     "detail": "200 https://axto.dev/"
-    },
-    {
-     "section": "1",
-     "id": "http_redirect",
-     "label": "HTTP redirects to HTTPS",
-     "status": "pass",
-     "detail": "301 http://axto.dev/ → 200 https://axto.dev/ → https://axto.dev/"
-    },
-    {
-     "section": "2",
-     "id": "redirect_chain",
-     "label": "No redirect chains (≤1 hop to the final URL)",
-     "status": "pass",
-     "detail": "1 hop(s) from http://axto.dev/"
-    },
-    {
-     "section": "1",
-     "id": "canonical_host",
-     "label": "One canonical host (www ↔ apex redirect)",
-     "status": "fail",
-     "detail": "www.axto.dev → https://www.axto.dev/"
-    },
-    {
-     "section": "1",
-     "id": "gsc",
-     "label": "Google Search Console",
-     "status": "pass",
-     "detail": "Domain property verified"
-    },
-    {
-     "section": "1",
-     "id": "bing",
-     "label": "Bing Webmaster Tools verification",
-     "status": "manual",
-     "detail": "No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works)"
-    },
-    {
-     "section": "1",
-     "id": "robots",
-     "label": "robots.txt present",
-     "status": "pass",
-     "detail": "5 lines"
-    },
-    {
-     "section": "16",
-     "id": "robots_sitemap",
-     "label": "robots.txt declares the sitemap",
-     "status": "pass",
-     "detail": "https://axto.dev/sitemap.xml"
-    },
-    {
-     "section": "15",
-     "id": "robots_open",
-     "label": "robots.txt lets crawlers reach the site",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "18",
-     "id": "ai_crawlers",
-     "label": "AI / generative-search crawlers allowed",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "16",
-     "id": "sitemap",
-     "label": "XML sitemap",
-     "status": "pass",
-     "detail": "HTTP 200 https://axto.dev/sitemap.xml — 134 URLs"
-    },
-    {
-     "section": "16",
-     "id": "sitemap_canonical",
-     "label": "Sitemap lists only canonical-host URLs",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "1",
-     "id": "clean_urls",
-     "label": "Clean, readable URLs",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "1",
-     "id": "real_404",
-     "label": "Missing pages return a real 404",
-     "status": "pass",
-     "detail": "HTTP 404"
-    },
-    {
-     "section": "2",
-     "id": "canonical",
-     "label": "Canonical URL on the home page",
-     "status": "pass",
-     "detail": "https://axto.dev"
-    },
-    {
-     "section": "2",
-     "id": "mobile",
-     "label": "Mobile-friendly viewport",
-     "status": "pass",
-     "detail": "width=device-width, initial-scale=1"
-    },
-    {
-     "section": "2",
-     "id": "compression",
-     "label": "GZIP / Brotli compression",
-     "status": "pass",
-     "detail": "br"
-    },
-    {
-     "section": "2",
-     "id": "cdn",
-     "label": "Served through a CDN",
-     "status": "pass",
-     "detail": "Cloudflare"
-    },
-    {
-     "section": "2",
-     "id": "ttfb",
-     "label": "Server response time",
-     "status": "pass",
-     "detail": "672 ms (from a GitHub runner)"
-    },
-    {
-     "section": "2",
-     "id": "html_cache",
-     "label": "Browser/edge caching headers",
-     "status": "pass",
-     "detail": "s-maxage=31536000"
-    },
-    {
-     "section": "2",
-     "id": "render_blocking",
-     "label": "No render-blocking scripts in <head>",
-     "status": "pass",
-     "detail": "0 blocking script(s)"
-    },
-    {
-     "section": "6",
-     "id": "lazy",
-     "label": "Lazy-loading below-the-fold images",
-     "status": "na",
-     "detail": "0/0 lazy"
-    },
-    {
-     "section": "6",
-     "id": "webp",
-     "label": "WebP / AVIF images",
-     "status": "warn",
-     "detail": "no WebP/AVIF found on the home page"
-    },
-    {
-     "section": "6",
-     "id": "img_dims",
-     "label": "Images carry width & height (no layout shift)",
-     "status": "pass",
-     "detail": "1/1"
-    },
-    {
-     "section": "2",
-     "id": "fonts",
-     "label": "Fonts optimised (preload / font-display: swap)",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "15",
-     "id": "indexable",
-     "label": "Home page is indexable (no noindex)",
-     "status": "pass",
-     "detail": "index, follow"
-    },
-    {
-     "section": "3",
-     "id": "title",
-     "label": "Title tag (10–60 chars)",
-     "status": "pass",
-     "detail": "32: AXTO.dev — Build better software"
-    },
-    {
-     "section": "3",
-     "id": "meta_description",
-     "label": "Meta description (50–160 chars)",
-     "status": "pass",
-     "detail": "158: Practical, hype-free guides for developers: languages, tooling, web performance, DevOps an…"
-    },
-    {
-     "section": "3",
-     "id": "h1",
-     "label": "Exactly one H1",
-     "status": "pass",
-     "detail": "1 H1"
-    },
-    {
-     "section": "3",
-     "id": "h2",
-     "label": "H2–H6 structure",
-     "status": "pass",
-     "detail": "3 H2"
-    },
-    {
-     "section": "6",
-     "id": "alt",
-     "label": "Alt text on images",
-     "status": "pass",
-     "detail": "0/1 missing alt"
-    },
-    {
-     "section": "6",
-     "id": "img_names",
-     "label": "Descriptive image file names",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "9",
-     "id": "internal_links",
-     "label": "Internal links from the home page",
-     "status": "pass",
-     "detail": "135 unique"
-    },
-    {
-     "section": "8",
-     "id": "lang_attr",
-     "label": "Language declared (<html lang>)",
-     "status": "pass",
-     "detail": "en"
-    },
-    {
-     "section": "8",
-     "id": "hreflang",
-     "label": "hreflang for language versions",
-     "status": "manual",
-     "detail": "none — needed only if the site serves several languages"
-    },
-    {
-     "section": "5",
-     "id": "jsonld",
-     "label": "JSON-LD structured data",
-     "status": "pass",
-     "detail": "Organization, WebSite"
-    },
-    {
-     "section": "5",
-     "id": "org_schema",
-     "label": "Organization schema",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "5",
-     "id": "website_schema",
-     "label": "WebSite schema",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "17",
-     "id": "og_title",
-     "label": "og:title",
-     "status": "pass",
-     "detail": "AXTO.dev — Build better software"
-    },
-    {
-     "section": "17",
-     "id": "og_description",
-     "label": "og:description",
-     "status": "pass",
-     "detail": "Practical, hype-free guides for developers: languages, tooling, web performance, DevOps an"
-    },
-    {
-     "section": "17",
-     "id": "og_image",
-     "label": "og:image",
-     "status": "pass",
-     "detail": "https://axto.dev/opengraph-image.png?opengraph-image.3k139c_2sxkbp.png"
-    },
-    {
-     "section": "17",
-     "id": "og_url",
-     "label": "og:url",
-     "status": "fail",
-     "detail": "missing"
-    },
-    {
-     "section": "17",
-     "id": "og_type",
-     "label": "og:type",
-     "status": "pass",
-     "detail": "website"
-    },
-    {
-     "section": "17",
-     "id": "twitter_card",
-     "label": "Twitter / X card",
-     "status": "pass",
-     "detail": "summary_large_image"
-    },
-    {
-     "section": "14",
-     "id": "hsts",
-     "label": "HSTS header",
-     "status": "fail",
-     "detail": "missing"
-    },
-    {
-     "section": "14",
-     "id": "nosniff",
-     "label": "X-Content-Type-Options: nosniff",
-     "status": "fail",
-     "detail": ""
-    },
-    {
-     "section": "14",
-     "id": "frame",
-     "label": "Clickjacking protection (X-Frame-Options / frame-ancestors)",
-     "status": "fail",
-     "detail": ""
-    },
-    {
-     "section": "14",
-     "id": "referrer",
-     "label": "Referrer-Policy",
-     "status": "fail",
-     "detail": ""
-    },
-    {
-     "section": "14",
-     "id": "permissions",
-     "label": "Permissions-Policy",
-     "status": "warn",
-     "detail": ""
-    },
-    {
-     "section": "14",
-     "id": "csp",
-     "label": "Content-Security-Policy",
      "status": "warn",
      "detail": "none (optional, but recommended)"
     },
@@ -1677,21 +1026,21 @@
      "section": "13",
      "id": "contact",
      "label": "Contact page",
-     "status": "pass",
+     "status": "fail",
      "detail": ""
     },
     {
      "section": "13",
      "id": "privacy",
      "label": "Privacy policy",
-     "status": "pass",
+     "status": "fail",
      "detail": ""
     },
     {
      "section": "13",
      "id": "terms",
      "label": "Terms & conditions",
-     "status": "pass",
+     "status": "fail",
      "detail": ""
     },
     {
@@ -1712,15 +1061,15 @@
      "section": "18",
      "id": "llms_txt",
      "label": "llms.txt for AI assistants",
-     "status": "pass",
-     "detail": "HTTP 200"
+     "status": "warn",
+     "detail": "HTTP 404"
     },
     {
      "section": "14",
      "id": "security_txt",
      "label": "security.txt (RFC 9116)",
-     "status": "pass",
-     "detail": "HTTP 200"
+     "status": "warn",
+     "detail": "HTTP 404"
     },
     {
      "section": "2",
@@ -1741,7 +1090,7 @@
      "id": "og_image_raster",
      "label": "og:image is PNG / JPG / WebP (social apps ignore SVG)",
      "status": "pass",
-     "detail": "https://axto.dev/opengraph-image.png?opengraph-image.3k139c_2sxkbp.png"
+     "detail": "https://axto.io/media/art-nature/img/1.webp"
     },
     {
      "section": "3",
@@ -1754,8 +1103,8 @@
      "section": "3",
      "id": "unique_descriptions",
      "label": "Unique meta description on every page",
-     "status": "pass",
-     "detail": "0 duplicate, 0 missing"
+     "status": "warn",
+     "detail": "1 duplicate, 0 missing"
     },
     {
      "section": "3",
@@ -1768,8 +1117,8 @@
      "section": "3",
      "id": "title_length_all",
      "label": "Titles ≤ 60 characters on every sampled page",
-     "status": "pass",
-     "detail": "9 pages"
+     "status": "warn",
+     "detail": "3/9, e.g. 65: AXTO — Museum NFT Hidup: Mahakarya Digital dengan Jaminan Buyback"
     },
     {
      "section": "3",
@@ -1789,8 +1138,8 @@
      "section": "3",
      "id": "breadcrumbs",
      "label": "Breadcrumbs on inner pages",
-     "status": "warn",
-     "detail": "3/8"
+     "status": "pass",
+     "detail": "7/8"
     },
     {
      "section": "2",
@@ -1804,28 +1153,28 @@
      "id": "perf_score",
      "label": "Performance score (mobile)",
      "status": "warn",
-     "detail": "81/100 — Lighthouse (runner)"
+     "detail": "84/100 — Lighthouse (runner)"
     },
     {
      "section": "2",
      "id": "lcp",
      "label": "LCP ≤ 2.5 s",
-     "status": "fail",
-     "detail": "4.69 s lab"
+     "status": "warn",
+     "detail": "3.42 s lab"
     },
     {
      "section": "2",
      "id": "cls",
      "label": "CLS ≤ 0.1",
      "status": "pass",
-     "detail": "0.000 lab"
+     "detail": "0.001 lab"
     },
     {
      "section": "2",
      "id": "inp",
      "label": "INP ≤ 200 ms (TBT as lab proxy)",
      "status": "pass",
-     "detail": "TBT 109 ms lab (no field data yet)"
+     "detail": "TBT 0 ms lab (no field data yet)"
     },
     {
      "section": "4",
@@ -1886,73 +1235,93 @@
    ],
    "pages": [
     {
-     "url": "https://axto.dev/",
-     "title": "AXTO.dev — Build better software",
-     "desc": "Practical, hype-free guides for developers: languages, tooling, web performance, DevOps and the craft of shipping real software. Written for people who build.",
+     "url": "https://axto.io/",
+     "title": "AXTO — Museum NFT Hidup: Mahakarya Digital dengan Jaminan Buyback",
+     "desc": "219 mahakarya 1/1 dan 510.050.000 karya hidup di 56 galeri di jaringan Base. Harga tetap, langsung ke dompet Anda, jaminan buyback 46,5% bersih.",
      "h1": 1
     },
     {
-     "url": "https://axto.dev/category/languages",
+     "url": "https://axto.io/en/",
      "status": 200,
-     "title": "Languages & Fundamentals · AXTO.dev",
-     "desc": "The concepts under every language, explained plainly",
+     "title": "AXTO — A Living NFT Museum: Digital Masterpieces with a Buyback Guarantee",
+     "desc": "219 one-of-one masterpieces and 510,050,000 living works across 56 galleries on Base. Fixed prices, straight to your wallet, a 46.5% net buyback guarantee.",
      "h1": 1
     },
     {
-     "url": "https://axto.dev/category/web",
+     "url": "https://axto.io/collections/",
      "status": 200,
-     "title": "Web & Performance · AXTO.dev",
-     "desc": "Building fast, accessible, resilient web apps",
+     "title": "Aula Mahakarya — AXTO",
+     "desc": "6 aula mahakarya fotorealistik 1/1 di jaringan Base, 219 karya dipamerkan.",
      "h1": 1
     },
     {
-     "url": "https://axto.dev/category/tools",
+     "url": "https://axto.io/en/collections/",
      "status": 200,
-     "title": "Tools & Workflow · AXTO.dev",
-     "desc": "Git, editors and the daily craft of coding",
+     "title": "Masterpiece Halls — AXTO",
+     "desc": "6 halls of photorealistic one-of-one masterpieces on Base, 219 works on view.",
      "h1": 1
     },
     {
-     "url": "https://axto.dev/category/devops",
+     "url": "https://axto.io/collections/art-nature/",
      "status": 200,
-     "title": "Ship & Operate · AXTO.dev",
-     "desc": "Deploys, environments and running software in production",
+     "title": "I — Seni & Alam — AXTO",
+     "desc": "AXTO Mahakarya: 38 mahakarya 1/1, $25.000 per karya, jaminan buyback 46,5% bersih.",
      "h1": 1
     },
     {
-     "url": "https://axto.dev/category/ai",
+     "url": "https://axto.io/en/collections/art-nature/",
      "status": 200,
-     "title": "AI for Developers · AXTO.dev",
-     "desc": "Using AI assistants without shipping their mistakes",
+     "title": "I — Art & Nature — AXTO",
+     "desc": "AXTO Mahakarya: 38 one-of-one masterpieces at $25,000 each, 46.5% net buyback guarantee.",
      "h1": 1
     },
     {
-     "url": "https://axto.dev/articles/big-o-notation-plain-english",
+     "url": "https://axto.io/works/art-nature/1/",
      "status": 200,
-     "title": "Big-O Notation in Plain English (No Maths Degree Required)",
-     "desc": "Big-O is just a way to describe how slow your code gets as the data grows.",
+     "title": "Breath of a Hundred Thousand Colors — I — Seni & Alam — AXTO",
+     "desc": "A warm white core of light exhales in the deep indigo dark, and three spiral arms unwind from it through the whole spectrum, each hue sliding into the next. A s",
      "h1": 1
     },
     {
-     "url": "https://axto.dev/articles/value-vs-reference-bugs",
+     "url": "https://axto.io/en/works/art-nature/1/",
      "status": 200,
-     "title": "Value vs Reference: The Bug Behind Half Your Surprises",
-     "desc": "Why changing one variable mysteriously changes another. Understanding how languages copy values versus share references explains a huge share of confusing bugs.",
+     "title": "Breath of a Hundred Thousand Colors — I — Art & Nature — AXTO",
+     "desc": "A warm white core of light exhales in the deep indigo dark, and three spiral arms unwind from it through the whole spectrum, each hue sliding into the next. A s",
      "h1": 1
     },
     {
-     "url": "https://axto.dev/articles/why-your-web-page-is-slow",
+     "url": "https://axto.io/works/art-nature/2/",
      "status": 200,
-     "title": "Why Your Web Page Is Slow (and the Metrics That Actually…",
-     "desc": "Speed is not one number. A practical tour of what makes pages feel slow, the Core Web Vitals worth watching, and the highest-return fixes for real sites.",
+     "title": "The Garden That Paints Itself — I — Seni & Alam — AXTO",
+     "desc": "The Garden That Paints Itself: flowing light that blooms and folds into itself. From afar, one hundred thousand tiles become a single painting; up close, every",
      "h1": 1
     }
    ],
-   "score": 86,
-   "pass": 58,
-   "fail": 7,
-   "warn": 6,
-   "manual": 10
+   "score": 88,
+   "pass": 59,
+   "fail": 4,
+   "warn": 10,
+   "manual": 9
+  },
+  {
+   "domain": "axto.dev",
+   "repo": "p2nshooter/axtodev",
+   "reachable": false,
+   "checks": [
+    {
+     "section": "1",
+     "id": "https",
+     "label": "Site reachable over HTTPS",
+     "status": "fail",
+     "detail": "HTTP 403"
+    }
+   ],
+   "pages": [],
+   "score": 0,
+   "pass": 0,
+   "fail": 1,
+   "warn": 0,
+   "manual": 0
   },
   {
    "domain": "axto.us",
@@ -1985,8 +1354,8 @@
      "section": "1",
      "id": "canonical_host",
      "label": "One canonical host (www ↔ apex redirect)",
-     "status": "fail",
-     "detail": "www.axto.us → https://www.axto.us/"
+     "status": "pass",
+     "detail": "www.axto.us → https://axto.us/"
     },
     {
      "section": "1",
@@ -2091,7 +1460,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "96 ms (from a GitHub runner)"
+     "detail": "90 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -2455,14 +1824,14 @@
      "id": "perf_score",
      "label": "Performance score (mobile)",
      "status": "warn",
-     "detail": "61/100 — Lighthouse (runner)"
+     "detail": "83/100 — Lighthouse (runner)"
     },
     {
      "section": "2",
      "id": "lcp",
      "label": "LCP ≤ 2.5 s",
-     "status": "fail",
-     "detail": "5.83 s lab"
+     "status": "warn",
+     "detail": "2.87 s lab"
     },
     {
      "section": "2",
@@ -2476,7 +1845,7 @@
      "id": "inp",
      "label": "INP ≤ 200 ms (TBT as lab proxy)",
      "status": "pass",
-     "detail": "TBT 52 ms lab (no field data yet)"
+     "detail": "TBT 0 ms lab (no field data yet)"
     },
     {
      "section": "4",
@@ -2599,2573 +1968,91 @@
      "h1": 1
     }
    ],
-   "score": 94,
-   "pass": 65,
-   "fail": 2,
-   "warn": 4,
+   "score": 96,
+   "pass": 66,
+   "fail": 0,
+   "warn": 5,
    "manual": 10
   },
   {
    "domain": "ulyah.com",
    "repo": "p2nshooter/ulyah.com",
-   "reachable": true,
-   "finalUrl": "https://ulyah.com/",
+   "reachable": false,
    "checks": [
     {
      "section": "1",
      "id": "https",
-     "label": "HTTPS with a valid SSL certificate",
-     "status": "pass",
-     "detail": "200 https://ulyah.com/"
-    },
-    {
-     "section": "1",
-     "id": "http_redirect",
-     "label": "HTTP redirects to HTTPS",
-     "status": "pass",
-     "detail": "301 http://ulyah.com/ → 200 https://ulyah.com/ → https://ulyah.com/"
-    },
-    {
-     "section": "2",
-     "id": "redirect_chain",
-     "label": "No redirect chains (≤1 hop to the final URL)",
-     "status": "pass",
-     "detail": "1 hop(s) from http://ulyah.com/"
-    },
-    {
-     "section": "1",
-     "id": "canonical_host",
-     "label": "One canonical host (www ↔ apex redirect)",
-     "status": "pass",
-     "detail": "www.ulyah.com → https://ulyah.com/"
-    },
-    {
-     "section": "1",
-     "id": "gsc",
-     "label": "Google Search Console",
-     "status": "pass",
-     "detail": "Domain property verified"
-    },
-    {
-     "section": "1",
-     "id": "bing",
-     "label": "Bing Webmaster Tools verification",
-     "status": "manual",
-     "detail": "No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works)"
-    },
-    {
-     "section": "1",
-     "id": "robots",
-     "label": "robots.txt present",
-     "status": "pass",
-     "detail": "27 lines"
-    },
-    {
-     "section": "16",
-     "id": "robots_sitemap",
-     "label": "robots.txt declares the sitemap",
-     "status": "pass",
-     "detail": "https://ulyah.com/sitemap.xml"
-    },
-    {
-     "section": "15",
-     "id": "robots_open",
-     "label": "robots.txt lets crawlers reach the site",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "18",
-     "id": "ai_crawlers",
-     "label": "AI / generative-search crawlers allowed",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "16",
-     "id": "sitemap",
-     "label": "XML sitemap",
-     "status": "pass",
-     "detail": "HTTP 200 https://ulyah.com/sitemap.xml — 4 child sitemaps"
-    },
-    {
-     "section": "16",
-     "id": "sitemap_canonical",
-     "label": "Sitemap lists only canonical-host URLs",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "1",
-     "id": "clean_urls",
-     "label": "Clean, readable URLs",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "1",
-     "id": "real_404",
-     "label": "Missing pages return a real 404",
-     "status": "pass",
-     "detail": "HTTP 404"
-    },
-    {
-     "section": "2",
-     "id": "canonical",
-     "label": "Canonical URL on the home page",
+     "label": "Site reachable over HTTPS",
      "status": "fail",
-     "detail": "missing"
-    },
-    {
-     "section": "2",
-     "id": "mobile",
-     "label": "Mobile-friendly viewport",
-     "status": "pass",
-     "detail": "width=device-width, initial-scale=1"
-    },
-    {
-     "section": "2",
-     "id": "compression",
-     "label": "GZIP / Brotli compression",
-     "status": "pass",
-     "detail": "br"
-    },
-    {
-     "section": "2",
-     "id": "cdn",
-     "label": "Served through a CDN",
-     "status": "pass",
-     "detail": "Cloudflare"
-    },
-    {
-     "section": "2",
-     "id": "ttfb",
-     "label": "Server response time",
-     "status": "warn",
-     "detail": "882 ms (from a GitHub runner)"
-    },
-    {
-     "section": "2",
-     "id": "html_cache",
-     "label": "Browser/edge caching headers",
-     "status": "pass",
-     "detail": "no-cache, must-revalidate"
-    },
-    {
-     "section": "2",
-     "id": "render_blocking",
-     "label": "No render-blocking scripts in <head>",
-     "status": "pass",
-     "detail": "0 blocking script(s)"
-    },
-    {
-     "section": "6",
-     "id": "lazy",
-     "label": "Lazy-loading below-the-fold images",
-     "status": "pass",
-     "detail": "4/5 lazy"
-    },
-    {
-     "section": "6",
-     "id": "webp",
-     "label": "WebP / AVIF images",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "6",
-     "id": "img_dims",
-     "label": "Images carry width & height (no layout shift)",
-     "status": "pass",
-     "detail": "6/6"
-    },
-    {
-     "section": "2",
-     "id": "fonts",
-     "label": "Fonts optimised (preload / font-display: swap)",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "15",
-     "id": "indexable",
-     "label": "Home page is indexable (no noindex)",
-     "status": "pass",
-     "detail": "index, follow"
-    },
-    {
-     "section": "3",
-     "id": "title",
-     "label": "Title tag (10–60 chars)",
-     "status": "pass",
-     "detail": "25: ulyah. — Listen to Islam."
-    },
-    {
-     "section": "3",
-     "id": "meta_description",
-     "label": "Meta description (50–160 chars)",
-     "status": "warn",
-     "detail": "208: Ulyah adalah platform digital Islam modern yang menghadirkan Al-Qur'an, tafsir, hadits, au…"
-    },
-    {
-     "section": "3",
-     "id": "h1",
-     "label": "Exactly one H1",
-     "status": "pass",
-     "detail": "1 H1"
-    },
-    {
-     "section": "3",
-     "id": "h2",
-     "label": "H2–H6 structure",
-     "status": "pass",
-     "detail": "5 H2"
-    },
-    {
-     "section": "6",
-     "id": "alt",
-     "label": "Alt text on images",
-     "status": "pass",
-     "detail": "0/6 missing alt"
-    },
-    {
-     "section": "6",
-     "id": "img_names",
-     "label": "Descriptive image file names",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "9",
-     "id": "internal_links",
-     "label": "Internal links from the home page",
-     "status": "pass",
-     "detail": "39 unique"
-    },
-    {
-     "section": "8",
-     "id": "lang_attr",
-     "label": "Language declared (<html lang>)",
-     "status": "pass",
-     "detail": "id"
-    },
-    {
-     "section": "8",
-     "id": "hreflang",
-     "label": "hreflang for language versions",
-     "status": "manual",
-     "detail": "none — needed only if the site serves several languages"
-    },
-    {
-     "section": "5",
-     "id": "jsonld",
-     "label": "JSON-LD structured data",
-     "status": "pass",
-     "detail": "WebSite, Organization, SearchAction, EntryPoint"
-    },
-    {
-     "section": "5",
-     "id": "org_schema",
-     "label": "Organization schema",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "5",
-     "id": "website_schema",
-     "label": "WebSite schema",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "17",
-     "id": "og_title",
-     "label": "og:title",
-     "status": "pass",
-     "detail": "ulyah. — Listen to Islam."
-    },
-    {
-     "section": "17",
-     "id": "og_description",
-     "label": "og:description",
-     "status": "pass",
-     "detail": "Ulyah adalah platform digital Islam modern yang menghadirkan Al-Qur'an, tafsir, hadits, au"
-    },
-    {
-     "section": "17",
-     "id": "og_image",
-     "label": "og:image",
-     "status": "pass",
-     "detail": "https://ulyah.com/icon-512.png"
-    },
-    {
-     "section": "17",
-     "id": "og_url",
-     "label": "og:url",
-     "status": "pass",
-     "detail": "https://ulyah.com/id"
-    },
-    {
-     "section": "17",
-     "id": "og_type",
-     "label": "og:type",
-     "status": "pass",
-     "detail": "website"
-    },
-    {
-     "section": "17",
-     "id": "twitter_card",
-     "label": "Twitter / X card",
-     "status": "pass",
-     "detail": "summary_large_image"
-    },
-    {
-     "section": "14",
-     "id": "hsts",
-     "label": "HSTS header",
-     "status": "pass",
-     "detail": "max-age=31536000; includeSubDomains; preload"
-    },
-    {
-     "section": "14",
-     "id": "nosniff",
-     "label": "X-Content-Type-Options: nosniff",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "14",
-     "id": "frame",
-     "label": "Clickjacking protection (X-Frame-Options / frame-ancestors)",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "14",
-     "id": "referrer",
-     "label": "Referrer-Policy",
-     "status": "pass",
-     "detail": "strict-origin-when-cross-origin"
-    },
-    {
-     "section": "14",
-     "id": "permissions",
-     "label": "Permissions-Policy",
-     "status": "warn",
-     "detail": ""
-    },
-    {
-     "section": "14",
-     "id": "csp",
-     "label": "Content-Security-Policy",
-     "status": "warn",
-     "detail": "none (optional, but recommended)"
-    },
-    {
-     "section": "14",
-     "id": "mixed",
-     "label": "No mixed content",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "about",
-     "label": "About page",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "contact",
-     "label": "Contact page",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "privacy",
-     "label": "Privacy policy",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "terms",
-     "label": "Terms & conditions",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "19",
-     "id": "analytics",
-     "label": "Analytics installed",
-     "status": "pass",
-     "detail": "other analytics"
-    },
-    {
-     "section": "20",
-     "id": "periodic",
-     "label": "Periodic automated SEO audit",
-     "status": "pass",
-     "detail": "this weekly audit"
-    },
-    {
-     "section": "18",
-     "id": "llms_txt",
-     "label": "llms.txt for AI assistants",
-     "status": "pass",
-     "detail": "HTTP 200"
-    },
-    {
-     "section": "14",
-     "id": "security_txt",
-     "label": "security.txt (RFC 9116)",
-     "status": "pass",
-     "detail": "HTTP 200"
-    },
-    {
-     "section": "2",
-     "id": "manifest",
-     "label": "Web app manifest",
-     "status": "pass",
-     "detail": "/manifest.webmanifest?locale=id"
-    },
-    {
-     "section": "6",
-     "id": "touch_icon",
-     "label": "apple-touch-icon (PNG)",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "17",
-     "id": "og_image_raster",
-     "label": "og:image is PNG / JPG / WebP (social apps ignore SVG)",
-     "status": "pass",
-     "detail": "https://ulyah.com/icon-512.png"
-    },
-    {
-     "section": "3",
-     "id": "unique_titles",
-     "label": "Unique title on every page",
-     "status": "pass",
-     "detail": "9 pages sampled; 0 duplicate, 0 missing"
-    },
-    {
-     "section": "3",
-     "id": "unique_descriptions",
-     "label": "Unique meta description on every page",
-     "status": "pass",
-     "detail": "0 duplicate, 0 missing"
-    },
-    {
-     "section": "3",
-     "id": "h1_all",
-     "label": "One H1 on every sampled page",
-     "status": "pass",
-     "detail": "0 page(s) with 0 or several H1"
-    },
-    {
-     "section": "3",
-     "id": "title_length_all",
-     "label": "Titles ≤ 60 characters on every sampled page",
-     "status": "pass",
-     "detail": "9 pages"
-    },
-    {
-     "section": "3",
-     "id": "desc_length_all",
-     "label": "Descriptions ≤ 160 characters on every sampled page",
-     "status": "warn",
-     "detail": "4/9 longer"
-    },
-    {
-     "section": "2",
-     "id": "canonical_all",
-     "label": "Canonical on every sampled page",
-     "status": "warn",
-     "detail": "1 without"
-    },
-    {
-     "section": "3",
-     "id": "breadcrumbs",
-     "label": "Breadcrumbs on inner pages",
-     "status": "warn",
-     "detail": "0/8"
-    },
-    {
-     "section": "2",
-     "id": "broken",
-     "label": "Sitemap URLs load (no broken pages)",
-     "status": "pass",
-     "detail": "0/8 failing"
-    },
-    {
-     "section": "2",
-     "id": "perf_score",
-     "label": "Performance score (mobile)",
-     "status": "warn",
-     "detail": "55/100 — Lighthouse (runner)"
-    },
-    {
-     "section": "2",
-     "id": "lcp",
-     "label": "LCP ≤ 2.5 s",
-     "status": "fail",
-     "detail": "12.77 s lab"
-    },
-    {
-     "section": "2",
-     "id": "cls",
-     "label": "CLS ≤ 0.1",
-     "status": "pass",
-     "detail": "0.000 lab"
-    },
-    {
-     "section": "2",
-     "id": "inp",
-     "label": "INP ≤ 200 ms (TBT as lab proxy)",
-     "status": "warn",
-     "detail": "TBT 480 ms lab (no field data yet)"
-    },
-    {
-     "section": "4",
-     "id": "content_quality",
-     "label": "Original, useful content that answers search intent",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "4",
-     "id": "content_refresh",
-     "label": "Old content updated; thin/duplicate content removed",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "9",
-     "id": "topic_clusters",
-     "label": "Topic clusters: pillar pages + supporting articles",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "10",
-     "id": "backlinks",
-     "label": "Quality, relevant backlinks; no spam/PBN",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "10",
-     "id": "digital_pr",
-     "label": "Digital PR, brand mentions, official social profiles",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "11",
-     "id": "gbp",
-     "label": "Google Business Profile + consistent NAP (if a physical location)",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "authors",
-     "label": "Author profiles, publish/update dates, sources",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "19",
-     "id": "monitoring",
-     "label": "Monitor clicks, CTR, position, indexed pages in Search Console",
-     "status": "manual",
-     "detail": ""
+     "detail": "HTTP 429"
     }
    ],
-   "pages": [
-    {
-     "url": "https://ulyah.com/",
-     "title": "ulyah. — Listen to Islam.",
-     "desc": "Ulyah adalah platform digital Islam modern yang menghadirkan Al-Qur'an, tafsir, hadits, audiobook, kitab, dan kisah-kisah inspiratif dalam pengalaman audio yang nyaman, mendalam, dan mudah diakses kapan saja.",
-     "h1": 1
-    },
-    {
-     "url": "https://ulyah.com/quran",
-     "status": 200,
-     "title": "Al-Qur'an — ULYAH.COM",
-     "desc": "Pilih cara terbaik untuk memahami setiap ayat Al-Qur'an sesuai kebutuhan Anda.",
-     "h1": 1
-    },
-    {
-     "url": "https://ulyah.com/hadits",
-     "status": 200,
-     "title": "Perpustakaan Hadits — ULYAH.COM",
-     "desc": "Sembilan kitab hadits utama ditambah Arba'in An-Nawawi dan Hadits Qudsi — dibaca lengkap, teks Arab beserta terjemahan, setiap hadits bisa didengarkan dengan suara.",
-     "h1": 1
-    },
-    {
-     "url": "https://ulyah.com/sanad",
-     "status": 200,
-     "title": "Sanad Explorer — ULYAH.COM",
-     "desc": "Lihat rantai perawi (isnad) yang termuat dalam teks Arab asli setiap hadits.",
-     "h1": 1
-    },
-    {
-     "url": "https://ulyah.com/kisah",
-     "status": 200,
-     "title": "Kisah Para Nabi — ULYAH.COM",
-     "desc": "Kisah penuh hikmah dari para nabi dan utusan Allah",
-     "h1": 1
-    },
-    {
-     "url": "https://ulyah.com/kitab",
-     "status": 200,
-     "title": "Perpustakaan Islam — ULYAH.COM",
-     "desc": "Kitab-kitab klasik khazanah Islam — tafsir, hadits, empat madzhab, sirah, sejarah, dan kisah para ulama. Setiap ringkasan bisa didengarkan dengan suara.",
-     "h1": 1
-    },
-    {
-     "url": "https://ulyah.com/kitab-pesantren",
-     "status": 200,
-     "title": "Kitab Pesantren — Perpustakaan Digital — ULYAH.COM",
-     "desc": "Kitab klasik pesantren tersusun rapi per bidang: fiqih, akidah, akhlak, nahwu-shorof. Lengkap dengan nama pengarang, bab per bab, teks Arab, terjemah, dan penjelasan.",
-     "h1": 1
-    },
-    {
-     "url": "https://ulyah.com/amalan",
-     "status": 200,
-     "title": "Amalan Harian — Doa, Dzikir, Thibbun Nabawi — ULYAH.COM",
-     "desc": "Kumpulan amalan harian tersusun rapi: doa dari bangun tidur sampai tidur lagi, dzikir pagi-petang, pengobatan ala Nabi (thibbun nabawi) yang sahih, serta adab kebersihan & keindahan diri — lengkap Arab, latin, terjemah, dan suara.",
-     "h1": 1
-    },
-    {
-     "url": "https://ulyah.com/haji-umroh",
-     "status": 200,
-     "title": "Haji & Umroh — Paket & Bimbingan — ULYAH.COM",
-     "desc": "Paket haji dan umroh di ULYAH.COM: durasi dan keberangkatan yang jelas, langsung hubungi penyelenggara. Slot promosi untuk biro perjalanan tersedia.",
-     "h1": 1
-    }
-   ],
-   "score": 91,
-   "pass": 61,
-   "fail": 2,
-   "warn": 9,
-   "manual": 10
+   "pages": [],
+   "score": 0,
+   "pass": 0,
+   "fail": 1,
+   "warn": 0,
+   "manual": 0
   },
   {
    "domain": "xad.es",
    "repo": "p2nshooter/ulyah.com",
-   "reachable": true,
-   "finalUrl": "https://xad.es/",
+   "reachable": false,
    "checks": [
     {
      "section": "1",
      "id": "https",
-     "label": "HTTPS with a valid SSL certificate",
-     "status": "pass",
-     "detail": "200 https://xad.es/"
-    },
-    {
-     "section": "1",
-     "id": "http_redirect",
-     "label": "HTTP redirects to HTTPS",
-     "status": "pass",
-     "detail": "301 http://xad.es/ → 200 https://xad.es/ → https://xad.es/"
-    },
-    {
-     "section": "2",
-     "id": "redirect_chain",
-     "label": "No redirect chains (≤1 hop to the final URL)",
-     "status": "pass",
-     "detail": "1 hop(s) from http://xad.es/"
-    },
-    {
-     "section": "1",
-     "id": "canonical_host",
-     "label": "One canonical host (www ↔ apex redirect)",
-     "status": "pass",
-     "detail": "www.xad.es → https://xad.es/"
-    },
-    {
-     "section": "1",
-     "id": "gsc",
-     "label": "Google Search Console",
-     "status": "pass",
-     "detail": "Domain property verified"
-    },
-    {
-     "section": "1",
-     "id": "bing",
-     "label": "Bing Webmaster Tools verification",
-     "status": "manual",
-     "detail": "No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works)"
-    },
-    {
-     "section": "1",
-     "id": "robots",
-     "label": "robots.txt present",
-     "status": "pass",
-     "detail": "27 lines"
-    },
-    {
-     "section": "16",
-     "id": "robots_sitemap",
-     "label": "robots.txt declares the sitemap",
-     "status": "pass",
-     "detail": "https://xad.es/sitemap.xml"
-    },
-    {
-     "section": "15",
-     "id": "robots_open",
-     "label": "robots.txt lets crawlers reach the site",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "18",
-     "id": "ai_crawlers",
-     "label": "AI / generative-search crawlers allowed",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "16",
-     "id": "sitemap",
-     "label": "XML sitemap",
-     "status": "pass",
-     "detail": "HTTP 200 https://xad.es/sitemap.xml — 4 child sitemaps"
-    },
-    {
-     "section": "16",
-     "id": "sitemap_canonical",
-     "label": "Sitemap lists only canonical-host URLs",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "1",
-     "id": "clean_urls",
-     "label": "Clean, readable URLs",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "1",
-     "id": "real_404",
-     "label": "Missing pages return a real 404",
-     "status": "pass",
-     "detail": "HTTP 404"
-    },
-    {
-     "section": "2",
-     "id": "canonical",
-     "label": "Canonical URL on the home page",
+     "label": "Site reachable over HTTPS",
      "status": "fail",
-     "detail": "missing"
-    },
-    {
-     "section": "2",
-     "id": "mobile",
-     "label": "Mobile-friendly viewport",
-     "status": "pass",
-     "detail": "width=device-width, initial-scale=1"
-    },
-    {
-     "section": "2",
-     "id": "compression",
-     "label": "GZIP / Brotli compression",
-     "status": "pass",
-     "detail": "br"
-    },
-    {
-     "section": "2",
-     "id": "cdn",
-     "label": "Served through a CDN",
-     "status": "pass",
-     "detail": "Cloudflare"
-    },
-    {
-     "section": "2",
-     "id": "ttfb",
-     "label": "Server response time",
-     "status": "warn",
-     "detail": "843 ms (from a GitHub runner)"
-    },
-    {
-     "section": "2",
-     "id": "html_cache",
-     "label": "Browser/edge caching headers",
-     "status": "pass",
-     "detail": "no-cache, must-revalidate"
-    },
-    {
-     "section": "2",
-     "id": "render_blocking",
-     "label": "No render-blocking scripts in <head>",
-     "status": "pass",
-     "detail": "0 blocking script(s)"
-    },
-    {
-     "section": "6",
-     "id": "lazy",
-     "label": "Lazy-loading below-the-fold images",
-     "status": "pass",
-     "detail": "2/3 lazy"
-    },
-    {
-     "section": "6",
-     "id": "webp",
-     "label": "WebP / AVIF images",
-     "status": "warn",
-     "detail": "no WebP/AVIF found on the home page"
-    },
-    {
-     "section": "6",
-     "id": "img_dims",
-     "label": "Images carry width & height (no layout shift)",
-     "status": "pass",
-     "detail": "4/4"
-    },
-    {
-     "section": "2",
-     "id": "fonts",
-     "label": "Fonts optimised (preload / font-display: swap)",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "15",
-     "id": "indexable",
-     "label": "Home page is indexable (no noindex)",
-     "status": "pass",
-     "detail": "index, follow"
-    },
-    {
-     "section": "3",
-     "id": "title",
-     "label": "Title tag (10–60 chars)",
-     "status": "warn",
-     "detail": "61: XAD — eXplore Ayah Daily — Qur'an, Hadith & Tafsir in English"
-    },
-    {
-     "section": "3",
-     "id": "meta_description",
-     "label": "Meta description (50–160 chars)",
-     "status": "warn",
-     "detail": "194: XAD is a modern Islamic digital platform bringing the Qur'an, tafsir, hadith, audiobooks, …"
-    },
-    {
-     "section": "3",
-     "id": "h1",
-     "label": "Exactly one H1",
-     "status": "pass",
-     "detail": "1 H1"
-    },
-    {
-     "section": "3",
-     "id": "h2",
-     "label": "H2–H6 structure",
-     "status": "pass",
-     "detail": "5 H2"
-    },
-    {
-     "section": "6",
-     "id": "alt",
-     "label": "Alt text on images",
-     "status": "pass",
-     "detail": "0/4 missing alt"
-    },
-    {
-     "section": "6",
-     "id": "img_names",
-     "label": "Descriptive image file names",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "9",
-     "id": "internal_links",
-     "label": "Internal links from the home page",
-     "status": "pass",
-     "detail": "38 unique"
-    },
-    {
-     "section": "8",
-     "id": "lang_attr",
-     "label": "Language declared (<html lang>)",
-     "status": "pass",
-     "detail": "en"
-    },
-    {
-     "section": "8",
-     "id": "hreflang",
-     "label": "hreflang for language versions",
-     "status": "manual",
-     "detail": "none — needed only if the site serves several languages"
-    },
-    {
-     "section": "5",
-     "id": "jsonld",
-     "label": "JSON-LD structured data",
-     "status": "pass",
-     "detail": "WebSite, Organization, SearchAction, EntryPoint"
-    },
-    {
-     "section": "5",
-     "id": "org_schema",
-     "label": "Organization schema",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "5",
-     "id": "website_schema",
-     "label": "WebSite schema",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "17",
-     "id": "og_title",
-     "label": "og:title",
-     "status": "pass",
-     "detail": "XAD — eXplore Ayah Daily — Qur'an, Hadith & Tafsir in English"
-    },
-    {
-     "section": "17",
-     "id": "og_description",
-     "label": "og:description",
-     "status": "pass",
-     "detail": "XAD is a modern Islamic digital platform bringing the Qur'an, tafsir, hadith, audiobooks, "
-    },
-    {
-     "section": "17",
-     "id": "og_image",
-     "label": "og:image",
-     "status": "pass",
-     "detail": "https://xad.es/icon-512.png"
-    },
-    {
-     "section": "17",
-     "id": "og_url",
-     "label": "og:url",
-     "status": "pass",
-     "detail": "https://xad.es/en"
-    },
-    {
-     "section": "17",
-     "id": "og_type",
-     "label": "og:type",
-     "status": "pass",
-     "detail": "website"
-    },
-    {
-     "section": "17",
-     "id": "twitter_card",
-     "label": "Twitter / X card",
-     "status": "pass",
-     "detail": "summary_large_image"
-    },
-    {
-     "section": "14",
-     "id": "hsts",
-     "label": "HSTS header",
-     "status": "pass",
-     "detail": "max-age=31536000; includeSubDomains; preload"
-    },
-    {
-     "section": "14",
-     "id": "nosniff",
-     "label": "X-Content-Type-Options: nosniff",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "14",
-     "id": "frame",
-     "label": "Clickjacking protection (X-Frame-Options / frame-ancestors)",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "14",
-     "id": "referrer",
-     "label": "Referrer-Policy",
-     "status": "pass",
-     "detail": "strict-origin-when-cross-origin"
-    },
-    {
-     "section": "14",
-     "id": "permissions",
-     "label": "Permissions-Policy",
-     "status": "warn",
-     "detail": ""
-    },
-    {
-     "section": "14",
-     "id": "csp",
-     "label": "Content-Security-Policy",
-     "status": "warn",
-     "detail": "none (optional, but recommended)"
-    },
-    {
-     "section": "14",
-     "id": "mixed",
-     "label": "No mixed content",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "about",
-     "label": "About page",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "contact",
-     "label": "Contact page",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "privacy",
-     "label": "Privacy policy",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "terms",
-     "label": "Terms & conditions",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "19",
-     "id": "analytics",
-     "label": "Analytics installed",
-     "status": "pass",
-     "detail": "other analytics"
-    },
-    {
-     "section": "20",
-     "id": "periodic",
-     "label": "Periodic automated SEO audit",
-     "status": "pass",
-     "detail": "this weekly audit"
-    },
-    {
-     "section": "18",
-     "id": "llms_txt",
-     "label": "llms.txt for AI assistants",
-     "status": "pass",
-     "detail": "HTTP 200"
-    },
-    {
-     "section": "14",
-     "id": "security_txt",
-     "label": "security.txt (RFC 9116)",
-     "status": "pass",
-     "detail": "HTTP 200"
-    },
-    {
-     "section": "2",
-     "id": "manifest",
-     "label": "Web app manifest",
-     "status": "pass",
-     "detail": "/manifest.webmanifest?locale=en"
-    },
-    {
-     "section": "6",
-     "id": "touch_icon",
-     "label": "apple-touch-icon (PNG)",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "17",
-     "id": "og_image_raster",
-     "label": "og:image is PNG / JPG / WebP (social apps ignore SVG)",
-     "status": "pass",
-     "detail": "https://xad.es/icon-512.png"
-    },
-    {
-     "section": "3",
-     "id": "unique_titles",
-     "label": "Unique title on every page",
-     "status": "pass",
-     "detail": "9 pages sampled; 0 duplicate, 0 missing"
-    },
-    {
-     "section": "3",
-     "id": "unique_descriptions",
-     "label": "Unique meta description on every page",
-     "status": "pass",
-     "detail": "0 duplicate, 0 missing"
-    },
-    {
-     "section": "3",
-     "id": "h1_all",
-     "label": "One H1 on every sampled page",
-     "status": "pass",
-     "detail": "0 page(s) with 0 or several H1"
-    },
-    {
-     "section": "3",
-     "id": "title_length_all",
-     "label": "Titles ≤ 60 characters on every sampled page",
-     "status": "warn",
-     "detail": "1/9, e.g. 61: XAD — eXplore Ayah Daily — Qur'an, Hadith & Tafsir in English"
-    },
-    {
-     "section": "3",
-     "id": "desc_length_all",
-     "label": "Descriptions ≤ 160 characters on every sampled page",
-     "status": "warn",
-     "detail": "4/9 longer"
-    },
-    {
-     "section": "2",
-     "id": "canonical_all",
-     "label": "Canonical on every sampled page",
-     "status": "warn",
-     "detail": "1 without"
-    },
-    {
-     "section": "3",
-     "id": "breadcrumbs",
-     "label": "Breadcrumbs on inner pages",
-     "status": "warn",
-     "detail": "0/8"
-    },
-    {
-     "section": "2",
-     "id": "broken",
-     "label": "Sitemap URLs load (no broken pages)",
-     "status": "pass",
-     "detail": "0/8 failing"
-    },
-    {
-     "section": "2",
-     "id": "perf_score",
-     "label": "Performance score (mobile)",
-     "status": "warn",
-     "detail": "69/100 — Lighthouse (runner)"
-    },
-    {
-     "section": "2",
-     "id": "lcp",
-     "label": "LCP ≤ 2.5 s",
-     "status": "fail",
-     "detail": "6.46 s lab"
-    },
-    {
-     "section": "2",
-     "id": "cls",
-     "label": "CLS ≤ 0.1",
-     "status": "pass",
-     "detail": "0.000 lab"
-    },
-    {
-     "section": "2",
-     "id": "inp",
-     "label": "INP ≤ 200 ms (TBT as lab proxy)",
-     "status": "warn",
-     "detail": "TBT 300 ms lab (no field data yet)"
-    },
-    {
-     "section": "4",
-     "id": "content_quality",
-     "label": "Original, useful content that answers search intent",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "4",
-     "id": "content_refresh",
-     "label": "Old content updated; thin/duplicate content removed",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "9",
-     "id": "topic_clusters",
-     "label": "Topic clusters: pillar pages + supporting articles",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "10",
-     "id": "backlinks",
-     "label": "Quality, relevant backlinks; no spam/PBN",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "10",
-     "id": "digital_pr",
-     "label": "Digital PR, brand mentions, official social profiles",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "11",
-     "id": "gbp",
-     "label": "Google Business Profile + consistent NAP (if a physical location)",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "authors",
-     "label": "Author profiles, publish/update dates, sources",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "19",
-     "id": "monitoring",
-     "label": "Monitor clicks, CTR, position, indexed pages in Search Console",
-     "status": "manual",
-     "detail": ""
+     "detail": "HTTP 429"
     }
    ],
-   "pages": [
-    {
-     "url": "https://xad.es/",
-     "title": "XAD — eXplore Ayah Daily — Qur'an, Hadith & Tafsir in English",
-     "desc": "XAD is a modern Islamic digital platform bringing the Qur'an, tafsir, hadith, audiobooks, books, and inspiring stories together in a comfortable, immersive audio experience — accessible anytime.",
-     "h1": 1
-    },
-    {
-     "url": "https://xad.es/quran",
-     "status": 200,
-     "title": "Qur'an — XAD",
-     "desc": "Choose the best way to understand every verse of the Qur'an, tailored to your needs.",
-     "h1": 1
-    },
-    {
-     "url": "https://xad.es/hadith",
-     "status": 200,
-     "title": "Hadith Library — XAD",
-     "desc": "The nine books of the Sunnah plus the Forty Hadith of an-Nawawi and the Hadith Qudsi — read in full, Arabic with translation, every hadith narratable aloud.",
-     "h1": 1
-    },
-    {
-     "url": "https://xad.es/sanad",
-     "status": 200,
-     "title": "Sanad Explorer — XAD",
-     "desc": "See the chain of narrators (isnad) carried in each hadith's own Arabic text.",
-     "h1": 1
-    },
-    {
-     "url": "https://xad.es/stories",
-     "status": 200,
-     "title": "Stories of the Prophets — XAD",
-     "desc": "Stories full of wisdom from the prophets and messengers of Allah",
-     "h1": 1
-    },
-    {
-     "url": "https://xad.es/books",
-     "status": 200,
-     "title": "Islamic Library — XAD",
-     "desc": "Classical works of the Islamic tradition — tafsir, hadith, the four madzhab, sirah, history and the lives of the scholars. Every summary can be listened to aloud.",
-     "h1": 1
-    },
-    {
-     "url": "https://xad.es/classical-books",
-     "status": 200,
-     "title": "Classical Islamic Texts — Digital Library — XAD",
-     "desc": "Classical Islamic texts organized by field: fiqh, creed, character, Arabic grammar. Complete with author, chapter-by-chapter Arabic text, translation, and commentary.",
-     "h1": 1
-    },
-    {
-     "url": "https://xad.es/daily-practices",
-     "status": 200,
-     "title": "Daily Practices — Du'a, Dhikr, Prophetic Medicine — XAD",
-     "desc": "A tidy collection of daily practices: du'a from waking to sleeping, morning & evening dhikr, authentic prophetic medicine, and the etiquette of cleanliness & self-care — with Arabic, transliteration, translation, and audio.",
-     "h1": 1
-    },
-    {
-     "url": "https://xad.es/hajj-umrah",
-     "status": 200,
-     "title": "Hajj & Umrah — Packages & Guidance — XAD",
-     "desc": "Hajj and Umrah packages on XAD: clear duration and departures, contact the organiser directly. Promotion slots for travel agents are available.",
-     "h1": 1
-    }
-   ],
-   "score": 89,
-   "pass": 58,
-   "fail": 2,
-   "warn": 12,
-   "manual": 10
+   "pages": [],
+   "score": 0,
+   "pass": 0,
+   "fail": 1,
+   "warn": 0,
+   "manual": 0
   },
   {
    "domain": "jai.lat",
    "repo": "p2nshooter/Jai",
-   "reachable": true,
-   "finalUrl": "https://jai.lat/",
+   "reachable": false,
    "checks": [
     {
      "section": "1",
      "id": "https",
-     "label": "HTTPS with a valid SSL certificate",
-     "status": "pass",
-     "detail": "200 https://jai.lat/"
-    },
-    {
-     "section": "1",
-     "id": "http_redirect",
-     "label": "HTTP redirects to HTTPS",
-     "status": "pass",
-     "detail": "301 http://jai.lat/ → 200 https://jai.lat/ → https://jai.lat/"
-    },
-    {
-     "section": "2",
-     "id": "redirect_chain",
-     "label": "No redirect chains (≤1 hop to the final URL)",
-     "status": "pass",
-     "detail": "1 hop(s) from http://jai.lat/"
-    },
-    {
-     "section": "1",
-     "id": "canonical_host",
-     "label": "One canonical host (www ↔ apex redirect)",
+     "label": "Site reachable over HTTPS",
      "status": "fail",
-     "detail": "www.jai.lat → https://www.jai.lat/"
-    },
-    {
-     "section": "1",
-     "id": "gsc",
-     "label": "Google Search Console",
-     "status": "pass",
-     "detail": "Domain property verified"
-    },
-    {
-     "section": "1",
-     "id": "bing",
-     "label": "Bing Webmaster Tools verification",
-     "status": "manual",
-     "detail": "No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works)"
-    },
-    {
-     "section": "1",
-     "id": "robots",
-     "label": "robots.txt present",
-     "status": "pass",
-     "detail": "5 lines"
-    },
-    {
-     "section": "16",
-     "id": "robots_sitemap",
-     "label": "robots.txt declares the sitemap",
-     "status": "pass",
-     "detail": "https://jai.lat/sitemap.xml"
-    },
-    {
-     "section": "15",
-     "id": "robots_open",
-     "label": "robots.txt lets crawlers reach the site",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "18",
-     "id": "ai_crawlers",
-     "label": "AI / generative-search crawlers allowed",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "16",
-     "id": "sitemap",
-     "label": "XML sitemap",
-     "status": "pass",
-     "detail": "HTTP 200 https://jai.lat/sitemap.xml — 102 URLs"
-    },
-    {
-     "section": "16",
-     "id": "sitemap_canonical",
-     "label": "Sitemap lists only canonical-host URLs",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "1",
-     "id": "clean_urls",
-     "label": "Clean, readable URLs",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "1",
-     "id": "real_404",
-     "label": "Missing pages return a real 404",
-     "status": "pass",
-     "detail": "HTTP 404"
-    },
-    {
-     "section": "2",
-     "id": "canonical",
-     "label": "Canonical URL on the home page",
-     "status": "pass",
-     "detail": "https://jai.lat"
-    },
-    {
-     "section": "2",
-     "id": "mobile",
-     "label": "Mobile-friendly viewport",
-     "status": "pass",
-     "detail": "width=device-width, initial-scale=1"
-    },
-    {
-     "section": "2",
-     "id": "compression",
-     "label": "GZIP / Brotli compression",
-     "status": "pass",
-     "detail": "br"
-    },
-    {
-     "section": "2",
-     "id": "cdn",
-     "label": "Served through a CDN",
-     "status": "pass",
-     "detail": "Cloudflare"
-    },
-    {
-     "section": "2",
-     "id": "ttfb",
-     "label": "Server response time",
-     "status": "pass",
-     "detail": "557 ms (from a GitHub runner)"
-    },
-    {
-     "section": "2",
-     "id": "html_cache",
-     "label": "Browser/edge caching headers",
-     "status": "pass",
-     "detail": "s-maxage=31536000"
-    },
-    {
-     "section": "2",
-     "id": "render_blocking",
-     "label": "No render-blocking scripts in <head>",
-     "status": "pass",
-     "detail": "0 blocking script(s)"
-    },
-    {
-     "section": "6",
-     "id": "lazy",
-     "label": "Lazy-loading below-the-fold images",
-     "status": "na",
-     "detail": "0/0 lazy"
-    },
-    {
-     "section": "6",
-     "id": "webp",
-     "label": "WebP / AVIF images",
-     "status": "warn",
-     "detail": "no WebP/AVIF found on the home page"
-    },
-    {
-     "section": "6",
-     "id": "img_dims",
-     "label": "Images carry width & height (no layout shift)",
-     "status": "pass",
-     "detail": "1/1"
-    },
-    {
-     "section": "2",
-     "id": "fonts",
-     "label": "Fonts optimised (preload / font-display: swap)",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "15",
-     "id": "indexable",
-     "label": "Home page is indexable (no noindex)",
-     "status": "pass",
-     "detail": "index, follow"
-    },
-    {
-     "section": "3",
-     "id": "title",
-     "label": "Title tag (10–60 chars)",
-     "status": "pass",
-     "detail": "22: Jai — Money that grows"
-    },
-    {
-     "section": "3",
-     "id": "meta_description",
-     "label": "Meta description (50–160 chars)",
-     "status": "pass",
-     "detail": "155: Independent, plain-English guides to investing, saving and building lasting wealth: the sl…"
-    },
-    {
-     "section": "3",
-     "id": "h1",
-     "label": "Exactly one H1",
-     "status": "pass",
-     "detail": "1 H1"
-    },
-    {
-     "section": "3",
-     "id": "h2",
-     "label": "H2–H6 structure",
-     "status": "pass",
-     "detail": "3 H2"
-    },
-    {
-     "section": "6",
-     "id": "alt",
-     "label": "Alt text on images",
-     "status": "pass",
-     "detail": "0/1 missing alt"
-    },
-    {
-     "section": "6",
-     "id": "img_names",
-     "label": "Descriptive image file names",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "9",
-     "id": "internal_links",
-     "label": "Internal links from the home page",
-     "status": "pass",
-     "detail": "93 unique"
-    },
-    {
-     "section": "8",
-     "id": "lang_attr",
-     "label": "Language declared (<html lang>)",
-     "status": "pass",
-     "detail": "en"
-    },
-    {
-     "section": "8",
-     "id": "hreflang",
-     "label": "hreflang for language versions",
-     "status": "manual",
-     "detail": "none — needed only if the site serves several languages"
-    },
-    {
-     "section": "5",
-     "id": "jsonld",
-     "label": "JSON-LD structured data",
-     "status": "pass",
-     "detail": "Organization, WebSite"
-    },
-    {
-     "section": "5",
-     "id": "org_schema",
-     "label": "Organization schema",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "5",
-     "id": "website_schema",
-     "label": "WebSite schema",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "17",
-     "id": "og_title",
-     "label": "og:title",
-     "status": "pass",
-     "detail": "Jai — Money that grows"
-    },
-    {
-     "section": "17",
-     "id": "og_description",
-     "label": "og:description",
-     "status": "pass",
-     "detail": "Independent, plain-English guides to investing, saving and building lasting wealth: the sl"
-    },
-    {
-     "section": "17",
-     "id": "og_image",
-     "label": "og:image",
-     "status": "pass",
-     "detail": "https://jai.lat/opengraph-image.png?opengraph-image.1wtm_c6tll1hg.png"
-    },
-    {
-     "section": "17",
-     "id": "og_url",
-     "label": "og:url",
-     "status": "fail",
-     "detail": "missing"
-    },
-    {
-     "section": "17",
-     "id": "og_type",
-     "label": "og:type",
-     "status": "pass",
-     "detail": "website"
-    },
-    {
-     "section": "17",
-     "id": "twitter_card",
-     "label": "Twitter / X card",
-     "status": "pass",
-     "detail": "summary_large_image"
-    },
-    {
-     "section": "14",
-     "id": "hsts",
-     "label": "HSTS header",
-     "status": "fail",
-     "detail": "missing"
-    },
-    {
-     "section": "14",
-     "id": "nosniff",
-     "label": "X-Content-Type-Options: nosniff",
-     "status": "fail",
-     "detail": ""
-    },
-    {
-     "section": "14",
-     "id": "frame",
-     "label": "Clickjacking protection (X-Frame-Options / frame-ancestors)",
-     "status": "fail",
-     "detail": ""
-    },
-    {
-     "section": "14",
-     "id": "referrer",
-     "label": "Referrer-Policy",
-     "status": "fail",
-     "detail": ""
-    },
-    {
-     "section": "14",
-     "id": "permissions",
-     "label": "Permissions-Policy",
-     "status": "warn",
-     "detail": ""
-    },
-    {
-     "section": "14",
-     "id": "csp",
-     "label": "Content-Security-Policy",
-     "status": "warn",
-     "detail": "none (optional, but recommended)"
-    },
-    {
-     "section": "14",
-     "id": "mixed",
-     "label": "No mixed content",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "about",
-     "label": "About page",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "contact",
-     "label": "Contact page",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "privacy",
-     "label": "Privacy policy",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "terms",
-     "label": "Terms & conditions",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "19",
-     "id": "analytics",
-     "label": "Analytics installed",
-     "status": "pass",
-     "detail": "other analytics"
-    },
-    {
-     "section": "20",
-     "id": "periodic",
-     "label": "Periodic automated SEO audit",
-     "status": "pass",
-     "detail": "this weekly audit"
-    },
-    {
-     "section": "18",
-     "id": "llms_txt",
-     "label": "llms.txt for AI assistants",
-     "status": "pass",
-     "detail": "HTTP 200"
-    },
-    {
-     "section": "14",
-     "id": "security_txt",
-     "label": "security.txt (RFC 9116)",
-     "status": "pass",
-     "detail": "HTTP 200"
-    },
-    {
-     "section": "2",
-     "id": "manifest",
-     "label": "Web app manifest",
-     "status": "pass",
-     "detail": "/manifest.webmanifest"
-    },
-    {
-     "section": "6",
-     "id": "touch_icon",
-     "label": "apple-touch-icon (PNG)",
-     "status": "warn",
-     "detail": ""
-    },
-    {
-     "section": "17",
-     "id": "og_image_raster",
-     "label": "og:image is PNG / JPG / WebP (social apps ignore SVG)",
-     "status": "pass",
-     "detail": "https://jai.lat/opengraph-image.png?opengraph-image.1wtm_c6tll1hg.png"
-    },
-    {
-     "section": "3",
-     "id": "unique_titles",
-     "label": "Unique title on every page",
-     "status": "pass",
-     "detail": "9 pages sampled; 0 duplicate, 0 missing"
-    },
-    {
-     "section": "3",
-     "id": "unique_descriptions",
-     "label": "Unique meta description on every page",
-     "status": "pass",
-     "detail": "0 duplicate, 0 missing"
-    },
-    {
-     "section": "3",
-     "id": "h1_all",
-     "label": "One H1 on every sampled page",
-     "status": "pass",
-     "detail": "0 page(s) with 0 or several H1"
-    },
-    {
-     "section": "3",
-     "id": "title_length_all",
-     "label": "Titles ≤ 60 characters on every sampled page",
-     "status": "pass",
-     "detail": "9 pages"
-    },
-    {
-     "section": "3",
-     "id": "desc_length_all",
-     "label": "Descriptions ≤ 160 characters on every sampled page",
-     "status": "pass",
-     "detail": "0/9 longer"
-    },
-    {
-     "section": "2",
-     "id": "canonical_all",
-     "label": "Canonical on every sampled page",
-     "status": "pass",
-     "detail": "0 without"
-    },
-    {
-     "section": "3",
-     "id": "breadcrumbs",
-     "label": "Breadcrumbs on inner pages",
-     "status": "warn",
-     "detail": "2/8"
-    },
-    {
-     "section": "2",
-     "id": "broken",
-     "label": "Sitemap URLs load (no broken pages)",
-     "status": "pass",
-     "detail": "0/8 failing"
-    },
-    {
-     "section": "2",
-     "id": "cwv",
-     "label": "Core Web Vitals (PageSpeed, mobile)",
-     "status": "manual",
-     "detail": "PageSpeed API rate-limited; Lighthouse ran on the first 6 domains of this run only"
-    },
-    {
-     "section": "4",
-     "id": "content_quality",
-     "label": "Original, useful content that answers search intent",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "4",
-     "id": "content_refresh",
-     "label": "Old content updated; thin/duplicate content removed",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "9",
-     "id": "topic_clusters",
-     "label": "Topic clusters: pillar pages + supporting articles",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "10",
-     "id": "backlinks",
-     "label": "Quality, relevant backlinks; no spam/PBN",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "10",
-     "id": "digital_pr",
-     "label": "Digital PR, brand mentions, official social profiles",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "11",
-     "id": "gbp",
-     "label": "Google Business Profile + consistent NAP (if a physical location)",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "authors",
-     "label": "Author profiles, publish/update dates, sources",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "19",
-     "id": "monitoring",
-     "label": "Monitor clicks, CTR, position, indexed pages in Search Console",
-     "status": "manual",
-     "detail": ""
+     "detail": "TypeError: UNABLE_TO_GET_ISSUER_CERT_LOCALLY"
     }
    ],
-   "pages": [
-    {
-     "url": "https://jai.lat/",
-     "title": "Jai — Money that grows",
-     "desc": "Independent, plain-English guides to investing, saving and building lasting wealth: the slow, evidence-based moves that compound, with no tips and no hype.",
-     "h1": 1
-    },
-    {
-     "url": "https://jai.lat/category/investing",
-     "status": 200,
-     "title": "Investing · Jai",
-     "desc": "Index funds, diversification and the long game",
-     "h1": 1
-    },
-    {
-     "url": "https://jai.lat/category/saving",
-     "status": 200,
-     "title": "Saving · Jai",
-     "desc": "Emergency funds, rates and automating money",
-     "h1": 1
-    },
-    {
-     "url": "https://jai.lat/category/income",
-     "status": 200,
-     "title": "Income · Jai",
-     "desc": "Raises, side income and growing what you earn",
-     "h1": 1
-    },
-    {
-     "url": "https://jai.lat/category/mindset",
-     "status": 200,
-     "title": "Money Mindset · Jai",
-     "desc": "Habits, psychology and avoiding costly mistakes",
-     "h1": 1
-    },
-    {
-     "url": "https://jai.lat/category/retirement",
-     "status": 200,
-     "title": "Retirement · Jai",
-     "desc": "Compounding, drawdown and financial freedom",
-     "h1": 1
-    },
-    {
-     "url": "https://jai.lat/category/espanol",
-     "status": 200,
-     "title": "En español · Jai",
-     "desc": "Guías de finanzas personales para Latinoamérica, escritas en español",
-     "h1": 1
-    },
-    {
-     "url": "https://jai.lat/articles/pay-yourself-first",
-     "status": 200,
-     "title": "Pay Yourself First: The One Rule That Quietly Builds Wealth",
-     "desc": "Most people save whatever is left at the end of the month, and nothing is left.",
-     "h1": 1
-    },
-    {
-     "url": "https://jai.lat/articles/index-fund-investing-basics",
-     "status": 200,
-     "title": "Index Fund Investing · Jai",
-     "desc": "The most evidence-backed idea in investing, explained from scratch — why owning everything cheaply tends to beat trying to pick winners, and the discipline…",
-     "h1": 1
-    }
-   ],
-   "score": 87,
-   "pass": 56,
-   "fail": 6,
-   "warn": 5,
-   "manual": 11
+   "pages": [],
+   "score": 0,
+   "pass": 0,
+   "fail": 1,
+   "warn": 0,
+   "manual": 0
   },
   {
    "domain": "lie.skin",
    "repo": "p2nshooter/Lie",
-   "reachable": true,
-   "finalUrl": "https://lie.skin/",
+   "reachable": false,
    "checks": [
     {
      "section": "1",
      "id": "https",
-     "label": "HTTPS with a valid SSL certificate",
-     "status": "pass",
-     "detail": "200 https://lie.skin/"
-    },
-    {
-     "section": "1",
-     "id": "http_redirect",
-     "label": "HTTP redirects to HTTPS",
-     "status": "pass",
-     "detail": "301 http://lie.skin/ → 200 https://lie.skin/ → https://lie.skin/"
-    },
-    {
-     "section": "2",
-     "id": "redirect_chain",
-     "label": "No redirect chains (≤1 hop to the final URL)",
-     "status": "pass",
-     "detail": "1 hop(s) from http://lie.skin/"
-    },
-    {
-     "section": "1",
-     "id": "canonical_host",
-     "label": "One canonical host (www ↔ apex redirect)",
+     "label": "Site reachable over HTTPS",
      "status": "fail",
-     "detail": "www.lie.skin → https://www.lie.skin/"
-    },
-    {
-     "section": "1",
-     "id": "gsc",
-     "label": "Google Search Console",
-     "status": "pass",
-     "detail": "Domain property verified"
-    },
-    {
-     "section": "1",
-     "id": "bing",
-     "label": "Bing Webmaster Tools verification",
-     "status": "manual",
-     "detail": "No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works)"
-    },
-    {
-     "section": "1",
-     "id": "robots",
-     "label": "robots.txt present",
-     "status": "pass",
-     "detail": "5 lines"
-    },
-    {
-     "section": "16",
-     "id": "robots_sitemap",
-     "label": "robots.txt declares the sitemap",
-     "status": "pass",
-     "detail": "https://lie.skin/sitemap.xml"
-    },
-    {
-     "section": "15",
-     "id": "robots_open",
-     "label": "robots.txt lets crawlers reach the site",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "18",
-     "id": "ai_crawlers",
-     "label": "AI / generative-search crawlers allowed",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "16",
-     "id": "sitemap",
-     "label": "XML sitemap",
-     "status": "pass",
-     "detail": "HTTP 200 https://lie.skin/sitemap.xml — 91 URLs"
-    },
-    {
-     "section": "16",
-     "id": "sitemap_canonical",
-     "label": "Sitemap lists only canonical-host URLs",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "1",
-     "id": "clean_urls",
-     "label": "Clean, readable URLs",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "1",
-     "id": "real_404",
-     "label": "Missing pages return a real 404",
-     "status": "pass",
-     "detail": "HTTP 404"
-    },
-    {
-     "section": "2",
-     "id": "canonical",
-     "label": "Canonical URL on the home page",
-     "status": "pass",
-     "detail": "https://lie.skin"
-    },
-    {
-     "section": "2",
-     "id": "mobile",
-     "label": "Mobile-friendly viewport",
-     "status": "pass",
-     "detail": "width=device-width, initial-scale=1"
-    },
-    {
-     "section": "2",
-     "id": "compression",
-     "label": "GZIP / Brotli compression",
-     "status": "pass",
-     "detail": "br"
-    },
-    {
-     "section": "2",
-     "id": "cdn",
-     "label": "Served through a CDN",
-     "status": "pass",
-     "detail": "Cloudflare"
-    },
-    {
-     "section": "2",
-     "id": "ttfb",
-     "label": "Server response time",
-     "status": "pass",
-     "detail": "664 ms (from a GitHub runner)"
-    },
-    {
-     "section": "2",
-     "id": "html_cache",
-     "label": "Browser/edge caching headers",
-     "status": "pass",
-     "detail": "s-maxage=31536000"
-    },
-    {
-     "section": "2",
-     "id": "render_blocking",
-     "label": "No render-blocking scripts in <head>",
-     "status": "pass",
-     "detail": "0 blocking script(s)"
-    },
-    {
-     "section": "6",
-     "id": "lazy",
-     "label": "Lazy-loading below-the-fold images",
-     "status": "na",
-     "detail": "0/0 lazy"
-    },
-    {
-     "section": "6",
-     "id": "webp",
-     "label": "WebP / AVIF images",
-     "status": "warn",
-     "detail": "no WebP/AVIF found on the home page"
-    },
-    {
-     "section": "6",
-     "id": "img_dims",
-     "label": "Images carry width & height (no layout shift)",
-     "status": "pass",
-     "detail": "1/1"
-    },
-    {
-     "section": "2",
-     "id": "fonts",
-     "label": "Fonts optimised (preload / font-display: swap)",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "15",
-     "id": "indexable",
-     "label": "Home page is indexable (no noindex)",
-     "status": "pass",
-     "detail": "index, follow"
-    },
-    {
-     "section": "3",
-     "id": "title",
-     "label": "Title tag (10–60 chars)",
-     "status": "pass",
-     "detail": "30: Lie — Skincare, evidence-first"
-    },
-    {
-     "section": "3",
-     "id": "meta_description",
-     "label": "Meta description (50–160 chars)",
-     "status": "pass",
-     "detail": "155: Independent, dermatology-informed skincare guides: what the evidence says about ingredient…"
-    },
-    {
-     "section": "3",
-     "id": "h1",
-     "label": "Exactly one H1",
-     "status": "pass",
-     "detail": "1 H1"
-    },
-    {
-     "section": "3",
-     "id": "h2",
-     "label": "H2–H6 structure",
-     "status": "pass",
-     "detail": "3 H2"
-    },
-    {
-     "section": "6",
-     "id": "alt",
-     "label": "Alt text on images",
-     "status": "pass",
-     "detail": "0/1 missing alt"
-    },
-    {
-     "section": "6",
-     "id": "img_names",
-     "label": "Descriptive image file names",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "9",
-     "id": "internal_links",
-     "label": "Internal links from the home page",
-     "status": "pass",
-     "detail": "92 unique"
-    },
-    {
-     "section": "8",
-     "id": "lang_attr",
-     "label": "Language declared (<html lang>)",
-     "status": "pass",
-     "detail": "en"
-    },
-    {
-     "section": "8",
-     "id": "hreflang",
-     "label": "hreflang for language versions",
-     "status": "manual",
-     "detail": "none — needed only if the site serves several languages"
-    },
-    {
-     "section": "5",
-     "id": "jsonld",
-     "label": "JSON-LD structured data",
-     "status": "pass",
-     "detail": "Organization, WebSite"
-    },
-    {
-     "section": "5",
-     "id": "org_schema",
-     "label": "Organization schema",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "5",
-     "id": "website_schema",
-     "label": "WebSite schema",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "17",
-     "id": "og_title",
-     "label": "og:title",
-     "status": "pass",
-     "detail": "Lie — Skincare, evidence-first"
-    },
-    {
-     "section": "17",
-     "id": "og_description",
-     "label": "og:description",
-     "status": "pass",
-     "detail": "Independent, dermatology-informed skincare guides: what the evidence says about ingredient"
-    },
-    {
-     "section": "17",
-     "id": "og_image",
-     "label": "og:image",
-     "status": "pass",
-     "detail": "https://lie.skin/opengraph-image.png?opengraph-image.3mys5z9puz6y8.png"
-    },
-    {
-     "section": "17",
-     "id": "og_url",
-     "label": "og:url",
-     "status": "fail",
-     "detail": "missing"
-    },
-    {
-     "section": "17",
-     "id": "og_type",
-     "label": "og:type",
-     "status": "pass",
-     "detail": "website"
-    },
-    {
-     "section": "17",
-     "id": "twitter_card",
-     "label": "Twitter / X card",
-     "status": "pass",
-     "detail": "summary_large_image"
-    },
-    {
-     "section": "14",
-     "id": "hsts",
-     "label": "HSTS header",
-     "status": "fail",
-     "detail": "missing"
-    },
-    {
-     "section": "14",
-     "id": "nosniff",
-     "label": "X-Content-Type-Options: nosniff",
-     "status": "fail",
-     "detail": ""
-    },
-    {
-     "section": "14",
-     "id": "frame",
-     "label": "Clickjacking protection (X-Frame-Options / frame-ancestors)",
-     "status": "fail",
-     "detail": ""
-    },
-    {
-     "section": "14",
-     "id": "referrer",
-     "label": "Referrer-Policy",
-     "status": "fail",
-     "detail": ""
-    },
-    {
-     "section": "14",
-     "id": "permissions",
-     "label": "Permissions-Policy",
-     "status": "warn",
-     "detail": ""
-    },
-    {
-     "section": "14",
-     "id": "csp",
-     "label": "Content-Security-Policy",
-     "status": "warn",
-     "detail": "none (optional, but recommended)"
-    },
-    {
-     "section": "14",
-     "id": "mixed",
-     "label": "No mixed content",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "about",
-     "label": "About page",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "contact",
-     "label": "Contact page",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "privacy",
-     "label": "Privacy policy",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "terms",
-     "label": "Terms & conditions",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "19",
-     "id": "analytics",
-     "label": "Analytics installed",
-     "status": "pass",
-     "detail": "other analytics"
-    },
-    {
-     "section": "20",
-     "id": "periodic",
-     "label": "Periodic automated SEO audit",
-     "status": "pass",
-     "detail": "this weekly audit"
-    },
-    {
-     "section": "18",
-     "id": "llms_txt",
-     "label": "llms.txt for AI assistants",
-     "status": "pass",
-     "detail": "HTTP 200"
-    },
-    {
-     "section": "14",
-     "id": "security_txt",
-     "label": "security.txt (RFC 9116)",
-     "status": "pass",
-     "detail": "HTTP 200"
-    },
-    {
-     "section": "2",
-     "id": "manifest",
-     "label": "Web app manifest",
-     "status": "pass",
-     "detail": "/manifest.webmanifest"
-    },
-    {
-     "section": "6",
-     "id": "touch_icon",
-     "label": "apple-touch-icon (PNG)",
-     "status": "warn",
-     "detail": ""
-    },
-    {
-     "section": "17",
-     "id": "og_image_raster",
-     "label": "og:image is PNG / JPG / WebP (social apps ignore SVG)",
-     "status": "pass",
-     "detail": "https://lie.skin/opengraph-image.png?opengraph-image.3mys5z9puz6y8.png"
-    },
-    {
-     "section": "3",
-     "id": "unique_titles",
-     "label": "Unique title on every page",
-     "status": "pass",
-     "detail": "9 pages sampled; 0 duplicate, 0 missing"
-    },
-    {
-     "section": "3",
-     "id": "unique_descriptions",
-     "label": "Unique meta description on every page",
-     "status": "pass",
-     "detail": "0 duplicate, 0 missing"
-    },
-    {
-     "section": "3",
-     "id": "h1_all",
-     "label": "One H1 on every sampled page",
-     "status": "pass",
-     "detail": "0 page(s) with 0 or several H1"
-    },
-    {
-     "section": "3",
-     "id": "title_length_all",
-     "label": "Titles ≤ 60 characters on every sampled page",
-     "status": "pass",
-     "detail": "9 pages"
-    },
-    {
-     "section": "3",
-     "id": "desc_length_all",
-     "label": "Descriptions ≤ 160 characters on every sampled page",
-     "status": "pass",
-     "detail": "0/9 longer"
-    },
-    {
-     "section": "2",
-     "id": "canonical_all",
-     "label": "Canonical on every sampled page",
-     "status": "pass",
-     "detail": "0 without"
-    },
-    {
-     "section": "3",
-     "id": "breadcrumbs",
-     "label": "Breadcrumbs on inner pages",
-     "status": "warn",
-     "detail": "3/8"
-    },
-    {
-     "section": "2",
-     "id": "broken",
-     "label": "Sitemap URLs load (no broken pages)",
-     "status": "pass",
-     "detail": "0/8 failing"
-    },
-    {
-     "section": "2",
-     "id": "cwv",
-     "label": "Core Web Vitals (PageSpeed, mobile)",
-     "status": "manual",
-     "detail": "PageSpeed API rate-limited; Lighthouse ran on the first 6 domains of this run only"
-    },
-    {
-     "section": "4",
-     "id": "content_quality",
-     "label": "Original, useful content that answers search intent",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "4",
-     "id": "content_refresh",
-     "label": "Old content updated; thin/duplicate content removed",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "9",
-     "id": "topic_clusters",
-     "label": "Topic clusters: pillar pages + supporting articles",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "10",
-     "id": "backlinks",
-     "label": "Quality, relevant backlinks; no spam/PBN",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "10",
-     "id": "digital_pr",
-     "label": "Digital PR, brand mentions, official social profiles",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "11",
-     "id": "gbp",
-     "label": "Google Business Profile + consistent NAP (if a physical location)",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "authors",
-     "label": "Author profiles, publish/update dates, sources",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "19",
-     "id": "monitoring",
-     "label": "Monitor clicks, CTR, position, indexed pages in Search Console",
-     "status": "manual",
-     "detail": ""
+     "detail": "TypeError: UNABLE_TO_GET_ISSUER_CERT_LOCALLY"
     }
    ],
-   "pages": [
-    {
-     "url": "https://lie.skin/",
-     "title": "Lie — Skincare, evidence-first",
-     "desc": "Independent, dermatology-informed skincare guides: what the evidence says about ingredients, routines and conditions, with no brand spin or miracle claims.",
-     "h1": 1
-    },
-    {
-     "url": "https://lie.skin/category/ingredients",
-     "status": 200,
-     "title": "Ingredients · Lie",
-     "desc": "What actually works, from retinoids to niacinamide",
-     "h1": 1
-    },
-    {
-     "url": "https://lie.skin/category/routine",
-     "status": 200,
-     "title": "Routines · Lie",
-     "desc": "Building a simple, effective routine that lasts",
-     "h1": 1
-    },
-    {
-     "url": "https://lie.skin/category/concerns",
-     "status": 200,
-     "title": "Skin Concerns · Lie",
-     "desc": "Acne, ageing, dryness and sensitivity",
-     "h1": 1
-    },
-    {
-     "url": "https://lie.skin/category/sun",
-     "status": 200,
-     "title": "Sun & Protection · Lie",
-     "desc": "SPF, UV and protecting your skin barrier",
-     "h1": 1
-    },
-    {
-     "url": "https://lie.skin/category/myths",
-     "status": 200,
-     "title": "Myths & Facts · Lie",
-     "desc": "Separating evidence from marketing",
-     "h1": 1
-    },
-    {
-     "url": "https://lie.skin/articles/skincare-routine-basics",
-     "status": 200,
-     "title": "The Only Three Steps a Skincare Routine Really Needs · Lie",
-     "desc": "The industry sells ten-step routines; the evidence supports three. What a genuinely effective, minimal routine looks like — and why more products often mean…",
-     "h1": 1
-    },
-    {
-     "url": "https://lie.skin/articles/sunscreen-guide",
-     "status": 200,
-     "title": "Sunscreen · Lie",
-     "desc": "No serum comes close. Why daily sun protection is the best-supported skincare step of all, how much to use, and the myths that stop people wearing it.",
-     "h1": 1
-    },
-    {
-     "url": "https://lie.skin/articles/retinoids-explained",
-     "status": 200,
-     "title": "Retinoids · Lie",
-     "desc": "Behind the confusing names sits one of the few skincare ingredients with decades of evidence.",
-     "h1": 1
-    }
-   ],
-   "score": 87,
-   "pass": 56,
-   "fail": 6,
-   "warn": 5,
-   "manual": 11
+   "pages": [],
+   "score": 0,
+   "pass": 0,
+   "fail": 1,
+   "warn": 0,
+   "manual": 0
   },
   {
    "domain": "oldco.in",
@@ -5198,8 +2085,8 @@
      "section": "1",
      "id": "canonical_host",
      "label": "One canonical host (www ↔ apex redirect)",
-     "status": "fail",
-     "detail": "www.oldco.in → https://www.oldco.in/"
+     "status": "pass",
+     "detail": "www.oldco.in → https://oldco.in/"
     },
     {
      "section": "1",
@@ -5304,7 +2191,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "warn",
-     "detail": "882 ms (from a GitHub runner)"
+     "detail": "1043 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -5665,10 +2552,31 @@
     },
     {
      "section": "2",
-     "id": "cwv",
-     "label": "Core Web Vitals (PageSpeed, mobile)",
-     "status": "manual",
-     "detail": "PageSpeed API rate-limited; Lighthouse ran on the first 6 domains of this run only"
+     "id": "perf_score",
+     "label": "Performance score (mobile)",
+     "status": "warn",
+     "detail": "55/100 — Lighthouse (runner)"
+    },
+    {
+     "section": "2",
+     "id": "lcp",
+     "label": "LCP ≤ 2.5 s",
+     "status": "fail",
+     "detail": "9.64 s lab"
+    },
+    {
+     "section": "2",
+     "id": "cls",
+     "label": "CLS ≤ 0.1",
+     "status": "pass",
+     "detail": "0.000 lab"
+    },
+    {
+     "section": "2",
+     "id": "inp",
+     "label": "INP ≤ 200 ms (TBT as lab proxy)",
+     "status": "warn",
+     "detail": "TBT 379 ms lab (no field data yet)"
     },
     {
      "section": "4",
@@ -5791,11 +2699,11 @@
      "h1": 1
     }
    ],
-   "score": 87,
-   "pass": 55,
+   "score": 86,
+   "pass": 57,
    "fail": 6,
-   "warn": 6,
-   "manual": 11
+   "warn": 8,
+   "manual": 10
   },
   {
    "domain": "profity.in",
@@ -5828,8 +2736,8 @@
      "section": "1",
      "id": "canonical_host",
      "label": "One canonical host (www ↔ apex redirect)",
-     "status": "fail",
-     "detail": "www.profity.in → https://www.profity.in/"
+     "status": "pass",
+     "detail": "www.profity.in → https://profity.in/"
     },
     {
      "section": "1",
@@ -5933,8 +2841,8 @@
      "section": "2",
      "id": "ttfb",
      "label": "Server response time",
-     "status": "pass",
-     "detail": "662 ms (from a GitHub runner)"
+     "status": "warn",
+     "detail": "940 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -6295,10 +3203,31 @@
     },
     {
      "section": "2",
-     "id": "cwv",
-     "label": "Core Web Vitals (PageSpeed, mobile)",
-     "status": "manual",
-     "detail": "PageSpeed API rate-limited; Lighthouse ran on the first 6 domains of this run only"
+     "id": "perf_score",
+     "label": "Performance score (mobile)",
+     "status": "warn",
+     "detail": "57/100 — Lighthouse (runner)"
+    },
+    {
+     "section": "2",
+     "id": "lcp",
+     "label": "LCP ≤ 2.5 s",
+     "status": "fail",
+     "detail": "9.30 s lab"
+    },
+    {
+     "section": "2",
+     "id": "cls",
+     "label": "CLS ≤ 0.1",
+     "status": "pass",
+     "detail": "0.000 lab"
+    },
+    {
+     "section": "2",
+     "id": "inp",
+     "label": "INP ≤ 200 ms (TBT as lab proxy)",
+     "status": "warn",
+     "detail": "TBT 346 ms lab (no field data yet)"
     },
     {
      "section": "4",
@@ -6421,1271 +3350,51 @@
      "h1": 1
     }
    ],
-   "score": 87,
-   "pass": 56,
+   "score": 86,
+   "pass": 57,
    "fail": 6,
-   "warn": 5,
-   "manual": 11
+   "warn": 8,
+   "manual": 10
   },
   {
    "domain": "1fr.fr",
    "repo": "p2nshooter/ulyah.com",
-   "reachable": true,
-   "finalUrl": "https://1fr.fr/",
+   "reachable": false,
    "checks": [
     {
      "section": "1",
      "id": "https",
-     "label": "HTTPS with a valid SSL certificate",
-     "status": "pass",
-     "detail": "200 https://1fr.fr/"
-    },
-    {
-     "section": "1",
-     "id": "http_redirect",
-     "label": "HTTP redirects to HTTPS",
-     "status": "pass",
-     "detail": "301 http://1fr.fr/ → 200 https://1fr.fr/ → https://1fr.fr/"
-    },
-    {
-     "section": "2",
-     "id": "redirect_chain",
-     "label": "No redirect chains (≤1 hop to the final URL)",
-     "status": "pass",
-     "detail": "1 hop(s) from http://1fr.fr/"
-    },
-    {
-     "section": "1",
-     "id": "canonical_host",
-     "label": "One canonical host (www ↔ apex redirect)",
-     "status": "pass",
-     "detail": "www.1fr.fr → https://1fr.fr/"
-    },
-    {
-     "section": "1",
-     "id": "gsc",
-     "label": "Google Search Console",
-     "status": "pass",
-     "detail": "Domain property verified"
-    },
-    {
-     "section": "1",
-     "id": "bing",
-     "label": "Bing Webmaster Tools verification",
-     "status": "manual",
-     "detail": "No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works)"
-    },
-    {
-     "section": "1",
-     "id": "robots",
-     "label": "robots.txt present",
-     "status": "pass",
-     "detail": "27 lines"
-    },
-    {
-     "section": "16",
-     "id": "robots_sitemap",
-     "label": "robots.txt declares the sitemap",
-     "status": "pass",
-     "detail": "https://1fr.fr/sitemap.xml"
-    },
-    {
-     "section": "15",
-     "id": "robots_open",
-     "label": "robots.txt lets crawlers reach the site",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "18",
-     "id": "ai_crawlers",
-     "label": "AI / generative-search crawlers allowed",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "16",
-     "id": "sitemap",
-     "label": "XML sitemap",
-     "status": "pass",
-     "detail": "HTTP 200 https://1fr.fr/sitemap.xml — 4 child sitemaps"
-    },
-    {
-     "section": "16",
-     "id": "sitemap_canonical",
-     "label": "Sitemap lists only canonical-host URLs",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "1",
-     "id": "clean_urls",
-     "label": "Clean, readable URLs",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "1",
-     "id": "real_404",
-     "label": "Missing pages return a real 404",
-     "status": "pass",
-     "detail": "HTTP 404"
-    },
-    {
-     "section": "2",
-     "id": "canonical",
-     "label": "Canonical URL on the home page",
+     "label": "Site reachable over HTTPS",
      "status": "fail",
-     "detail": "missing"
-    },
-    {
-     "section": "2",
-     "id": "mobile",
-     "label": "Mobile-friendly viewport",
-     "status": "pass",
-     "detail": "width=device-width, initial-scale=1"
-    },
-    {
-     "section": "2",
-     "id": "compression",
-     "label": "GZIP / Brotli compression",
-     "status": "pass",
-     "detail": "br"
-    },
-    {
-     "section": "2",
-     "id": "cdn",
-     "label": "Served through a CDN",
-     "status": "pass",
-     "detail": "Cloudflare"
-    },
-    {
-     "section": "2",
-     "id": "ttfb",
-     "label": "Server response time",
-     "status": "pass",
-     "detail": "576 ms (from a GitHub runner)"
-    },
-    {
-     "section": "2",
-     "id": "html_cache",
-     "label": "Browser/edge caching headers",
-     "status": "pass",
-     "detail": "no-cache, must-revalidate"
-    },
-    {
-     "section": "2",
-     "id": "render_blocking",
-     "label": "No render-blocking scripts in <head>",
-     "status": "pass",
-     "detail": "0 blocking script(s)"
-    },
-    {
-     "section": "6",
-     "id": "lazy",
-     "label": "Lazy-loading below-the-fold images",
-     "status": "pass",
-     "detail": "2/3 lazy"
-    },
-    {
-     "section": "6",
-     "id": "webp",
-     "label": "WebP / AVIF images",
-     "status": "warn",
-     "detail": "no WebP/AVIF found on the home page"
-    },
-    {
-     "section": "6",
-     "id": "img_dims",
-     "label": "Images carry width & height (no layout shift)",
-     "status": "pass",
-     "detail": "4/4"
-    },
-    {
-     "section": "2",
-     "id": "fonts",
-     "label": "Fonts optimised (preload / font-display: swap)",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "15",
-     "id": "indexable",
-     "label": "Home page is indexable (no noindex)",
-     "status": "pass",
-     "detail": "index, follow"
-    },
-    {
-     "section": "3",
-     "id": "title",
-     "label": "Title tag (10–60 chars)",
-     "status": "pass",
-     "detail": "51: One Faith France — Le Portail Islamique en Français"
-    },
-    {
-     "section": "3",
-     "id": "meta_description",
-     "label": "Meta description (50–160 chars)",
-     "status": "warn",
-     "detail": "238: One Faith France est une plateforme numérique islamique moderne réunissant le Coran, le ta…"
-    },
-    {
-     "section": "3",
-     "id": "h1",
-     "label": "Exactly one H1",
-     "status": "pass",
-     "detail": "1 H1"
-    },
-    {
-     "section": "3",
-     "id": "h2",
-     "label": "H2–H6 structure",
-     "status": "pass",
-     "detail": "5 H2"
-    },
-    {
-     "section": "6",
-     "id": "alt",
-     "label": "Alt text on images",
-     "status": "pass",
-     "detail": "0/4 missing alt"
-    },
-    {
-     "section": "6",
-     "id": "img_names",
-     "label": "Descriptive image file names",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "9",
-     "id": "internal_links",
-     "label": "Internal links from the home page",
-     "status": "pass",
-     "detail": "38 unique"
-    },
-    {
-     "section": "8",
-     "id": "lang_attr",
-     "label": "Language declared (<html lang>)",
-     "status": "pass",
-     "detail": "fr"
-    },
-    {
-     "section": "8",
-     "id": "hreflang",
-     "label": "hreflang for language versions",
-     "status": "manual",
-     "detail": "none — needed only if the site serves several languages"
-    },
-    {
-     "section": "5",
-     "id": "jsonld",
-     "label": "JSON-LD structured data",
-     "status": "pass",
-     "detail": "WebSite, Organization, SearchAction, EntryPoint"
-    },
-    {
-     "section": "5",
-     "id": "org_schema",
-     "label": "Organization schema",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "5",
-     "id": "website_schema",
-     "label": "WebSite schema",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "17",
-     "id": "og_title",
-     "label": "og:title",
-     "status": "pass",
-     "detail": "One Faith France — Le Portail Islamique en Français"
-    },
-    {
-     "section": "17",
-     "id": "og_description",
-     "label": "og:description",
-     "status": "pass",
-     "detail": "One Faith France est une plateforme numérique islamique moderne réunissant le Coran, le ta"
-    },
-    {
-     "section": "17",
-     "id": "og_image",
-     "label": "og:image",
-     "status": "pass",
-     "detail": "https://1fr.fr/icon-512.png"
-    },
-    {
-     "section": "17",
-     "id": "og_url",
-     "label": "og:url",
-     "status": "pass",
-     "detail": "https://1fr.fr/fr"
-    },
-    {
-     "section": "17",
-     "id": "og_type",
-     "label": "og:type",
-     "status": "pass",
-     "detail": "website"
-    },
-    {
-     "section": "17",
-     "id": "twitter_card",
-     "label": "Twitter / X card",
-     "status": "pass",
-     "detail": "summary_large_image"
-    },
-    {
-     "section": "14",
-     "id": "hsts",
-     "label": "HSTS header",
-     "status": "pass",
-     "detail": "max-age=31536000; includeSubDomains; preload"
-    },
-    {
-     "section": "14",
-     "id": "nosniff",
-     "label": "X-Content-Type-Options: nosniff",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "14",
-     "id": "frame",
-     "label": "Clickjacking protection (X-Frame-Options / frame-ancestors)",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "14",
-     "id": "referrer",
-     "label": "Referrer-Policy",
-     "status": "pass",
-     "detail": "strict-origin-when-cross-origin"
-    },
-    {
-     "section": "14",
-     "id": "permissions",
-     "label": "Permissions-Policy",
-     "status": "warn",
-     "detail": ""
-    },
-    {
-     "section": "14",
-     "id": "csp",
-     "label": "Content-Security-Policy",
-     "status": "warn",
-     "detail": "none (optional, but recommended)"
-    },
-    {
-     "section": "14",
-     "id": "mixed",
-     "label": "No mixed content",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "about",
-     "label": "About page",
-     "status": "fail",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "contact",
-     "label": "Contact page",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "privacy",
-     "label": "Privacy policy",
-     "status": "fail",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "terms",
-     "label": "Terms & conditions",
-     "status": "fail",
-     "detail": ""
-    },
-    {
-     "section": "19",
-     "id": "analytics",
-     "label": "Analytics installed",
-     "status": "pass",
-     "detail": "other analytics"
-    },
-    {
-     "section": "20",
-     "id": "periodic",
-     "label": "Periodic automated SEO audit",
-     "status": "pass",
-     "detail": "this weekly audit"
-    },
-    {
-     "section": "18",
-     "id": "llms_txt",
-     "label": "llms.txt for AI assistants",
-     "status": "pass",
-     "detail": "HTTP 200"
-    },
-    {
-     "section": "14",
-     "id": "security_txt",
-     "label": "security.txt (RFC 9116)",
-     "status": "pass",
-     "detail": "HTTP 200"
-    },
-    {
-     "section": "2",
-     "id": "manifest",
-     "label": "Web app manifest",
-     "status": "pass",
-     "detail": "/manifest.webmanifest?locale=fr"
-    },
-    {
-     "section": "6",
-     "id": "touch_icon",
-     "label": "apple-touch-icon (PNG)",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "17",
-     "id": "og_image_raster",
-     "label": "og:image is PNG / JPG / WebP (social apps ignore SVG)",
-     "status": "pass",
-     "detail": "https://1fr.fr/icon-512.png"
-    },
-    {
-     "section": "3",
-     "id": "unique_titles",
-     "label": "Unique title on every page",
-     "status": "pass",
-     "detail": "9 pages sampled; 0 duplicate, 0 missing"
-    },
-    {
-     "section": "3",
-     "id": "unique_descriptions",
-     "label": "Unique meta description on every page",
-     "status": "pass",
-     "detail": "0 duplicate, 0 missing"
-    },
-    {
-     "section": "3",
-     "id": "h1_all",
-     "label": "One H1 on every sampled page",
-     "status": "pass",
-     "detail": "0 page(s) with 0 or several H1"
-    },
-    {
-     "section": "3",
-     "id": "title_length_all",
-     "label": "Titles ≤ 60 characters on every sampled page",
-     "status": "warn",
-     "detail": "2/9, e.g. 72: Textes Islamiques Classiques — Bibliothèque Numérique — One Faith Fran"
-    },
-    {
-     "section": "3",
-     "id": "desc_length_all",
-     "label": "Descriptions ≤ 160 characters on every sampled page",
-     "status": "warn",
-     "detail": "5/9 longer"
-    },
-    {
-     "section": "2",
-     "id": "canonical_all",
-     "label": "Canonical on every sampled page",
-     "status": "warn",
-     "detail": "1 without"
-    },
-    {
-     "section": "3",
-     "id": "breadcrumbs",
-     "label": "Breadcrumbs on inner pages",
-     "status": "warn",
-     "detail": "0/8"
-    },
-    {
-     "section": "2",
-     "id": "broken",
-     "label": "Sitemap URLs load (no broken pages)",
-     "status": "pass",
-     "detail": "0/8 failing"
-    },
-    {
-     "section": "2",
-     "id": "cwv",
-     "label": "Core Web Vitals (PageSpeed, mobile)",
-     "status": "manual",
-     "detail": "PageSpeed API rate-limited; Lighthouse ran on the first 6 domains of this run only"
-    },
-    {
-     "section": "4",
-     "id": "content_quality",
-     "label": "Original, useful content that answers search intent",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "4",
-     "id": "content_refresh",
-     "label": "Old content updated; thin/duplicate content removed",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "9",
-     "id": "topic_clusters",
-     "label": "Topic clusters: pillar pages + supporting articles",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "10",
-     "id": "backlinks",
-     "label": "Quality, relevant backlinks; no spam/PBN",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "10",
-     "id": "digital_pr",
-     "label": "Digital PR, brand mentions, official social profiles",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "11",
-     "id": "gbp",
-     "label": "Google Business Profile + consistent NAP (if a physical location)",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "authors",
-     "label": "Author profiles, publish/update dates, sources",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "19",
-     "id": "monitoring",
-     "label": "Monitor clicks, CTR, position, indexed pages in Search Console",
-     "status": "manual",
-     "detail": ""
+     "detail": "HTTP 429"
     }
    ],
-   "pages": [
-    {
-     "url": "https://1fr.fr/",
-     "title": "One Faith France — Le Portail Islamique en Français",
-     "desc": "One Faith France est une plateforme numérique islamique moderne réunissant le Coran, le tafsir, le hadith, des livres audio, des livres et des récits inspirants dans une expérience audio confortable et immersive, accessible à tout moment.",
-     "h1": 1
-    },
-    {
-     "url": "https://1fr.fr/coran",
-     "status": 200,
-     "title": "Coran — One Faith France",
-     "desc": "Choisissez la meilleure façon de comprendre chaque verset du Coran selon vos besoins.",
-     "h1": 1
-    },
-    {
-     "url": "https://1fr.fr/hadith",
-     "status": 200,
-     "title": "Bibliothèque de hadiths — One Faith France",
-     "desc": "Les neuf livres de la Sunna, plus les Quarante Hadiths de an-Nawawî et les Hadiths Qudsî — à lire en entier, en arabe avec traduction, chaque hadith pouvant être écouté à voix haute.",
-     "h1": 1
-    },
-    {
-     "url": "https://1fr.fr/sanad",
-     "status": 200,
-     "title": "Explorateur de sanad — One Faith France",
-     "desc": "Découvrez la chaîne de transmetteurs (isnâd) contenue dans le texte arabe de chaque hadith.",
-     "h1": 1
-    },
-    {
-     "url": "https://1fr.fr/histoires",
-     "status": 200,
-     "title": "Récits des prophètes — One Faith France",
-     "desc": "Des récits pleins de sagesse des prophètes et messagers d'Allah",
-     "h1": 1
-    },
-    {
-     "url": "https://1fr.fr/livres",
-     "status": 200,
-     "title": "Bibliothèque islamique — One Faith France",
-     "desc": "Les ouvrages classiques de la tradition islamique — tafsir, hadith, les quatre madhhab, sîra, histoire et vies des savants. Chaque résumé peut être écouté à voix haute.",
-     "h1": 1
-    },
-    {
-     "url": "https://1fr.fr/livres-classiques",
-     "status": 200,
-     "title": "Textes Islamiques Classiques — Bibliothèque Numérique — One Faith France",
-     "desc": "Textes islamiques classiques organisés par domaine : fiqh, croyance, caractère, grammaire arabe. Avec auteur, texte arabe chapitre par chapitre, traduction et commentaire.",
-     "h1": 1
-    },
-    {
-     "url": "https://1fr.fr/pratiques-quotidiennes",
-     "status": 200,
-     "title": "Pratiques quotidiennes — Invocations, Dhikr, Médecine prophétique — One Faith France",
-     "desc": "Une collection soignée de pratiques quotidiennes : invocations du réveil au coucher, dhikr du matin & du soir, médecine prophétique authentique, et l'étiquette de la propreté & du soin — avec l'arabe, la translittération, la traduction et l'audio.",
-     "h1": 1
-    },
-    {
-     "url": "https://1fr.fr/hajj-omra",
-     "status": 200,
-     "title": "Hajj & Omra — Forfaits & accompagnement — One Faith France",
-     "desc": "Forfaits Hajj et Omra sur One Faith France : durée et départs clairs, contact direct avec l'organisateur. Emplacements à louer pour les agences de voyage.",
-     "h1": 1
-    }
-   ],
-   "score": 88,
-   "pass": 56,
-   "fail": 4,
-   "warn": 8,
-   "manual": 11
+   "pages": [],
+   "score": 0,
+   "pass": 0,
+   "fail": 1,
+   "warn": 0,
+   "manual": 0
   },
   {
    "domain": "tilawa.de",
    "repo": "p2nshooter/ulyah.com",
-   "reachable": true,
-   "finalUrl": "https://tilawa.de/",
+   "reachable": false,
    "checks": [
     {
      "section": "1",
      "id": "https",
-     "label": "HTTPS with a valid SSL certificate",
-     "status": "pass",
-     "detail": "200 https://tilawa.de/"
-    },
-    {
-     "section": "1",
-     "id": "http_redirect",
-     "label": "HTTP redirects to HTTPS",
-     "status": "pass",
-     "detail": "301 http://tilawa.de/ → 200 https://tilawa.de/ → https://tilawa.de/"
-    },
-    {
-     "section": "2",
-     "id": "redirect_chain",
-     "label": "No redirect chains (≤1 hop to the final URL)",
-     "status": "pass",
-     "detail": "1 hop(s) from http://tilawa.de/"
-    },
-    {
-     "section": "1",
-     "id": "canonical_host",
-     "label": "One canonical host (www ↔ apex redirect)",
-     "status": "pass",
-     "detail": "www.tilawa.de → https://tilawa.de/"
-    },
-    {
-     "section": "1",
-     "id": "gsc",
-     "label": "Google Search Console",
-     "status": "pass",
-     "detail": "Domain property verified"
-    },
-    {
-     "section": "1",
-     "id": "bing",
-     "label": "Bing Webmaster Tools verification",
-     "status": "manual",
-     "detail": "No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works)"
-    },
-    {
-     "section": "1",
-     "id": "robots",
-     "label": "robots.txt present",
-     "status": "pass",
-     "detail": "27 lines"
-    },
-    {
-     "section": "16",
-     "id": "robots_sitemap",
-     "label": "robots.txt declares the sitemap",
-     "status": "pass",
-     "detail": "https://tilawa.de/sitemap.xml"
-    },
-    {
-     "section": "15",
-     "id": "robots_open",
-     "label": "robots.txt lets crawlers reach the site",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "18",
-     "id": "ai_crawlers",
-     "label": "AI / generative-search crawlers allowed",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "16",
-     "id": "sitemap",
-     "label": "XML sitemap",
-     "status": "pass",
-     "detail": "HTTP 200 https://tilawa.de/sitemap.xml — 4 child sitemaps"
-    },
-    {
-     "section": "16",
-     "id": "sitemap_canonical",
-     "label": "Sitemap lists only canonical-host URLs",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "1",
-     "id": "clean_urls",
-     "label": "Clean, readable URLs",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "1",
-     "id": "real_404",
-     "label": "Missing pages return a real 404",
-     "status": "pass",
-     "detail": "HTTP 404"
-    },
-    {
-     "section": "2",
-     "id": "canonical",
-     "label": "Canonical URL on the home page",
+     "label": "Site reachable over HTTPS",
      "status": "fail",
-     "detail": "missing"
-    },
-    {
-     "section": "2",
-     "id": "mobile",
-     "label": "Mobile-friendly viewport",
-     "status": "pass",
-     "detail": "width=device-width, initial-scale=1"
-    },
-    {
-     "section": "2",
-     "id": "compression",
-     "label": "GZIP / Brotli compression",
-     "status": "pass",
-     "detail": "br"
-    },
-    {
-     "section": "2",
-     "id": "cdn",
-     "label": "Served through a CDN",
-     "status": "pass",
-     "detail": "Cloudflare"
-    },
-    {
-     "section": "2",
-     "id": "ttfb",
-     "label": "Server response time",
-     "status": "warn",
-     "detail": "1171 ms (from a GitHub runner)"
-    },
-    {
-     "section": "2",
-     "id": "html_cache",
-     "label": "Browser/edge caching headers",
-     "status": "pass",
-     "detail": "no-cache, must-revalidate"
-    },
-    {
-     "section": "2",
-     "id": "render_blocking",
-     "label": "No render-blocking scripts in <head>",
-     "status": "pass",
-     "detail": "0 blocking script(s)"
-    },
-    {
-     "section": "6",
-     "id": "lazy",
-     "label": "Lazy-loading below-the-fold images",
-     "status": "pass",
-     "detail": "2/3 lazy"
-    },
-    {
-     "section": "6",
-     "id": "webp",
-     "label": "WebP / AVIF images",
-     "status": "warn",
-     "detail": "no WebP/AVIF found on the home page"
-    },
-    {
-     "section": "6",
-     "id": "img_dims",
-     "label": "Images carry width & height (no layout shift)",
-     "status": "pass",
-     "detail": "4/4"
-    },
-    {
-     "section": "2",
-     "id": "fonts",
-     "label": "Fonts optimised (preload / font-display: swap)",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "15",
-     "id": "indexable",
-     "label": "Home page is indexable (no noindex)",
-     "status": "pass",
-     "detail": "index, follow"
-    },
-    {
-     "section": "3",
-     "id": "title",
-     "label": "Title tag (10–60 chars)",
-     "status": "pass",
-     "detail": "42: Tilawa — Das islamische Portal auf Deutsch"
-    },
-    {
-     "section": "3",
-     "id": "meta_description",
-     "label": "Meta description (50–160 chars)",
-     "status": "warn",
-     "detail": "209: Tilawa ist eine moderne islamische digitale Plattform, die Koran, Tafsir, Hadith, Hörbüche…"
-    },
-    {
-     "section": "3",
-     "id": "h1",
-     "label": "Exactly one H1",
-     "status": "pass",
-     "detail": "1 H1"
-    },
-    {
-     "section": "3",
-     "id": "h2",
-     "label": "H2–H6 structure",
-     "status": "pass",
-     "detail": "5 H2"
-    },
-    {
-     "section": "6",
-     "id": "alt",
-     "label": "Alt text on images",
-     "status": "pass",
-     "detail": "0/4 missing alt"
-    },
-    {
-     "section": "6",
-     "id": "img_names",
-     "label": "Descriptive image file names",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "9",
-     "id": "internal_links",
-     "label": "Internal links from the home page",
-     "status": "pass",
-     "detail": "38 unique"
-    },
-    {
-     "section": "8",
-     "id": "lang_attr",
-     "label": "Language declared (<html lang>)",
-     "status": "pass",
-     "detail": "de"
-    },
-    {
-     "section": "8",
-     "id": "hreflang",
-     "label": "hreflang for language versions",
-     "status": "manual",
-     "detail": "none — needed only if the site serves several languages"
-    },
-    {
-     "section": "5",
-     "id": "jsonld",
-     "label": "JSON-LD structured data",
-     "status": "pass",
-     "detail": "WebSite, Organization, SearchAction, EntryPoint"
-    },
-    {
-     "section": "5",
-     "id": "org_schema",
-     "label": "Organization schema",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "5",
-     "id": "website_schema",
-     "label": "WebSite schema",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "17",
-     "id": "og_title",
-     "label": "og:title",
-     "status": "pass",
-     "detail": "Tilawa — Das islamische Portal auf Deutsch"
-    },
-    {
-     "section": "17",
-     "id": "og_description",
-     "label": "og:description",
-     "status": "pass",
-     "detail": "Tilawa ist eine moderne islamische digitale Plattform, die Koran, Tafsir, Hadith, Hörbüche"
-    },
-    {
-     "section": "17",
-     "id": "og_image",
-     "label": "og:image",
-     "status": "pass",
-     "detail": "https://tilawa.de/icon-512.png"
-    },
-    {
-     "section": "17",
-     "id": "og_url",
-     "label": "og:url",
-     "status": "pass",
-     "detail": "https://tilawa.de/de"
-    },
-    {
-     "section": "17",
-     "id": "og_type",
-     "label": "og:type",
-     "status": "pass",
-     "detail": "website"
-    },
-    {
-     "section": "17",
-     "id": "twitter_card",
-     "label": "Twitter / X card",
-     "status": "pass",
-     "detail": "summary_large_image"
-    },
-    {
-     "section": "14",
-     "id": "hsts",
-     "label": "HSTS header",
-     "status": "pass",
-     "detail": "max-age=31536000; includeSubDomains; preload"
-    },
-    {
-     "section": "14",
-     "id": "nosniff",
-     "label": "X-Content-Type-Options: nosniff",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "14",
-     "id": "frame",
-     "label": "Clickjacking protection (X-Frame-Options / frame-ancestors)",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "14",
-     "id": "referrer",
-     "label": "Referrer-Policy",
-     "status": "pass",
-     "detail": "strict-origin-when-cross-origin"
-    },
-    {
-     "section": "14",
-     "id": "permissions",
-     "label": "Permissions-Policy",
-     "status": "warn",
-     "detail": ""
-    },
-    {
-     "section": "14",
-     "id": "csp",
-     "label": "Content-Security-Policy",
-     "status": "warn",
-     "detail": "none (optional, but recommended)"
-    },
-    {
-     "section": "14",
-     "id": "mixed",
-     "label": "No mixed content",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "about",
-     "label": "About page",
-     "status": "fail",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "contact",
-     "label": "Contact page",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "privacy",
-     "label": "Privacy policy",
-     "status": "fail",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "terms",
-     "label": "Terms & conditions",
-     "status": "fail",
-     "detail": ""
-    },
-    {
-     "section": "19",
-     "id": "analytics",
-     "label": "Analytics installed",
-     "status": "pass",
-     "detail": "other analytics"
-    },
-    {
-     "section": "20",
-     "id": "periodic",
-     "label": "Periodic automated SEO audit",
-     "status": "pass",
-     "detail": "this weekly audit"
-    },
-    {
-     "section": "18",
-     "id": "llms_txt",
-     "label": "llms.txt for AI assistants",
-     "status": "pass",
-     "detail": "HTTP 200"
-    },
-    {
-     "section": "14",
-     "id": "security_txt",
-     "label": "security.txt (RFC 9116)",
-     "status": "pass",
-     "detail": "HTTP 200"
-    },
-    {
-     "section": "2",
-     "id": "manifest",
-     "label": "Web app manifest",
-     "status": "pass",
-     "detail": "/manifest.webmanifest?locale=de"
-    },
-    {
-     "section": "6",
-     "id": "touch_icon",
-     "label": "apple-touch-icon (PNG)",
-     "status": "pass",
-     "detail": ""
-    },
-    {
-     "section": "17",
-     "id": "og_image_raster",
-     "label": "og:image is PNG / JPG / WebP (social apps ignore SVG)",
-     "status": "pass",
-     "detail": "https://tilawa.de/icon-512.png"
-    },
-    {
-     "section": "3",
-     "id": "unique_titles",
-     "label": "Unique title on every page",
-     "status": "pass",
-     "detail": "9 pages sampled; 0 duplicate, 0 missing"
-    },
-    {
-     "section": "3",
-     "id": "unique_descriptions",
-     "label": "Unique meta description on every page",
-     "status": "pass",
-     "detail": "0 duplicate, 0 missing"
-    },
-    {
-     "section": "3",
-     "id": "h1_all",
-     "label": "One H1 on every sampled page",
-     "status": "pass",
-     "detail": "0 page(s) with 0 or several H1"
-    },
-    {
-     "section": "3",
-     "id": "title_length_all",
-     "label": "Titles ≤ 60 characters on every sampled page",
-     "status": "warn",
-     "detail": "1/9, e.g. 69: Tägliche Praktiken — Bittgebete, Dhikr, Prophetische Medizin — Tilawa"
-    },
-    {
-     "section": "3",
-     "id": "desc_length_all",
-     "label": "Descriptions ≤ 160 characters on every sampled page",
-     "status": "warn",
-     "detail": "5/9 longer"
-    },
-    {
-     "section": "2",
-     "id": "canonical_all",
-     "label": "Canonical on every sampled page",
-     "status": "warn",
-     "detail": "1 without"
-    },
-    {
-     "section": "3",
-     "id": "breadcrumbs",
-     "label": "Breadcrumbs on inner pages",
-     "status": "warn",
-     "detail": "0/8"
-    },
-    {
-     "section": "2",
-     "id": "broken",
-     "label": "Sitemap URLs load (no broken pages)",
-     "status": "pass",
-     "detail": "0/8 failing"
-    },
-    {
-     "section": "2",
-     "id": "cwv",
-     "label": "Core Web Vitals (PageSpeed, mobile)",
-     "status": "manual",
-     "detail": "PageSpeed API rate-limited; Lighthouse ran on the first 6 domains of this run only"
-    },
-    {
-     "section": "4",
-     "id": "content_quality",
-     "label": "Original, useful content that answers search intent",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "4",
-     "id": "content_refresh",
-     "label": "Old content updated; thin/duplicate content removed",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "9",
-     "id": "topic_clusters",
-     "label": "Topic clusters: pillar pages + supporting articles",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "10",
-     "id": "backlinks",
-     "label": "Quality, relevant backlinks; no spam/PBN",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "10",
-     "id": "digital_pr",
-     "label": "Digital PR, brand mentions, official social profiles",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "11",
-     "id": "gbp",
-     "label": "Google Business Profile + consistent NAP (if a physical location)",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "13",
-     "id": "authors",
-     "label": "Author profiles, publish/update dates, sources",
-     "status": "manual",
-     "detail": ""
-    },
-    {
-     "section": "19",
-     "id": "monitoring",
-     "label": "Monitor clicks, CTR, position, indexed pages in Search Console",
-     "status": "manual",
-     "detail": ""
+     "detail": "HTTP 429"
     }
    ],
-   "pages": [
-    {
-     "url": "https://tilawa.de/",
-     "title": "Tilawa — Das islamische Portal auf Deutsch",
-     "desc": "Tilawa ist eine moderne islamische digitale Plattform, die Koran, Tafsir, Hadith, Hörbücher, Bücher und inspirierende Geschichten in einem angenehmen, tiefgehenden Audioerlebnis vereint — jederzeit zugänglich.",
-     "h1": 1
-    },
-    {
-     "url": "https://tilawa.de/koran",
-     "status": 200,
-     "title": "Koran — Tilawa",
-     "desc": "Wählen Sie die beste Art, jeden Koranvers nach Ihren Bedürfnissen zu verstehen.",
-     "h1": 1
-    },
-    {
-     "url": "https://tilawa.de/hadith",
-     "status": 200,
-     "title": "Hadith-Bibliothek — Tilawa",
-     "desc": "Die neun Bücher der Sunna sowie die Vierzig Hadithe von an-Nawawî und die Hadith Qudsî — vollständig zu lesen, Arabisch mit Übersetzung, jeder Hadith laut vorlesbar.",
-     "h1": 1
-    },
-    {
-     "url": "https://tilawa.de/sanad",
-     "status": 200,
-     "title": "Sanad-Explorer — Tilawa",
-     "desc": "Sehen Sie die Überliefererkette (Isnâd), die im arabischen Text jedes Hadith enthalten ist.",
-     "h1": 1
-    },
-    {
-     "url": "https://tilawa.de/geschichten",
-     "status": 200,
-     "title": "Geschichten der Propheten — Tilawa",
-     "desc": "Weisheitsvolle Geschichten der Propheten und Gesandten Allahs",
-     "h1": 1
-    },
-    {
-     "url": "https://tilawa.de/buecher",
-     "status": 200,
-     "title": "Islamische Bibliothek — Tilawa",
-     "desc": "Die klassischen Werke der islamischen Tradition — Tafsir, Hadith, die vier Madhhab, Sīra, Geschichte und die Lebensläufe der Gelehrten. Jede Zusammenfassung kann laut vorgelesen werden.",
-     "h1": 1
-    },
-    {
-     "url": "https://tilawa.de/klassische-buecher",
-     "status": 200,
-     "title": "Klassische Islamische Werke — Digitale Bibliothek — Tilawa",
-     "desc": "Klassische islamische Werke nach Fachgebiet geordnet: Fiqh, Glaubenslehre, Charakter, arabische Grammatik. Mit Autor, arabischem Text Kapitel für Kapitel, Übersetzung und Erläuterung.",
-     "h1": 1
-    },
-    {
-     "url": "https://tilawa.de/tagespraxis",
-     "status": 200,
-     "title": "Tägliche Praktiken — Bittgebete, Dhikr, Prophetische Medizin — Tilawa",
-     "desc": "Eine übersichtliche Sammlung täglicher Praktiken: Bittgebete vom Aufwachen bis zum Schlafengehen, Morgen- & Abend-Dhikr, authentische prophetische Medizin und die Etikette von Sauberkeit & Selbstpflege — mit Arabisch, Umschrift, Übersetzung und Audio.",
-     "h1": 1
-    },
-    {
-     "url": "https://tilawa.de/hadsch-umra",
-     "status": 200,
-     "title": "Hadsch & Umrah — Pakete & Begleitung — Tilawa",
-     "desc": "Hadsch- und Umrah-Pakete auf Tilawa: klare Dauer und Abflüge, direkter Kontakt zum Veranstalter. Werbeplätze für Reiseveranstalter zu vermieten.",
-     "h1": 1
-    }
-   ],
-   "score": 88,
-   "pass": 55,
-   "fail": 4,
-   "warn": 9,
-   "manual": 11
+   "pages": [],
+   "score": 0,
+   "pass": 0,
+   "fail": 1,
+   "warn": 0,
+   "manual": 0
   },
   {
    "domain": "byodd.de",
@@ -7718,8 +3427,8 @@
      "section": "1",
      "id": "canonical_host",
      "label": "One canonical host (www ↔ apex redirect)",
-     "status": "fail",
-     "detail": "www.byodd.de → https://www.byodd.de/"
+     "status": "pass",
+     "detail": "www.byodd.de → https://byodd.de/"
     },
     {
      "section": "1",
@@ -7824,7 +3533,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "123 ms (from a GitHub runner)"
+     "detail": "223 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -8185,10 +3894,31 @@
     },
     {
      "section": "2",
-     "id": "cwv",
-     "label": "Core Web Vitals (PageSpeed, mobile)",
-     "status": "manual",
-     "detail": "PageSpeed API rate-limited; Lighthouse ran on the first 6 domains of this run only"
+     "id": "perf_score",
+     "label": "Performance score (mobile)",
+     "status": "pass",
+     "detail": "90/100 — Lighthouse (runner)"
+    },
+    {
+     "section": "2",
+     "id": "lcp",
+     "label": "LCP ≤ 2.5 s",
+     "status": "warn",
+     "detail": "2.85 s lab"
+    },
+    {
+     "section": "2",
+     "id": "cls",
+     "label": "CLS ≤ 0.1",
+     "status": "pass",
+     "detail": "0.046 lab"
+    },
+    {
+     "section": "2",
+     "id": "inp",
+     "label": "INP ≤ 200 ms (TBT as lab proxy)",
+     "status": "pass",
+     "detail": "TBT 0 ms lab (no field data yet)"
     },
     {
      "section": "4",
@@ -8311,11 +4041,11 @@
      "h1": 1
     }
    ],
-   "score": 93,
-   "pass": 62,
-   "fail": 4,
-   "warn": 2,
-   "manual": 10
+   "score": 94,
+   "pass": 66,
+   "fail": 3,
+   "warn": 3,
+   "manual": 9
   },
   {
    "domain": "byoxy.de",
@@ -8348,8 +4078,8 @@
      "section": "1",
      "id": "canonical_host",
      "label": "One canonical host (www ↔ apex redirect)",
-     "status": "fail",
-     "detail": "www.byoxy.de → https://www.byoxy.de/"
+     "status": "pass",
+     "detail": "www.byoxy.de → https://byoxy.de/"
     },
     {
      "section": "1",
@@ -8454,7 +4184,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "159 ms (from a GitHub runner)"
+     "detail": "127 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -8941,9 +4671,9 @@
      "h1": 1
     }
    ],
-   "score": 93,
-   "pass": 62,
-   "fail": 4,
+   "score": 94,
+   "pass": 63,
+   "fail": 3,
    "warn": 2,
    "manual": 10
   },
@@ -8978,8 +4708,8 @@
      "section": "1",
      "id": "canonical_host",
      "label": "One canonical host (www ↔ apex redirect)",
-     "status": "fail",
-     "detail": "www.byoy.de → https://www.byoy.de/"
+     "status": "pass",
+     "detail": "www.byoy.de → https://byoy.de/"
     },
     {
      "section": "1",
@@ -9084,7 +4814,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "100 ms (from a GitHub runner)"
+     "detail": "145 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -9571,9 +5301,9 @@
      "h1": 1
     }
    ],
-   "score": 93,
-   "pass": 62,
-   "fail": 4,
+   "score": 94,
+   "pass": 63,
+   "fail": 3,
    "warn": 2,
    "manual": 10
   },
@@ -9608,8 +5338,8 @@
      "section": "1",
      "id": "canonical_host",
      "label": "One canonical host (www ↔ apex redirect)",
-     "status": "fail",
-     "detail": "www.nexvilo.de → https://www.nexvilo.de/"
+     "status": "pass",
+     "detail": "www.nexvilo.de → https://nexvilo.de/"
     },
     {
      "section": "1",
@@ -9714,7 +5444,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "146 ms (from a GitHub runner)"
+     "detail": "236 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -10201,9 +5931,9 @@
      "h1": 1
     }
    ],
-   "score": 93,
-   "pass": 62,
-   "fail": 4,
+   "score": 94,
+   "pass": 63,
+   "fail": 3,
    "warn": 2,
    "manual": 10
   },
@@ -10238,8 +5968,8 @@
      "section": "1",
      "id": "canonical_host",
      "label": "One canonical host (www ↔ apex redirect)",
-     "status": "fail",
-     "detail": "www.qarf.de → https://www.qarf.de/"
+     "status": "pass",
+     "detail": "www.qarf.de → https://qarf.de/"
     },
     {
      "section": "1",
@@ -10344,7 +6074,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "147 ms (from a GitHub runner)"
+     "detail": "183 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -10831,9 +6561,9 @@
      "h1": 1
     }
    ],
-   "score": 93,
-   "pass": 62,
-   "fail": 4,
+   "score": 94,
+   "pass": 63,
+   "fail": 3,
    "warn": 2,
    "manual": 10
   },
@@ -10868,8 +6598,8 @@
      "section": "1",
      "id": "canonical_host",
      "label": "One canonical host (www ↔ apex redirect)",
-     "status": "fail",
-     "detail": "www.qulen.de → https://www.qulen.de/"
+     "status": "pass",
+     "detail": "www.qulen.de → https://qulen.de/"
     },
     {
      "section": "1",
@@ -10974,7 +6704,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "160 ms (from a GitHub runner)"
+     "detail": "203 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -11461,9 +7191,9 @@
      "h1": 1
     }
    ],
-   "score": 93,
-   "pass": 62,
-   "fail": 4,
+   "score": 94,
+   "pass": 63,
+   "fail": 3,
    "warn": 2,
    "manual": 10
   },
@@ -11498,8 +7228,8 @@
      "section": "1",
      "id": "canonical_host",
      "label": "One canonical host (www ↔ apex redirect)",
-     "status": "fail",
-     "detail": "www.qurm.de → https://www.qurm.de/"
+     "status": "pass",
+     "detail": "www.qurm.de → https://qurm.de/"
     },
     {
      "section": "1",
@@ -11604,7 +7334,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "178 ms (from a GitHub runner)"
+     "detail": "182 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -12091,9 +7821,9 @@
      "h1": 1
     }
    ],
-   "score": 93,
-   "pass": 62,
-   "fail": 4,
+   "score": 94,
+   "pass": 63,
+   "fail": 3,
    "warn": 2,
    "manual": 10
   },
@@ -12128,8 +7858,8 @@
      "section": "1",
      "id": "canonical_host",
      "label": "One canonical host (www ↔ apex redirect)",
-     "status": "fail",
-     "detail": "www.rubiy.de → https://www.rubiy.de/"
+     "status": "pass",
+     "detail": "www.rubiy.de → https://rubiy.de/"
     },
     {
      "section": "1",
@@ -12178,7 +7908,7 @@
      "id": "sitemap",
      "label": "XML sitemap",
      "status": "pass",
-     "detail": "HTTP 200 https://rubiy.de/sitemap.xml — 116 URLs"
+     "detail": "HTTP 200 https://rubiy.de/sitemap.xml — 128 URLs"
     },
     {
      "section": "16",
@@ -12234,7 +7964,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "159 ms (from a GitHub runner)"
+     "detail": "168 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -12332,7 +8062,7 @@
      "id": "internal_links",
      "label": "Internal links from the home page",
      "status": "pass",
-     "detail": "60 unique"
+     "detail": "66 unique"
     },
     {
      "section": "8",
@@ -12668,7 +8398,7 @@
      "url": "https://rubiy.de/jahreszeiten/fruehling/",
      "status": 200,
      "title": "Frühling: saisonale Rezepte und Küchenwissen · RUBIY",
-     "desc": "Spargel, Bärlauch, Rhabarber, Radieschen und die ersten Erdbeeren: Rezepte und Wissen für die frische Jahreszeit. 7 Beiträge von RUBIY.",
+     "desc": "Spargel, Bärlauch, Rhabarber, Radieschen und die ersten Erdbeeren: Rezepte und Wissen für die frische Jahreszeit. 8 Beiträge von RUBIY.",
      "h1": 1
     },
     {
@@ -12682,7 +8412,7 @@
      "url": "https://rubiy.de/jahreszeiten/herbst/",
      "status": 200,
      "title": "Herbst: saisonale Rezepte und Küchenwissen · RUBIY",
-     "desc": "Kürbis, Äpfel, Pilze, Rotkohl, Maronen und Quitten: wärmende Herbstküche mit regionalen Zutaten. 6 Beiträge von RUBIY.",
+     "desc": "Kürbis, Äpfel, Pilze, Rotkohl, Maronen und Quitten: wärmende Herbstküche mit regionalen Zutaten. 8 Beiträge von RUBIY.",
      "h1": 1
     },
     {
@@ -12696,34 +8426,34 @@
      "url": "https://rubiy.de/jahreszeiten/vorrat-und-konservieren/",
      "status": 200,
      "title": "Vorrat & Konservieren: saisonale Rezepte und Küchenwissen",
-     "desc": "Einkochen, Marmelade, Fermentieren, Einfrieren und Trocknen: die Ernte sicher haltbar machen. 6 Beiträge von RUBIY.",
+     "desc": "Einkochen, Marmelade, Fermentieren, Einfrieren und Trocknen: die Ernte sicher haltbar machen. 7 Beiträge von RUBIY.",
      "h1": 1
     },
     {
      "url": "https://rubiy.de/jahreszeiten/kuechenwissen/",
      "status": 200,
      "title": "Küchenwissen: saisonale Rezepte und Küchenwissen · RUBIY",
-     "desc": "Saisonkalender, Lagerung, Resteküche, Schneidetechniken und Einkaufen auf dem Wochenmarkt. 7 Beiträge von RUBIY.",
+     "desc": "Saisonkalender, Lagerung, Resteküche, Schneidetechniken und Einkaufen auf dem Wochenmarkt. 9 Beiträge von RUBIY.",
      "h1": 1
     },
     {
-     "url": "https://rubiy.de/kueche/apfelrotkohl/",
+     "url": "https://rubiy.de/kueche/die-kunst-des-trockenbackens-knusprige-kekse-frisches-brot/",
      "status": 200,
-     "title": "Apfelrotkohl selbst kochen · RUBIY",
-     "desc": "Warum Rotkohl mal rot und mal blau ist, wie du ihn hobelst, mit Äpfeln, Gewürzen und Säure schmorst, einfrierst und als Rohkost zubereitest, mit genauen…",
+     "title": "Die Kunst des Trockenbackens · RUBIY",
+     "desc": "Trockenbacken ist eine einfache Methode, um Backwaren ohne Hefe oder Backpulver zuzubereiten. Erfahren Sie, wie es funktioniert.",
      "h1": 1
     },
     {
-     "url": "https://rubiy.de/kueche/baerlauch-sammeln-verarbeiten/",
+     "url": "https://rubiy.de/kueche/gelee-royale-die-konigin-der-bienenprodukte-und-ihre/",
      "status": 200,
-     "title": "Bärlauch sicher erkennen · RUBIY",
-     "desc": "Wie du Bärlauch von Maiglöckchen, Herbstzeitlose und Aronstab unterscheidest, was beim Sammeln erlaubt ist und wie du Pesto, Butter und Salz daraus machst.",
+     "title": "Gelée Royale · RUBIY",
+     "desc": "Erfahre alles über die Herstellung, die gesundheitlichen Vorteile und die kulinarische Nutzung von Gelée Royale.",
      "h1": 1
     }
    ],
-   "score": 93,
-   "pass": 62,
-   "fail": 4,
+   "score": 94,
+   "pass": 63,
+   "fail": 3,
    "warn": 2,
    "manual": 10
   },
@@ -12758,8 +8488,8 @@
      "section": "1",
      "id": "canonical_host",
      "label": "One canonical host (www ↔ apex redirect)",
-     "status": "fail",
-     "detail": "www.velnixo.de → https://www.velnixo.de/"
+     "status": "pass",
+     "detail": "www.velnixo.de → https://velnixo.de/"
     },
     {
      "section": "1",
@@ -12864,7 +8594,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "176 ms (from a GitHub runner)"
+     "detail": "218 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -13351,9 +9081,9 @@
      "h1": 1
     }
    ],
-   "score": 93,
-   "pass": 62,
-   "fail": 4,
+   "score": 94,
+   "pass": 63,
+   "fail": 3,
    "warn": 2,
    "manual": 10
   },
@@ -13388,8 +9118,8 @@
      "section": "1",
      "id": "canonical_host",
      "label": "One canonical host (www ↔ apex redirect)",
-     "status": "fail",
-     "detail": "www.zavik.de → https://www.zavik.de/"
+     "status": "pass",
+     "detail": "www.zavik.de → https://zavik.de/"
     },
     {
      "section": "1",
@@ -13494,7 +9224,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "196 ms (from a GitHub runner)"
+     "detail": "173 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -13981,9 +9711,9 @@
      "h1": 1
     }
    ],
-   "score": 93,
-   "pass": 62,
-   "fail": 4,
+   "score": 94,
+   "pass": 63,
+   "fail": 3,
    "warn": 2,
    "manual": 10
   },
@@ -14018,8 +9748,8 @@
      "section": "1",
      "id": "canonical_host",
      "label": "One canonical host (www ↔ apex redirect)",
-     "status": "fail",
-     "detail": "www.zevok.de → https://www.zevok.de/"
+     "status": "pass",
+     "detail": "www.zevok.de → https://zevok.de/"
     },
     {
      "section": "1",
@@ -14124,7 +9854,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "230 ms (from a GitHub runner)"
+     "detail": "182 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -14611,9 +10341,9 @@
      "h1": 1
     }
    ],
-   "score": 93,
-   "pass": 62,
-   "fail": 4,
+   "score": 94,
+   "pass": 63,
+   "fail": 3,
    "warn": 2,
    "manual": 10
   },
@@ -14648,8 +10378,8 @@
      "section": "1",
      "id": "canonical_host",
      "label": "One canonical host (www ↔ apex redirect)",
-     "status": "fail",
-     "detail": "www.zoevian.de → https://www.zoevian.de/"
+     "status": "pass",
+     "detail": "www.zoevian.de → https://zoevian.de/"
     },
     {
      "section": "1",
@@ -14754,7 +10484,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "299 ms (from a GitHub runner)"
+     "detail": "180 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -15241,9 +10971,9 @@
      "h1": 1
     }
    ],
-   "score": 93,
-   "pass": 62,
-   "fail": 4,
+   "score": 94,
+   "pass": 63,
+   "fail": 3,
    "warn": 2,
    "manual": 10
   },
@@ -15278,8 +11008,8 @@
      "section": "1",
      "id": "canonical_host",
      "label": "One canonical host (www ↔ apex redirect)",
-     "status": "fail",
-     "detail": "www.zolun.de → https://www.zolun.de/"
+     "status": "pass",
+     "detail": "www.zolun.de → https://zolun.de/"
     },
     {
      "section": "1",
@@ -15384,7 +11114,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "103 ms (from a GitHub runner)"
+     "detail": "106 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -15871,9 +11601,9 @@
      "h1": 1
     }
    ],
-   "score": 93,
-   "pass": 62,
-   "fail": 4,
+   "score": 94,
+   "pass": 63,
+   "fail": 3,
    "warn": 2,
    "manual": 10
   },
@@ -15908,8 +11638,8 @@
      "section": "1",
      "id": "canonical_host",
      "label": "One canonical host (www ↔ apex redirect)",
-     "status": "fail",
-     "detail": "www.zufiq.de → https://www.zufiq.de/"
+     "status": "pass",
+     "detail": "www.zufiq.de → https://zufiq.de/"
     },
     {
      "section": "1",
@@ -16014,7 +11744,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "245 ms (from a GitHub runner)"
+     "detail": "108 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -16501,9 +12231,9 @@
      "h1": 1
     }
    ],
-   "score": 93,
-   "pass": 62,
-   "fail": 4,
+   "score": 94,
+   "pass": 63,
+   "fail": 3,
    "warn": 2,
    "manual": 10
   },
@@ -16538,8 +12268,8 @@
      "section": "1",
      "id": "canonical_host",
      "label": "One canonical host (www ↔ apex redirect)",
-     "status": "fail",
-     "detail": "www.zuvik.de → https://www.zuvik.de/"
+     "status": "pass",
+     "detail": "www.zuvik.de → https://zuvik.de/"
     },
     {
      "section": "1",
@@ -16644,7 +12374,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "279 ms (from a GitHub runner)"
+     "detail": "199 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -17131,9 +12861,9 @@
      "h1": 1
     }
    ],
-   "score": 93,
-   "pass": 62,
-   "fail": 4,
+   "score": 94,
+   "pass": 63,
+   "fail": 3,
    "warn": 2,
    "manual": 10
   },
@@ -17168,8 +12898,8 @@
      "section": "1",
      "id": "canonical_host",
      "label": "One canonical host (www ↔ apex redirect)",
-     "status": "fail",
-     "detail": "www.crone.skin → https://www.crone.skin/"
+     "status": "pass",
+     "detail": "www.crone.skin → https://crone.skin/"
     },
     {
      "section": "1",
@@ -17274,7 +13004,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "95 ms (from a GitHub runner)"
+     "detail": "93 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -17761,9 +13491,9 @@
      "h1": 1
     }
    ],
-   "score": 97,
-   "pass": 64,
-   "fail": 1,
+   "score": 99,
+   "pass": 65,
+   "fail": 0,
    "warn": 2,
    "manual": 11
   },
@@ -17798,8 +13528,8 @@
      "section": "1",
      "id": "canonical_host",
      "label": "One canonical host (www ↔ apex redirect)",
-     "status": "fail",
-     "detail": "www.dai.lat → https://www.dai.lat/"
+     "status": "pass",
+     "detail": "www.dai.lat → https://dai.lat/"
     },
     {
      "section": "1",
@@ -17904,7 +13634,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "213 ms (from a GitHub runner)"
+     "detail": "223 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -18391,9 +14121,9 @@
      "h1": 1
     }
    ],
-   "score": 97,
-   "pass": 65,
-   "fail": 1,
+   "score": 99,
+   "pass": 66,
+   "fail": 0,
    "warn": 2,
    "manual": 10
   },
@@ -18428,8 +14158,8 @@
      "section": "1",
      "id": "canonical_host",
      "label": "One canonical host (www ↔ apex redirect)",
-     "status": "fail",
-     "detail": "www.pab.lat → https://www.pab.lat/"
+     "status": "pass",
+     "detail": "www.pab.lat → https://pab.lat/"
     },
     {
      "section": "1",
@@ -18534,7 +14264,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "103 ms (from a GitHub runner)"
+     "detail": "194 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -19021,9 +14751,9 @@
      "h1": 1
     }
    ],
-   "score": 97,
-   "pass": 65,
-   "fail": 1,
+   "score": 99,
+   "pass": 66,
+   "fail": 0,
    "warn": 2,
    "manual": 10
   },
@@ -19058,8 +14788,8 @@
      "section": "1",
      "id": "canonical_host",
      "label": "One canonical host (www ↔ apex redirect)",
-     "status": "fail",
-     "detail": "www.rough.lat → https://www.rough.lat/"
+     "status": "pass",
+     "detail": "www.rough.lat → https://rough.lat/"
     },
     {
      "section": "1",
@@ -19108,7 +14838,7 @@
      "id": "sitemap",
      "label": "XML sitemap",
      "status": "pass",
-     "detail": "HTTP 200 https://rough.lat/sitemap.xml — 162 URLs"
+     "detail": "HTTP 200 https://rough.lat/sitemap.xml — 174 URLs"
     },
     {
      "section": "16",
@@ -19164,7 +14894,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "182 ms (from a GitHub runner)"
+     "detail": "209 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -19262,7 +14992,7 @@
      "id": "internal_links",
      "label": "Internal links from the home page",
      "status": "pass",
-     "detail": "83 unique"
+     "detail": "89 unique"
     },
     {
      "section": "8",
@@ -19630,30 +15360,30 @@
      "h1": 1
     },
     {
-     "url": "https://rough.lat/es/alianzas-de-matrimonio/",
+     "url": "https://rough.lat/es/el-arte-de-la-talla-de-gemas-tradicionales/",
      "status": 200,
-     "title": "Alianzas de matrimonio · ROUGH.LAT",
-     "desc": "Cómo elegir las argollas o alianzas de boda: perfil plano, media caña o confort, ancho, metal, acabado, grabado, alianzas con piedras y cómo hacerlas encajar…",
+     "title": "El arte de la talla de gemas tradicionales en América Latina",
+     "desc": "Un viaje por las técnicas ancestrales y los talleres que dan vida a las piedras preciosas de la región",
      "h1": 1
     },
     {
-     "url": "https://rough.lat/es/aretes-collares-y-pulseras/",
+     "url": "https://rough.lat/es/el-arte-del-grabado-en-gemas-tecnicas-y/",
      "status": 200,
-     "title": "Aretes, collares y pulseras · ROUGH.LAT",
-     "desc": "Guía práctica para elegir aretes, collares, cadenas y pulseras: estilos, cierres seguros, largos según el escote, tipos de eslabón, macizo o hueco, baños y…",
+     "title": "El arte del grabado en gemas · ROUGH.LAT",
+     "desc": "Descubre las técnicas tradicionales y modernas para grabar gemas, desde el diseño hasta la ejecución, y cómo elegir herramientas",
      "h1": 1
     },
     {
-     "url": "https://rough.lat/es/fotografiar-joyas-y-gemas/",
+     "url": "https://rough.lat/es/gemoterapia-y-joyeria-como-las-piedras-pueden-mejorar/",
      "status": 200,
-     "title": "Cómo fotografiar joyas y gemas · ROUGH.LAT",
-     "desc": "Guía práctica para hacer fotos honestas y bonitas de joyas, gemas y minerales con un teléfono o una cámara: luz difusa, fondos, enfoque, color, video, edición…",
+     "title": "Gemoterapia y joyería · ROUGH.LAT",
+     "desc": "Descubre cómo las gemas y las joyas pueden influir positivamente en tu salud y equilibrio emocional.",
      "h1": 1
     }
    ],
-   "score": 97,
-   "pass": 65,
-   "fail": 1,
+   "score": 99,
+   "pass": 66,
+   "fail": 0,
    "warn": 2,
    "manual": 10
   },
@@ -19688,8 +15418,8 @@
      "section": "1",
      "id": "canonical_host",
      "label": "One canonical host (www ↔ apex redirect)",
-     "status": "fail",
-     "detail": "www.saved.lat → https://www.saved.lat/"
+     "status": "pass",
+     "detail": "www.saved.lat → https://saved.lat/"
     },
     {
      "section": "1",
@@ -19794,7 +15524,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "143 ms (from a GitHub runner)"
+     "detail": "152 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -20281,9 +16011,9 @@
      "h1": 1
     }
    ],
-   "score": 97,
-   "pass": 64,
-   "fail": 1,
+   "score": 99,
+   "pass": 65,
+   "fail": 0,
    "warn": 2,
    "manual": 11
   },
@@ -20318,8 +16048,8 @@
      "section": "1",
      "id": "canonical_host",
      "label": "One canonical host (www ↔ apex redirect)",
-     "status": "fail",
-     "detail": "www.dawo.es → https://www.dawo.es/"
+     "status": "pass",
+     "detail": "www.dawo.es → https://dawo.es/"
     },
     {
      "section": "1",
@@ -20424,7 +16154,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "103 ms (from a GitHub runner)"
+     "detail": "121 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -20911,9 +16641,9 @@
      "h1": 1
     }
    ],
-   "score": 97,
-   "pass": 65,
-   "fail": 1,
+   "score": 99,
+   "pass": 66,
+   "fail": 0,
    "warn": 2,
    "manual": 10
   },
@@ -20948,8 +16678,8 @@
      "section": "1",
      "id": "canonical_host",
      "label": "One canonical host (www ↔ apex redirect)",
-     "status": "fail",
-     "detail": "www.qkb.es → https://www.qkb.es/"
+     "status": "pass",
+     "detail": "www.qkb.es → https://qkb.es/"
     },
     {
      "section": "1",
@@ -21054,7 +16784,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "134 ms (from a GitHub runner)"
+     "detail": "162 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -21541,9 +17271,9 @@
      "h1": 1
     }
    ],
-   "score": 97,
-   "pass": 65,
-   "fail": 1,
+   "score": 99,
+   "pass": 66,
+   "fail": 0,
    "warn": 2,
    "manual": 10
   },
@@ -21578,8 +17308,8 @@
      "section": "1",
      "id": "canonical_host",
      "label": "One canonical host (www ↔ apex redirect)",
-     "status": "fail",
-     "detail": "www.rough.es → https://www.rough.es/"
+     "status": "pass",
+     "detail": "www.rough.es → https://rough.es/"
     },
     {
      "section": "1",
@@ -21684,7 +17414,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "90 ms (from a GitHub runner)"
+     "detail": "107 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -22171,9 +17901,9 @@
      "h1": 1
     }
    ],
-   "score": 97,
-   "pass": 65,
-   "fail": 1,
+   "score": 99,
+   "pass": 66,
+   "fail": 0,
    "warn": 2,
    "manual": 10
   },
@@ -22208,8 +17938,8 @@
      "section": "1",
      "id": "canonical_host",
      "label": "One canonical host (www ↔ apex redirect)",
-     "status": "fail",
-     "detail": "www.xko.es → https://www.xko.es/"
+     "status": "pass",
+     "detail": "www.xko.es → https://xko.es/"
     },
     {
      "section": "1",
@@ -22314,7 +18044,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "151 ms (from a GitHub runner)"
+     "detail": "136 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -22801,9 +18531,9 @@
      "h1": 1
     }
    ],
-   "score": 97,
-   "pass": 65,
-   "fail": 1,
+   "score": 99,
+   "pass": 66,
+   "fail": 0,
    "warn": 2,
    "manual": 10
   },
@@ -22838,8 +18568,8 @@
      "section": "1",
      "id": "canonical_host",
      "label": "One canonical host (www ↔ apex redirect)",
-     "status": "fail",
-     "detail": "www.odaily.xyz → https://www.odaily.xyz/"
+     "status": "pass",
+     "detail": "www.odaily.xyz → https://odaily.xyz/"
     },
     {
      "section": "1",
@@ -22944,7 +18674,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "145 ms (from a GitHub runner)"
+     "detail": "238 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -23431,9 +19161,9 @@
      "h1": 1
     }
    ],
-   "score": 97,
-   "pass": 64,
-   "fail": 1,
+   "score": 99,
+   "pass": 65,
+   "fail": 0,
    "warn": 2,
    "manual": 11
   },
@@ -23468,8 +19198,8 @@
      "section": "1",
      "id": "canonical_host",
      "label": "One canonical host (www ↔ apex redirect)",
-     "status": "fail",
-     "detail": "www.xdaily.xyz → https://www.xdaily.xyz/"
+     "status": "pass",
+     "detail": "www.xdaily.xyz → https://xdaily.xyz/"
     },
     {
      "section": "1",
@@ -23574,7 +19304,7 @@
      "id": "ttfb",
      "label": "Server response time",
      "status": "pass",
-     "detail": "390 ms (from a GitHub runner)"
+     "detail": "186 ms (from a GitHub runner)"
     },
     {
      "section": "2",
@@ -24061,9 +19791,9 @@
      "h1": 1
     }
    ],
-   "score": 97,
-   "pass": 64,
-   "fail": 1,
+   "score": 99,
+   "pass": 65,
+   "fail": 0,
    "warn": 2,
    "manual": 11
   }

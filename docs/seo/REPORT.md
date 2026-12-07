@@ -1,49 +1,49 @@
 # SEO audit — all domains
 
-Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Actions). ✅ done · ❌ not done · ⚠️ partly done · 📝 manual work for a person · — not applicable.
+Generated 2026-12-07T13:01:59.918Z by `scripts/seo-audit.mjs` (weekly, GitHub Actions). ✅ done · ❌ not done · ⚠️ partly done · 📝 manual work for a person · — not applicable.
 
 | Domain | Score | ✅ | ❌ | ⚠️ | 📝 | Repo |
 |---|---|---|---|---|---|---|
-| [xaa.es](https://xaa.es) | 92% | 65 | 3 | 5 | 9 | p2nshooter/xaa |
-| [axto.io](https://axto.io) | 86% | 58 | 5 | 10 | 9 | p2nshooter/guardian-ai |
-| [axto.dev](https://axto.dev) | 86% | 58 | 7 | 6 | 10 | p2nshooter/axtodev |
-| [axto.us](https://axto.us) | 94% | 65 | 2 | 4 | 10 | p2nshooter/axto.us |
-| [ulyah.com](https://ulyah.com) | 91% | 61 | 2 | 9 | 10 | p2nshooter/ulyah.com |
-| [xad.es](https://xad.es) | 89% | 58 | 2 | 12 | 10 | p2nshooter/ulyah.com |
-| [jai.lat](https://jai.lat) | 87% | 56 | 6 | 5 | 11 | p2nshooter/Jai |
-| [lie.skin](https://lie.skin) | 87% | 56 | 6 | 5 | 11 | p2nshooter/Lie |
-| [oldco.in](https://oldco.in) | 87% | 55 | 6 | 6 | 11 | p2nshooter/oldco.in |
-| [profity.in](https://profity.in) | 87% | 56 | 6 | 5 | 11 | p2nshooter/profity.in |
-| [1fr.fr](https://1fr.fr) | 88% | 56 | 4 | 8 | 11 | p2nshooter/ulyah.com |
-| [tilawa.de](https://tilawa.de) | 88% | 55 | 4 | 9 | 11 | p2nshooter/ulyah.com |
-| [byodd.de](https://byodd.de) | 93% | 62 | 4 | 2 | 10 | p2nshooter/ulyah.com |
-| [byoxy.de](https://byoxy.de) | 93% | 62 | 4 | 2 | 10 | p2nshooter/ulyah.com |
-| [byoy.de](https://byoy.de) | 93% | 62 | 4 | 2 | 10 | p2nshooter/ulyah.com |
-| [nexvilo.de](https://nexvilo.de) | 93% | 62 | 4 | 2 | 10 | p2nshooter/ulyah.com |
-| [qarf.de](https://qarf.de) | 93% | 62 | 4 | 2 | 10 | p2nshooter/ulyah.com |
-| [qulen.de](https://qulen.de) | 93% | 62 | 4 | 2 | 10 | p2nshooter/ulyah.com |
-| [qurm.de](https://qurm.de) | 93% | 62 | 4 | 2 | 10 | p2nshooter/ulyah.com |
-| [rubiy.de](https://rubiy.de) | 93% | 62 | 4 | 2 | 10 | p2nshooter/ulyah.com |
-| [velnixo.de](https://velnixo.de) | 93% | 62 | 4 | 2 | 10 | p2nshooter/ulyah.com |
-| [zavik.de](https://zavik.de) | 93% | 62 | 4 | 2 | 10 | p2nshooter/ulyah.com |
-| [zevok.de](https://zevok.de) | 93% | 62 | 4 | 2 | 10 | p2nshooter/ulyah.com |
-| [zoevian.de](https://zoevian.de) | 93% | 62 | 4 | 2 | 10 | p2nshooter/ulyah.com |
-| [zolun.de](https://zolun.de) | 93% | 62 | 4 | 2 | 10 | p2nshooter/ulyah.com |
-| [zufiq.de](https://zufiq.de) | 93% | 62 | 4 | 2 | 10 | p2nshooter/ulyah.com |
-| [zuvik.de](https://zuvik.de) | 93% | 62 | 4 | 2 | 10 | p2nshooter/ulyah.com |
-| [crone.skin](https://crone.skin) | 97% | 64 | 1 | 2 | 11 | p2nshooter/ulyah.com |
-| [dai.lat](https://dai.lat) | 97% | 65 | 1 | 2 | 10 | p2nshooter/ulyah.com |
-| [pab.lat](https://pab.lat) | 97% | 65 | 1 | 2 | 10 | p2nshooter/ulyah.com |
-| [rough.lat](https://rough.lat) | 97% | 65 | 1 | 2 | 10 | p2nshooter/ulyah.com |
-| [saved.lat](https://saved.lat) | 97% | 64 | 1 | 2 | 11 | p2nshooter/ulyah.com |
-| [dawo.es](https://dawo.es) | 97% | 65 | 1 | 2 | 10 | p2nshooter/ulyah.com |
-| [qkb.es](https://qkb.es) | 97% | 65 | 1 | 2 | 10 | p2nshooter/ulyah.com |
-| [rough.es](https://rough.es) | 97% | 65 | 1 | 2 | 10 | p2nshooter/ulyah.com |
-| [xko.es](https://xko.es) | 97% | 65 | 1 | 2 | 10 | p2nshooter/ulyah.com |
-| [odaily.xyz](https://odaily.xyz) | 97% | 64 | 1 | 2 | 11 | p2nshooter/ulyah.com |
-| [xdaily.xyz](https://xdaily.xyz) | 97% | 64 | 1 | 2 | 11 | p2nshooter/ulyah.com |
+| [xaa.es](https://xaa.es) | 94% | 65 | 1 | 7 | 9 | p2nshooter/xaa |
+| [axto.io](https://axto.io) | 88% | 59 | 4 | 10 | 9 | p2nshooter/guardian-ai |
+| [axto.dev](https://axto.dev) | unreachable | 0 | 1 | 0 | 0 | p2nshooter/axtodev |
+| [axto.us](https://axto.us) | 96% | 66 | 0 | 5 | 10 | p2nshooter/axto.us |
+| [ulyah.com](https://ulyah.com) | unreachable | 0 | 1 | 0 | 0 | p2nshooter/ulyah.com |
+| [xad.es](https://xad.es) | unreachable | 0 | 1 | 0 | 0 | p2nshooter/ulyah.com |
+| [jai.lat](https://jai.lat) | unreachable | 0 | 1 | 0 | 0 | p2nshooter/Jai |
+| [lie.skin](https://lie.skin) | unreachable | 0 | 1 | 0 | 0 | p2nshooter/Lie |
+| [oldco.in](https://oldco.in) | 86% | 57 | 6 | 8 | 10 | p2nshooter/oldco.in |
+| [profity.in](https://profity.in) | 86% | 57 | 6 | 8 | 10 | p2nshooter/profity.in |
+| [1fr.fr](https://1fr.fr) | unreachable | 0 | 1 | 0 | 0 | p2nshooter/ulyah.com |
+| [tilawa.de](https://tilawa.de) | unreachable | 0 | 1 | 0 | 0 | p2nshooter/ulyah.com |
+| [byodd.de](https://byodd.de) | 94% | 66 | 3 | 3 | 9 | p2nshooter/ulyah.com |
+| [byoxy.de](https://byoxy.de) | 94% | 63 | 3 | 2 | 10 | p2nshooter/ulyah.com |
+| [byoy.de](https://byoy.de) | 94% | 63 | 3 | 2 | 10 | p2nshooter/ulyah.com |
+| [nexvilo.de](https://nexvilo.de) | 94% | 63 | 3 | 2 | 10 | p2nshooter/ulyah.com |
+| [qarf.de](https://qarf.de) | 94% | 63 | 3 | 2 | 10 | p2nshooter/ulyah.com |
+| [qulen.de](https://qulen.de) | 94% | 63 | 3 | 2 | 10 | p2nshooter/ulyah.com |
+| [qurm.de](https://qurm.de) | 94% | 63 | 3 | 2 | 10 | p2nshooter/ulyah.com |
+| [rubiy.de](https://rubiy.de) | 94% | 63 | 3 | 2 | 10 | p2nshooter/ulyah.com |
+| [velnixo.de](https://velnixo.de) | 94% | 63 | 3 | 2 | 10 | p2nshooter/ulyah.com |
+| [zavik.de](https://zavik.de) | 94% | 63 | 3 | 2 | 10 | p2nshooter/ulyah.com |
+| [zevok.de](https://zevok.de) | 94% | 63 | 3 | 2 | 10 | p2nshooter/ulyah.com |
+| [zoevian.de](https://zoevian.de) | 94% | 63 | 3 | 2 | 10 | p2nshooter/ulyah.com |
+| [zolun.de](https://zolun.de) | 94% | 63 | 3 | 2 | 10 | p2nshooter/ulyah.com |
+| [zufiq.de](https://zufiq.de) | 94% | 63 | 3 | 2 | 10 | p2nshooter/ulyah.com |
+| [zuvik.de](https://zuvik.de) | 94% | 63 | 3 | 2 | 10 | p2nshooter/ulyah.com |
+| [crone.skin](https://crone.skin) | 99% | 65 | 0 | 2 | 11 | p2nshooter/ulyah.com |
+| [dai.lat](https://dai.lat) | 99% | 66 | 0 | 2 | 10 | p2nshooter/ulyah.com |
+| [pab.lat](https://pab.lat) | 99% | 66 | 0 | 2 | 10 | p2nshooter/ulyah.com |
+| [rough.lat](https://rough.lat) | 99% | 66 | 0 | 2 | 10 | p2nshooter/ulyah.com |
+| [saved.lat](https://saved.lat) | 99% | 65 | 0 | 2 | 11 | p2nshooter/ulyah.com |
+| [dawo.es](https://dawo.es) | 99% | 66 | 0 | 2 | 10 | p2nshooter/ulyah.com |
+| [qkb.es](https://qkb.es) | 99% | 66 | 0 | 2 | 10 | p2nshooter/ulyah.com |
+| [rough.es](https://rough.es) | 99% | 66 | 0 | 2 | 10 | p2nshooter/ulyah.com |
+| [xko.es](https://xko.es) | 99% | 66 | 0 | 2 | 10 | p2nshooter/ulyah.com |
+| [odaily.xyz](https://odaily.xyz) | 99% | 65 | 0 | 2 | 11 | p2nshooter/ulyah.com |
+| [xdaily.xyz](https://xdaily.xyz) | 99% | 65 | 0 | 2 | 11 | p2nshooter/ulyah.com |
 
-## xaa.es — 92%
+## xaa.es — 94%
 
 **Not done yet (8):** Server response time; Fonts optimised (preload / font-display: swap); Meta description (50–160 chars); Titles ≤ 60 characters on every sampled page; Descriptions ≤ 160 characters on every sampled page; Performance score (mobile); LCP ≤ 2.5 s; INP ≤ 200 ms (TBT as lab proxy)
 
@@ -70,17 +70,17 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ❌ | Server response time | 2498 ms (from a GitHub runner) |
+| ⚠️ | Server response time | 1064 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | private, no-cache, no-store, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ⚠️ | Fonts optimised (preload / font-display: swap) |  |
 | ✅ | Web app manifest | /manifest.webmanifest |
 | ✅ | Canonical on every sampled page | 0 without |
 | ✅ | Sitemap URLs load (no broken pages) | 0/8 failing |
-| ⚠️ | Performance score (mobile) | 52/100 — Lighthouse (runner) |
-| ❌ | LCP ≤ 2.5 s | 5.00 s lab |
+| ⚠️ | Performance score (mobile) | 71/100 — Lighthouse (runner) |
+| ❌ | LCP ≤ 2.5 s | 5.19 s lab |
 | ✅ | CLS ≤ 0.1 | 0.000 lab |
-| ❌ | INP ≤ 200 ms (TBT as lab proxy) | TBT 1255 ms lab (no field data yet) |
+| ⚠️ | INP ≤ 200 ms (TBT as lab proxy) | TBT 242 ms lab (no field data yet) |
 
 **3. On-page SEO**
 
@@ -185,7 +185,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | robots.txt declares the sitemap | https://xaa.es/sitemap.xml |
-| ✅ | XML sitemap | HTTP 200 https://xaa.es/sitemap.xml — 236 URLs |
+| ✅ | XML sitemap | HTTP 200 https://xaa.es/sitemap.xml — 233 URLs |
 | ✅ | Sitemap lists only canonical-host URLs |  |
 
 **17. Social / sharing**
@@ -220,198 +220,21 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## axto.io — 86%
+## axto.io — 88%
 
-**Not done yet (15):** No redirect chains (≤1 hop to the final URL); Missing pages return a real 404; WebP / AVIF images; Fonts optimised (preload / font-display: swap); Title tag (10–60 chars); Meta description (50–160 chars); About page; Contact page; Privacy policy; Terms & conditions; llms.txt for AI assistants; security.txt (RFC 9116); Titles ≤ 60 characters on every sampled page; Descriptions ≤ 160 characters on every sampled page; LCP ≤ 2.5 s
-
-
-**1. Foundation**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | HTTPS with a valid SSL certificate | 200 https://axto.io/en |
-| ✅ | HTTP redirects to HTTPS | 301 http://axto.io/ → 302 https://axto.io/ → 200 https://axto.io/en → https://axto.io/en |
-| ✅ | One canonical host (www ↔ apex redirect) | www.axto.io → https://axto.io/en |
-| ✅ | Google Search Console | Domain property verified |
-| 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
-| ✅ | robots.txt present | 12 lines |
-| ✅ | Clean, readable URLs |  |
-| ❌ | Missing pages return a real 404 | HTTP 200 (soft 404) |
-
-**2. Technical SEO**
-
-| | Check | Detail |
-|---|---|---|
-| ⚠️ | No redirect chains (≤1 hop to the final URL) | 2 hop(s) from http://axto.io/ |
-| ✅ | Canonical URL on the home page | https://axto.io/en |
-| ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1 |
-| ✅ | GZIP / Brotli compression | br |
-| ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 600 ms (from a GitHub runner) |
-| ✅ | Browser/edge caching headers | public, max-age=60 |
-| ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
-| ⚠️ | Fonts optimised (preload / font-display: swap) |  |
-| ✅ | Web app manifest | /manifest.webmanifest |
-| ✅ | Canonical on every sampled page | 0 without |
-| ✅ | Sitemap URLs load (no broken pages) | 0/8 failing |
-| ✅ | Performance score (mobile) | 90/100 — Lighthouse (runner) |
-| ⚠️ | LCP ≤ 2.5 s | 3.54 s lab |
-| ✅ | CLS ≤ 0.1 | 0.000 lab |
-| ✅ | INP ≤ 200 ms (TBT as lab proxy) | TBT 48 ms lab (no field data yet) |
-
-**3. On-page SEO**
-
-| | Check | Detail |
-|---|---|---|
-| ⚠️ | Title tag (10–60 chars) | 63: AXTO — A living digital museum — moving works, limited editions |
-| ⚠️ | Meta description (50–160 chars) | 351: $1 exclusive NFTs for gifts & communities: Qur'an & hadith calligraphy, living digital clo… |
-| ✅ | Exactly one H1 | 1 H1 |
-| ✅ | H2–H6 structure | 8 H2 |
-| ✅ | Unique title on every page | 9 pages sampled; 0 duplicate, 0 missing |
-| ✅ | Unique meta description on every page | 0 duplicate, 0 missing |
-| ✅ | One H1 on every sampled page | 0 page(s) with 0 or several H1 |
-| ⚠️ | Titles ≤ 60 characters on every sampled page | 2/9, e.g. 63: AXTO — A living digital museum — moving works, limited editions |
-| ⚠️ | Descriptions ≤ 160 characters on every sampled page | 1/9 longer |
-| ✅ | Breadcrumbs on inner pages | 8/8 |
-
-**4. Content SEO**
-
-| | Check | Detail |
-|---|---|---|
-| 📝 | Original, useful content that answers search intent |  |
-| 📝 | Old content updated; thin/duplicate content removed |  |
-
-**5. Structured data**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | JSON-LD structured data | Organization, WebSite, FAQPage, Question, Answer |
-| ✅ | Organization schema |  |
-| ✅ | WebSite schema |  |
-
-**6. Image SEO**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Lazy-loading below-the-fold images | 14/20 lazy |
-| ⚠️ | WebP / AVIF images | no WebP/AVIF found on the home page |
-| ✅ | Images carry width & height (no layout shift) | 21/21 |
-| ✅ | Alt text on images | 0/21 missing alt |
-| ✅ | Descriptive image file names |  |
-| ✅ | apple-touch-icon (PNG) |  |
-
-**8. Multilingual SEO**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Language declared (<html lang>) | en |
-| ✅ | hreflang for language versions | id, en, x-default |
-
-**9. Internal linking**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Internal links from the home page | 31 unique |
-| 📝 | Topic clusters: pillar pages + supporting articles |  |
-
-**10. Off-page SEO**
-
-| | Check | Detail |
-|---|---|---|
-| 📝 | Quality, relevant backlinks; no spam/PBN |  |
-| 📝 | Digital PR, brand mentions, official social profiles |  |
-
-**11. Local SEO**
-
-| | Check | Detail |
-|---|---|---|
-| 📝 | Google Business Profile + consistent NAP (if a physical location) |  |
-
-**13. E-E-A-T**
-
-| | Check | Detail |
-|---|---|---|
-| ❌ | About page |  |
-| ❌ | Contact page |  |
-| ❌ | Privacy policy |  |
-| ❌ | Terms & conditions |  |
-| 📝 | Author profiles, publish/update dates, sources |  |
-
-**14. Security**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | HSTS header | max-age=63072000; includeSubDomains; preload |
-| ✅ | X-Content-Type-Options: nosniff |  |
-| ✅ | Clickjacking protection (X-Frame-Options / frame-ancestors) |  |
-| ✅ | Referrer-Policy | strict-origin-when-cross-origin |
-| ✅ | Permissions-Policy |  |
-| ✅ | Content-Security-Policy | default-src 'self'; script-src 'nonce-41Myb5XR5/eF4MBB1qiEKg==' 'strict-dynamic' |
-| ✅ | No mixed content |  |
-| ⚠️ | security.txt (RFC 9116) | HTTP 200 |
-
-**15. Crawl & indexing**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | robots.txt lets crawlers reach the site |  |
-| ✅ | Home page is indexable (no noindex) | index, follow, max-image-preview:large |
-
-**16. Sitemap**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | robots.txt declares the sitemap | https://axto.io/sitemap.xml |
-| ✅ | XML sitemap | HTTP 200 https://axto.io/sitemap.xml — 12 child sitemaps |
-| ✅ | Sitemap lists only canonical-host URLs |  |
-
-**17. Social / sharing**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | og:title | AXTO — A living digital museum — moving works, limited editions |
-| ✅ | og:description | $1 exclusive NFTs for gifts & communities: Qur'an & hadith calligraphy, living digital clo |
-| ✅ | og:image | https://axto.io/logo-512.png |
-| ✅ | og:url | https://axto.io/en |
-| ✅ | og:type | website |
-| ✅ | Twitter / X card | summary_large_image |
-| ✅ | og:image is PNG / JPG / WebP (social apps ignore SVG) | https://axto.io/logo-512.png |
-
-**18. AI / generative search**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | AI / generative-search crawlers allowed |  |
-| ⚠️ | llms.txt for AI assistants | HTTP 200 |
-
-**19. Analytics & monitoring**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Analytics installed | other analytics |
-| 📝 | Monitor clicks, CTR, position, indexed pages in Search Console |  |
-
-**20. Periodic audit**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Periodic automated SEO audit | this weekly audit |
-
-## axto.dev — 86%
-
-**Not done yet (13):** One canonical host (www ↔ apex redirect); WebP / AVIF images; og:url; HSTS header; X-Content-Type-Options: nosniff; Clickjacking protection (X-Frame-Options / frame-ancestors); Referrer-Policy; Permissions-Policy; Content-Security-Policy; apple-touch-icon (PNG); Breadcrumbs on inner pages; Performance score (mobile); LCP ≤ 2.5 s
+**Not done yet (14):** Images carry width & height (no layout shift); Title tag (10–60 chars); HSTS header; Content-Security-Policy; Contact page; Privacy policy; Terms & conditions; llms.txt for AI assistants; security.txt (RFC 9116); apple-touch-icon (PNG); Unique meta description on every page; Titles ≤ 60 characters on every sampled page; Performance score (mobile); LCP ≤ 2.5 s
 
 
 **1. Foundation**
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | HTTPS with a valid SSL certificate | 200 https://axto.dev/ |
-| ✅ | HTTP redirects to HTTPS | 301 http://axto.dev/ → 200 https://axto.dev/ → https://axto.dev/ |
-| ❌ | One canonical host (www ↔ apex redirect) | www.axto.dev → https://www.axto.dev/ |
+| ✅ | HTTPS with a valid SSL certificate | 200 https://axto.io/ |
+| ✅ | HTTP redirects to HTTPS | 301 http://axto.io/ → 200 https://axto.io/ → https://axto.io/ |
+| ✅ | One canonical host (www ↔ apex redirect) | www.axto.io → https://axto.io/ |
 | ✅ | Google Search Console | Domain property verified |
 | 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
-| ✅ | robots.txt present | 5 lines |
+| ✅ | robots.txt present | 313 lines |
 | ✅ | Clean, readable URLs |  |
 | ✅ | Missing pages return a real 404 | HTTP 404 |
 
@@ -419,37 +242,37 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | No redirect chains (≤1 hop to the final URL) | 1 hop(s) from http://axto.dev/ |
-| ✅ | Canonical URL on the home page | https://axto.dev |
-| ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1 |
+| ✅ | No redirect chains (≤1 hop to the final URL) | 1 hop(s) from http://axto.io/ |
+| ✅ | Canonical URL on the home page | https://axto.io/ |
+| ✅ | Mobile-friendly viewport | width=device-width,initial-scale=1 |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 672 ms (from a GitHub runner) |
-| ✅ | Browser/edge caching headers | s-maxage=31536000 |
+| ✅ | Server response time | 169 ms (from a GitHub runner) |
+| ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
 | ✅ | Web app manifest | /manifest.webmanifest |
 | ✅ | Canonical on every sampled page | 0 without |
 | ✅ | Sitemap URLs load (no broken pages) | 0/8 failing |
-| ⚠️ | Performance score (mobile) | 81/100 — Lighthouse (runner) |
-| ❌ | LCP ≤ 2.5 s | 4.69 s lab |
-| ✅ | CLS ≤ 0.1 | 0.000 lab |
-| ✅ | INP ≤ 200 ms (TBT as lab proxy) | TBT 109 ms lab (no field data yet) |
+| ⚠️ | Performance score (mobile) | 84/100 — Lighthouse (runner) |
+| ⚠️ | LCP ≤ 2.5 s | 3.42 s lab |
+| ✅ | CLS ≤ 0.1 | 0.001 lab |
+| ✅ | INP ≤ 200 ms (TBT as lab proxy) | TBT 0 ms lab (no field data yet) |
 
 **3. On-page SEO**
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | Title tag (10–60 chars) | 32: AXTO.dev — Build better software |
-| ✅ | Meta description (50–160 chars) | 158: Practical, hype-free guides for developers: languages, tooling, web performance, DevOps an… |
+| ⚠️ | Title tag (10–60 chars) | 65: AXTO — Museum NFT Hidup: Mahakarya Digital dengan Jaminan Buyback |
+| ✅ | Meta description (50–160 chars) | 144: 219 mahakarya 1/1 dan 510.050.000 karya hidup di 56 galeri di jaringan Base. Harga tetap, … |
 | ✅ | Exactly one H1 | 1 H1 |
-| ✅ | H2–H6 structure | 3 H2 |
+| ✅ | H2–H6 structure | 7 H2 |
 | ✅ | Unique title on every page | 9 pages sampled; 0 duplicate, 0 missing |
-| ✅ | Unique meta description on every page | 0 duplicate, 0 missing |
+| ⚠️ | Unique meta description on every page | 1 duplicate, 0 missing |
 | ✅ | One H1 on every sampled page | 0 page(s) with 0 or several H1 |
-| ✅ | Titles ≤ 60 characters on every sampled page | 9 pages |
+| ⚠️ | Titles ≤ 60 characters on every sampled page | 3/9, e.g. 65: AXTO — Museum NFT Hidup: Mahakarya Digital dengan Jaminan Buyback |
 | ✅ | Descriptions ≤ 160 characters on every sampled page | 0/9 longer |
-| ⚠️ | Breadcrumbs on inner pages | 3/8 |
+| ✅ | Breadcrumbs on inner pages | 7/8 |
 
 **4. Content SEO**
 
@@ -462,7 +285,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | JSON-LD structured data | Organization, WebSite |
+| ✅ | JSON-LD structured data | Organization, WebSite, Museum, ItemList, ListItem, FAQPage, Question, Answer |
 | ✅ | Organization schema |  |
 | ✅ | WebSite schema |  |
 
@@ -470,10 +293,10 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 
 | | Check | Detail |
 |---|---|---|
-| — | Lazy-loading below-the-fold images | 0/0 lazy |
-| ⚠️ | WebP / AVIF images | no WebP/AVIF found on the home page |
-| ✅ | Images carry width & height (no layout shift) | 1/1 |
-| ✅ | Alt text on images | 0/1 missing alt |
+| ✅ | Lazy-loading below-the-fold images | 61/63 lazy |
+| ✅ | WebP / AVIF images |  |
+| ⚠️ | Images carry width & height (no layout shift) | 0/64 |
+| ✅ | Alt text on images | 0/64 missing alt |
 | ✅ | Descriptive image file names |  |
 | ⚠️ | apple-touch-icon (PNG) |  |
 
@@ -481,14 +304,14 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | Language declared (<html lang>) | en |
-| 📝 | hreflang for language versions | none — needed only if the site serves several languages |
+| ✅ | Language declared (<html lang>) | id |
+| ✅ | hreflang for language versions | id, en, x-default |
 
 **9. Internal linking**
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | Internal links from the home page | 135 unique |
+| ✅ | Internal links from the home page | 92 unique |
 | 📝 | Topic clusters: pillar pages + supporting articles |  |
 
 **10. Off-page SEO**
@@ -509,9 +332,9 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | About page |  |
-| ✅ | Contact page |  |
-| ✅ | Privacy policy |  |
-| ✅ | Terms & conditions |  |
+| ❌ | Contact page |  |
+| ❌ | Privacy policy |  |
+| ❌ | Terms & conditions |  |
 | 📝 | Author profiles, publish/update dates, sources |  |
 
 **14. Security**
@@ -519,47 +342,47 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ❌ | HSTS header | missing |
-| ❌ | X-Content-Type-Options: nosniff |  |
-| ❌ | Clickjacking protection (X-Frame-Options / frame-ancestors) |  |
-| ❌ | Referrer-Policy |  |
-| ⚠️ | Permissions-Policy |  |
+| ✅ | X-Content-Type-Options: nosniff |  |
+| ✅ | Clickjacking protection (X-Frame-Options / frame-ancestors) |  |
+| ✅ | Referrer-Policy | strict-origin-when-cross-origin |
+| ✅ | Permissions-Policy |  |
 | ⚠️ | Content-Security-Policy | none (optional, but recommended) |
 | ✅ | No mixed content |  |
-| ✅ | security.txt (RFC 9116) | HTTP 200 |
+| ⚠️ | security.txt (RFC 9116) | HTTP 404 |
 
 **15. Crawl & indexing**
 
 | | Check | Detail |
 |---|---|---|
 | ✅ | robots.txt lets crawlers reach the site |  |
-| ✅ | Home page is indexable (no noindex) | index, follow |
+| ✅ | Home page is indexable (no noindex) | index,follow,max-image-preview:large |
 
 **16. Sitemap**
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | robots.txt declares the sitemap | https://axto.dev/sitemap.xml |
-| ✅ | XML sitemap | HTTP 200 https://axto.dev/sitemap.xml — 134 URLs |
+| ✅ | robots.txt declares the sitemap | https://axto.io/sitemap.xml |
+| ✅ | XML sitemap | HTTP 200 https://axto.io/sitemap.xml — 598 URLs |
 | ✅ | Sitemap lists only canonical-host URLs |  |
 
 **17. Social / sharing**
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | og:title | AXTO.dev — Build better software |
-| ✅ | og:description | Practical, hype-free guides for developers: languages, tooling, web performance, DevOps an |
-| ✅ | og:image | https://axto.dev/opengraph-image.png?opengraph-image.3k139c_2sxkbp.png |
-| ❌ | og:url | missing |
+| ✅ | og:title | AXTO — Museum NFT Hidup: Mahakarya Digital dengan Jaminan Buyback |
+| ✅ | og:description | 219 mahakarya 1/1 dan 510.050.000 karya hidup di 56 galeri di jaringan Base. Harga tetap,  |
+| ✅ | og:image | https://axto.io/media/art-nature/img/1.webp |
+| ✅ | og:url | https://axto.io/ |
 | ✅ | og:type | website |
 | ✅ | Twitter / X card | summary_large_image |
-| ✅ | og:image is PNG / JPG / WebP (social apps ignore SVG) | https://axto.dev/opengraph-image.png?opengraph-image.3k139c_2sxkbp.png |
+| ✅ | og:image is PNG / JPG / WebP (social apps ignore SVG) | https://axto.io/media/art-nature/img/1.webp |
 
 **18. AI / generative search**
 
 | | Check | Detail |
 |---|---|---|
 | ✅ | AI / generative-search crawlers allowed |  |
-| ✅ | llms.txt for AI assistants | HTTP 200 |
+| ⚠️ | llms.txt for AI assistants | HTTP 404 |
 
 **19. Analytics & monitoring**
 
@@ -574,9 +397,20 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## axto.us — 94%
+## axto.dev — unreachable
 
-**Not done yet (6):** One canonical host (www ↔ apex redirect); WebP / AVIF images; Content-Security-Policy; Performance score (mobile); LCP ≤ 2.5 s; CLS ≤ 0.1
+**Not done yet (1):** Site reachable over HTTPS
+
+
+**1. Foundation**
+
+| | Check | Detail |
+|---|---|---|
+| ❌ | Site reachable over HTTPS | HTTP 403 |
+
+## axto.us — 96%
+
+**Not done yet (5):** WebP / AVIF images; Content-Security-Policy; Performance score (mobile); LCP ≤ 2.5 s; CLS ≤ 0.1
 
 
 **1. Foundation**
@@ -585,7 +419,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | HTTPS with a valid SSL certificate | 200 https://axto.us/ |
 | ✅ | HTTP redirects to HTTPS | 301 http://axto.us/ → 200 https://axto.us/ → https://axto.us/ |
-| ❌ | One canonical host (www ↔ apex redirect) | www.axto.us → https://www.axto.us/ |
+| ✅ | One canonical host (www ↔ apex redirect) | www.axto.us → https://axto.us/ |
 | ✅ | Google Search Console | Domain property verified |
 | 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
 | ✅ | robots.txt present | 10 lines |
@@ -601,17 +435,17 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 96 ms (from a GitHub runner) |
+| ✅ | Server response time | 90 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
 | ✅ | Web app manifest | /site.webmanifest |
 | ✅ | Canonical on every sampled page | 0 without |
 | ✅ | Sitemap URLs load (no broken pages) | 0/8 failing |
-| ⚠️ | Performance score (mobile) | 61/100 — Lighthouse (runner) |
-| ❌ | LCP ≤ 2.5 s | 5.83 s lab |
+| ⚠️ | Performance score (mobile) | 83/100 — Lighthouse (runner) |
+| ⚠️ | LCP ≤ 2.5 s | 2.87 s lab |
 | ⚠️ | CLS ≤ 0.1 | 0.163 lab |
-| ✅ | INP ≤ 200 ms (TBT as lab proxy) | TBT 52 ms lab (no field data yet) |
+| ✅ | INP ≤ 200 ms (TBT as lab proxy) | TBT 0 ms lab (no field data yet) |
 
 **3. On-page SEO**
 
@@ -751,711 +585,53 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## ulyah.com — 91%
+## ulyah.com — unreachable
 
-**Not done yet (11):** Canonical URL on the home page; Server response time; Meta description (50–160 chars); Permissions-Policy; Content-Security-Policy; Descriptions ≤ 160 characters on every sampled page; Canonical on every sampled page; Breadcrumbs on inner pages; Performance score (mobile); LCP ≤ 2.5 s; INP ≤ 200 ms (TBT as lab proxy)
-
-
-**1. Foundation**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | HTTPS with a valid SSL certificate | 200 https://ulyah.com/ |
-| ✅ | HTTP redirects to HTTPS | 301 http://ulyah.com/ → 200 https://ulyah.com/ → https://ulyah.com/ |
-| ✅ | One canonical host (www ↔ apex redirect) | www.ulyah.com → https://ulyah.com/ |
-| ✅ | Google Search Console | Domain property verified |
-| 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
-| ✅ | robots.txt present | 27 lines |
-| ✅ | Clean, readable URLs |  |
-| ✅ | Missing pages return a real 404 | HTTP 404 |
-
-**2. Technical SEO**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | No redirect chains (≤1 hop to the final URL) | 1 hop(s) from http://ulyah.com/ |
-| ❌ | Canonical URL on the home page | missing |
-| ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1 |
-| ✅ | GZIP / Brotli compression | br |
-| ✅ | Served through a CDN | Cloudflare |
-| ⚠️ | Server response time | 882 ms (from a GitHub runner) |
-| ✅ | Browser/edge caching headers | no-cache, must-revalidate |
-| ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
-| ✅ | Fonts optimised (preload / font-display: swap) |  |
-| ✅ | Web app manifest | /manifest.webmanifest?locale=id |
-| ⚠️ | Canonical on every sampled page | 1 without |
-| ✅ | Sitemap URLs load (no broken pages) | 0/8 failing |
-| ⚠️ | Performance score (mobile) | 55/100 — Lighthouse (runner) |
-| ❌ | LCP ≤ 2.5 s | 12.77 s lab |
-| ✅ | CLS ≤ 0.1 | 0.000 lab |
-| ⚠️ | INP ≤ 200 ms (TBT as lab proxy) | TBT 480 ms lab (no field data yet) |
-
-**3. On-page SEO**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Title tag (10–60 chars) | 25: ulyah. — Listen to Islam. |
-| ⚠️ | Meta description (50–160 chars) | 208: Ulyah adalah platform digital Islam modern yang menghadirkan Al-Qur'an, tafsir, hadits, au… |
-| ✅ | Exactly one H1 | 1 H1 |
-| ✅ | H2–H6 structure | 5 H2 |
-| ✅ | Unique title on every page | 9 pages sampled; 0 duplicate, 0 missing |
-| ✅ | Unique meta description on every page | 0 duplicate, 0 missing |
-| ✅ | One H1 on every sampled page | 0 page(s) with 0 or several H1 |
-| ✅ | Titles ≤ 60 characters on every sampled page | 9 pages |
-| ⚠️ | Descriptions ≤ 160 characters on every sampled page | 4/9 longer |
-| ⚠️ | Breadcrumbs on inner pages | 0/8 |
-
-**4. Content SEO**
-
-| | Check | Detail |
-|---|---|---|
-| 📝 | Original, useful content that answers search intent |  |
-| 📝 | Old content updated; thin/duplicate content removed |  |
-
-**5. Structured data**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | JSON-LD structured data | WebSite, Organization, SearchAction, EntryPoint |
-| ✅ | Organization schema |  |
-| ✅ | WebSite schema |  |
-
-**6. Image SEO**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Lazy-loading below-the-fold images | 4/5 lazy |
-| ✅ | WebP / AVIF images |  |
-| ✅ | Images carry width & height (no layout shift) | 6/6 |
-| ✅ | Alt text on images | 0/6 missing alt |
-| ✅ | Descriptive image file names |  |
-| ✅ | apple-touch-icon (PNG) |  |
-
-**8. Multilingual SEO**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Language declared (<html lang>) | id |
-| 📝 | hreflang for language versions | none — needed only if the site serves several languages |
-
-**9. Internal linking**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Internal links from the home page | 39 unique |
-| 📝 | Topic clusters: pillar pages + supporting articles |  |
-
-**10. Off-page SEO**
-
-| | Check | Detail |
-|---|---|---|
-| 📝 | Quality, relevant backlinks; no spam/PBN |  |
-| 📝 | Digital PR, brand mentions, official social profiles |  |
-
-**11. Local SEO**
-
-| | Check | Detail |
-|---|---|---|
-| 📝 | Google Business Profile + consistent NAP (if a physical location) |  |
-
-**13. E-E-A-T**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | About page |  |
-| ✅ | Contact page |  |
-| ✅ | Privacy policy |  |
-| ✅ | Terms & conditions |  |
-| 📝 | Author profiles, publish/update dates, sources |  |
-
-**14. Security**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | HSTS header | max-age=31536000; includeSubDomains; preload |
-| ✅ | X-Content-Type-Options: nosniff |  |
-| ✅ | Clickjacking protection (X-Frame-Options / frame-ancestors) |  |
-| ✅ | Referrer-Policy | strict-origin-when-cross-origin |
-| ⚠️ | Permissions-Policy |  |
-| ⚠️ | Content-Security-Policy | none (optional, but recommended) |
-| ✅ | No mixed content |  |
-| ✅ | security.txt (RFC 9116) | HTTP 200 |
-
-**15. Crawl & indexing**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | robots.txt lets crawlers reach the site |  |
-| ✅ | Home page is indexable (no noindex) | index, follow |
-
-**16. Sitemap**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | robots.txt declares the sitemap | https://ulyah.com/sitemap.xml |
-| ✅ | XML sitemap | HTTP 200 https://ulyah.com/sitemap.xml — 4 child sitemaps |
-| ✅ | Sitemap lists only canonical-host URLs |  |
-
-**17. Social / sharing**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | og:title | ulyah. — Listen to Islam. |
-| ✅ | og:description | Ulyah adalah platform digital Islam modern yang menghadirkan Al-Qur'an, tafsir, hadits, au |
-| ✅ | og:image | https://ulyah.com/icon-512.png |
-| ✅ | og:url | https://ulyah.com/id |
-| ✅ | og:type | website |
-| ✅ | Twitter / X card | summary_large_image |
-| ✅ | og:image is PNG / JPG / WebP (social apps ignore SVG) | https://ulyah.com/icon-512.png |
-
-**18. AI / generative search**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | AI / generative-search crawlers allowed |  |
-| ✅ | llms.txt for AI assistants | HTTP 200 |
-
-**19. Analytics & monitoring**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Analytics installed | other analytics |
-| 📝 | Monitor clicks, CTR, position, indexed pages in Search Console |  |
-
-**20. Periodic audit**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Periodic automated SEO audit | this weekly audit |
-
-## xad.es — 89%
-
-**Not done yet (14):** Canonical URL on the home page; Server response time; WebP / AVIF images; Title tag (10–60 chars); Meta description (50–160 chars); Permissions-Policy; Content-Security-Policy; Titles ≤ 60 characters on every sampled page; Descriptions ≤ 160 characters on every sampled page; Canonical on every sampled page; Breadcrumbs on inner pages; Performance score (mobile); LCP ≤ 2.5 s; INP ≤ 200 ms (TBT as lab proxy)
+**Not done yet (1):** Site reachable over HTTPS
 
 
 **1. Foundation**
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | HTTPS with a valid SSL certificate | 200 https://xad.es/ |
-| ✅ | HTTP redirects to HTTPS | 301 http://xad.es/ → 200 https://xad.es/ → https://xad.es/ |
-| ✅ | One canonical host (www ↔ apex redirect) | www.xad.es → https://xad.es/ |
-| ✅ | Google Search Console | Domain property verified |
-| 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
-| ✅ | robots.txt present | 27 lines |
-| ✅ | Clean, readable URLs |  |
-| ✅ | Missing pages return a real 404 | HTTP 404 |
+| ❌ | Site reachable over HTTPS | HTTP 429 |
 
-**2. Technical SEO**
+## xad.es — unreachable
 
-| | Check | Detail |
-|---|---|---|
-| ✅ | No redirect chains (≤1 hop to the final URL) | 1 hop(s) from http://xad.es/ |
-| ❌ | Canonical URL on the home page | missing |
-| ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1 |
-| ✅ | GZIP / Brotli compression | br |
-| ✅ | Served through a CDN | Cloudflare |
-| ⚠️ | Server response time | 843 ms (from a GitHub runner) |
-| ✅ | Browser/edge caching headers | no-cache, must-revalidate |
-| ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
-| ✅ | Fonts optimised (preload / font-display: swap) |  |
-| ✅ | Web app manifest | /manifest.webmanifest?locale=en |
-| ⚠️ | Canonical on every sampled page | 1 without |
-| ✅ | Sitemap URLs load (no broken pages) | 0/8 failing |
-| ⚠️ | Performance score (mobile) | 69/100 — Lighthouse (runner) |
-| ❌ | LCP ≤ 2.5 s | 6.46 s lab |
-| ✅ | CLS ≤ 0.1 | 0.000 lab |
-| ⚠️ | INP ≤ 200 ms (TBT as lab proxy) | TBT 300 ms lab (no field data yet) |
-
-**3. On-page SEO**
-
-| | Check | Detail |
-|---|---|---|
-| ⚠️ | Title tag (10–60 chars) | 61: XAD — eXplore Ayah Daily — Qur'an, Hadith & Tafsir in English |
-| ⚠️ | Meta description (50–160 chars) | 194: XAD is a modern Islamic digital platform bringing the Qur'an, tafsir, hadith, audiobooks, … |
-| ✅ | Exactly one H1 | 1 H1 |
-| ✅ | H2–H6 structure | 5 H2 |
-| ✅ | Unique title on every page | 9 pages sampled; 0 duplicate, 0 missing |
-| ✅ | Unique meta description on every page | 0 duplicate, 0 missing |
-| ✅ | One H1 on every sampled page | 0 page(s) with 0 or several H1 |
-| ⚠️ | Titles ≤ 60 characters on every sampled page | 1/9, e.g. 61: XAD — eXplore Ayah Daily — Qur'an, Hadith & Tafsir in English |
-| ⚠️ | Descriptions ≤ 160 characters on every sampled page | 4/9 longer |
-| ⚠️ | Breadcrumbs on inner pages | 0/8 |
-
-**4. Content SEO**
-
-| | Check | Detail |
-|---|---|---|
-| 📝 | Original, useful content that answers search intent |  |
-| 📝 | Old content updated; thin/duplicate content removed |  |
-
-**5. Structured data**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | JSON-LD structured data | WebSite, Organization, SearchAction, EntryPoint |
-| ✅ | Organization schema |  |
-| ✅ | WebSite schema |  |
-
-**6. Image SEO**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Lazy-loading below-the-fold images | 2/3 lazy |
-| ⚠️ | WebP / AVIF images | no WebP/AVIF found on the home page |
-| ✅ | Images carry width & height (no layout shift) | 4/4 |
-| ✅ | Alt text on images | 0/4 missing alt |
-| ✅ | Descriptive image file names |  |
-| ✅ | apple-touch-icon (PNG) |  |
-
-**8. Multilingual SEO**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Language declared (<html lang>) | en |
-| 📝 | hreflang for language versions | none — needed only if the site serves several languages |
-
-**9. Internal linking**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Internal links from the home page | 38 unique |
-| 📝 | Topic clusters: pillar pages + supporting articles |  |
-
-**10. Off-page SEO**
-
-| | Check | Detail |
-|---|---|---|
-| 📝 | Quality, relevant backlinks; no spam/PBN |  |
-| 📝 | Digital PR, brand mentions, official social profiles |  |
-
-**11. Local SEO**
-
-| | Check | Detail |
-|---|---|---|
-| 📝 | Google Business Profile + consistent NAP (if a physical location) |  |
-
-**13. E-E-A-T**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | About page |  |
-| ✅ | Contact page |  |
-| ✅ | Privacy policy |  |
-| ✅ | Terms & conditions |  |
-| 📝 | Author profiles, publish/update dates, sources |  |
-
-**14. Security**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | HSTS header | max-age=31536000; includeSubDomains; preload |
-| ✅ | X-Content-Type-Options: nosniff |  |
-| ✅ | Clickjacking protection (X-Frame-Options / frame-ancestors) |  |
-| ✅ | Referrer-Policy | strict-origin-when-cross-origin |
-| ⚠️ | Permissions-Policy |  |
-| ⚠️ | Content-Security-Policy | none (optional, but recommended) |
-| ✅ | No mixed content |  |
-| ✅ | security.txt (RFC 9116) | HTTP 200 |
-
-**15. Crawl & indexing**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | robots.txt lets crawlers reach the site |  |
-| ✅ | Home page is indexable (no noindex) | index, follow |
-
-**16. Sitemap**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | robots.txt declares the sitemap | https://xad.es/sitemap.xml |
-| ✅ | XML sitemap | HTTP 200 https://xad.es/sitemap.xml — 4 child sitemaps |
-| ✅ | Sitemap lists only canonical-host URLs |  |
-
-**17. Social / sharing**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | og:title | XAD — eXplore Ayah Daily — Qur'an, Hadith & Tafsir in English |
-| ✅ | og:description | XAD is a modern Islamic digital platform bringing the Qur'an, tafsir, hadith, audiobooks,  |
-| ✅ | og:image | https://xad.es/icon-512.png |
-| ✅ | og:url | https://xad.es/en |
-| ✅ | og:type | website |
-| ✅ | Twitter / X card | summary_large_image |
-| ✅ | og:image is PNG / JPG / WebP (social apps ignore SVG) | https://xad.es/icon-512.png |
-
-**18. AI / generative search**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | AI / generative-search crawlers allowed |  |
-| ✅ | llms.txt for AI assistants | HTTP 200 |
-
-**19. Analytics & monitoring**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Analytics installed | other analytics |
-| 📝 | Monitor clicks, CTR, position, indexed pages in Search Console |  |
-
-**20. Periodic audit**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Periodic automated SEO audit | this weekly audit |
-
-## jai.lat — 87%
-
-**Not done yet (11):** One canonical host (www ↔ apex redirect); WebP / AVIF images; og:url; HSTS header; X-Content-Type-Options: nosniff; Clickjacking protection (X-Frame-Options / frame-ancestors); Referrer-Policy; Permissions-Policy; Content-Security-Policy; apple-touch-icon (PNG); Breadcrumbs on inner pages
+**Not done yet (1):** Site reachable over HTTPS
 
 
 **1. Foundation**
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | HTTPS with a valid SSL certificate | 200 https://jai.lat/ |
-| ✅ | HTTP redirects to HTTPS | 301 http://jai.lat/ → 200 https://jai.lat/ → https://jai.lat/ |
-| ❌ | One canonical host (www ↔ apex redirect) | www.jai.lat → https://www.jai.lat/ |
-| ✅ | Google Search Console | Domain property verified |
-| 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
-| ✅ | robots.txt present | 5 lines |
-| ✅ | Clean, readable URLs |  |
-| ✅ | Missing pages return a real 404 | HTTP 404 |
+| ❌ | Site reachable over HTTPS | HTTP 429 |
 
-**2. Technical SEO**
+## jai.lat — unreachable
 
-| | Check | Detail |
-|---|---|---|
-| ✅ | No redirect chains (≤1 hop to the final URL) | 1 hop(s) from http://jai.lat/ |
-| ✅ | Canonical URL on the home page | https://jai.lat |
-| ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1 |
-| ✅ | GZIP / Brotli compression | br |
-| ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 557 ms (from a GitHub runner) |
-| ✅ | Browser/edge caching headers | s-maxage=31536000 |
-| ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
-| ✅ | Fonts optimised (preload / font-display: swap) |  |
-| ✅ | Web app manifest | /manifest.webmanifest |
-| ✅ | Canonical on every sampled page | 0 without |
-| ✅ | Sitemap URLs load (no broken pages) | 0/8 failing |
-| 📝 | Core Web Vitals (PageSpeed, mobile) | PageSpeed API rate-limited; Lighthouse ran on the first 6 domains of this run only |
-
-**3. On-page SEO**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Title tag (10–60 chars) | 22: Jai — Money that grows |
-| ✅ | Meta description (50–160 chars) | 155: Independent, plain-English guides to investing, saving and building lasting wealth: the sl… |
-| ✅ | Exactly one H1 | 1 H1 |
-| ✅ | H2–H6 structure | 3 H2 |
-| ✅ | Unique title on every page | 9 pages sampled; 0 duplicate, 0 missing |
-| ✅ | Unique meta description on every page | 0 duplicate, 0 missing |
-| ✅ | One H1 on every sampled page | 0 page(s) with 0 or several H1 |
-| ✅ | Titles ≤ 60 characters on every sampled page | 9 pages |
-| ✅ | Descriptions ≤ 160 characters on every sampled page | 0/9 longer |
-| ⚠️ | Breadcrumbs on inner pages | 2/8 |
-
-**4. Content SEO**
-
-| | Check | Detail |
-|---|---|---|
-| 📝 | Original, useful content that answers search intent |  |
-| 📝 | Old content updated; thin/duplicate content removed |  |
-
-**5. Structured data**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | JSON-LD structured data | Organization, WebSite |
-| ✅ | Organization schema |  |
-| ✅ | WebSite schema |  |
-
-**6. Image SEO**
-
-| | Check | Detail |
-|---|---|---|
-| — | Lazy-loading below-the-fold images | 0/0 lazy |
-| ⚠️ | WebP / AVIF images | no WebP/AVIF found on the home page |
-| ✅ | Images carry width & height (no layout shift) | 1/1 |
-| ✅ | Alt text on images | 0/1 missing alt |
-| ✅ | Descriptive image file names |  |
-| ⚠️ | apple-touch-icon (PNG) |  |
-
-**8. Multilingual SEO**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Language declared (<html lang>) | en |
-| 📝 | hreflang for language versions | none — needed only if the site serves several languages |
-
-**9. Internal linking**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Internal links from the home page | 93 unique |
-| 📝 | Topic clusters: pillar pages + supporting articles |  |
-
-**10. Off-page SEO**
-
-| | Check | Detail |
-|---|---|---|
-| 📝 | Quality, relevant backlinks; no spam/PBN |  |
-| 📝 | Digital PR, brand mentions, official social profiles |  |
-
-**11. Local SEO**
-
-| | Check | Detail |
-|---|---|---|
-| 📝 | Google Business Profile + consistent NAP (if a physical location) |  |
-
-**13. E-E-A-T**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | About page |  |
-| ✅ | Contact page |  |
-| ✅ | Privacy policy |  |
-| ✅ | Terms & conditions |  |
-| 📝 | Author profiles, publish/update dates, sources |  |
-
-**14. Security**
-
-| | Check | Detail |
-|---|---|---|
-| ❌ | HSTS header | missing |
-| ❌ | X-Content-Type-Options: nosniff |  |
-| ❌ | Clickjacking protection (X-Frame-Options / frame-ancestors) |  |
-| ❌ | Referrer-Policy |  |
-| ⚠️ | Permissions-Policy |  |
-| ⚠️ | Content-Security-Policy | none (optional, but recommended) |
-| ✅ | No mixed content |  |
-| ✅ | security.txt (RFC 9116) | HTTP 200 |
-
-**15. Crawl & indexing**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | robots.txt lets crawlers reach the site |  |
-| ✅ | Home page is indexable (no noindex) | index, follow |
-
-**16. Sitemap**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | robots.txt declares the sitemap | https://jai.lat/sitemap.xml |
-| ✅ | XML sitemap | HTTP 200 https://jai.lat/sitemap.xml — 102 URLs |
-| ✅ | Sitemap lists only canonical-host URLs |  |
-
-**17. Social / sharing**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | og:title | Jai — Money that grows |
-| ✅ | og:description | Independent, plain-English guides to investing, saving and building lasting wealth: the sl |
-| ✅ | og:image | https://jai.lat/opengraph-image.png?opengraph-image.1wtm_c6tll1hg.png |
-| ❌ | og:url | missing |
-| ✅ | og:type | website |
-| ✅ | Twitter / X card | summary_large_image |
-| ✅ | og:image is PNG / JPG / WebP (social apps ignore SVG) | https://jai.lat/opengraph-image.png?opengraph-image.1wtm_c6tll1hg.png |
-
-**18. AI / generative search**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | AI / generative-search crawlers allowed |  |
-| ✅ | llms.txt for AI assistants | HTTP 200 |
-
-**19. Analytics & monitoring**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Analytics installed | other analytics |
-| 📝 | Monitor clicks, CTR, position, indexed pages in Search Console |  |
-
-**20. Periodic audit**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Periodic automated SEO audit | this weekly audit |
-
-## lie.skin — 87%
-
-**Not done yet (11):** One canonical host (www ↔ apex redirect); WebP / AVIF images; og:url; HSTS header; X-Content-Type-Options: nosniff; Clickjacking protection (X-Frame-Options / frame-ancestors); Referrer-Policy; Permissions-Policy; Content-Security-Policy; apple-touch-icon (PNG); Breadcrumbs on inner pages
+**Not done yet (1):** Site reachable over HTTPS
 
 
 **1. Foundation**
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | HTTPS with a valid SSL certificate | 200 https://lie.skin/ |
-| ✅ | HTTP redirects to HTTPS | 301 http://lie.skin/ → 200 https://lie.skin/ → https://lie.skin/ |
-| ❌ | One canonical host (www ↔ apex redirect) | www.lie.skin → https://www.lie.skin/ |
-| ✅ | Google Search Console | Domain property verified |
-| 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
-| ✅ | robots.txt present | 5 lines |
-| ✅ | Clean, readable URLs |  |
-| ✅ | Missing pages return a real 404 | HTTP 404 |
+| ❌ | Site reachable over HTTPS | TypeError: UNABLE_TO_GET_ISSUER_CERT_LOCALLY |
 
-**2. Technical SEO**
+## lie.skin — unreachable
+
+**Not done yet (1):** Site reachable over HTTPS
+
+
+**1. Foundation**
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | No redirect chains (≤1 hop to the final URL) | 1 hop(s) from http://lie.skin/ |
-| ✅ | Canonical URL on the home page | https://lie.skin |
-| ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1 |
-| ✅ | GZIP / Brotli compression | br |
-| ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 664 ms (from a GitHub runner) |
-| ✅ | Browser/edge caching headers | s-maxage=31536000 |
-| ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
-| ✅ | Fonts optimised (preload / font-display: swap) |  |
-| ✅ | Web app manifest | /manifest.webmanifest |
-| ✅ | Canonical on every sampled page | 0 without |
-| ✅ | Sitemap URLs load (no broken pages) | 0/8 failing |
-| 📝 | Core Web Vitals (PageSpeed, mobile) | PageSpeed API rate-limited; Lighthouse ran on the first 6 domains of this run only |
+| ❌ | Site reachable over HTTPS | TypeError: UNABLE_TO_GET_ISSUER_CERT_LOCALLY |
 
-**3. On-page SEO**
+## oldco.in — 86%
 
-| | Check | Detail |
-|---|---|---|
-| ✅ | Title tag (10–60 chars) | 30: Lie — Skincare, evidence-first |
-| ✅ | Meta description (50–160 chars) | 155: Independent, dermatology-informed skincare guides: what the evidence says about ingredient… |
-| ✅ | Exactly one H1 | 1 H1 |
-| ✅ | H2–H6 structure | 3 H2 |
-| ✅ | Unique title on every page | 9 pages sampled; 0 duplicate, 0 missing |
-| ✅ | Unique meta description on every page | 0 duplicate, 0 missing |
-| ✅ | One H1 on every sampled page | 0 page(s) with 0 or several H1 |
-| ✅ | Titles ≤ 60 characters on every sampled page | 9 pages |
-| ✅ | Descriptions ≤ 160 characters on every sampled page | 0/9 longer |
-| ⚠️ | Breadcrumbs on inner pages | 3/8 |
-
-**4. Content SEO**
-
-| | Check | Detail |
-|---|---|---|
-| 📝 | Original, useful content that answers search intent |  |
-| 📝 | Old content updated; thin/duplicate content removed |  |
-
-**5. Structured data**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | JSON-LD structured data | Organization, WebSite |
-| ✅ | Organization schema |  |
-| ✅ | WebSite schema |  |
-
-**6. Image SEO**
-
-| | Check | Detail |
-|---|---|---|
-| — | Lazy-loading below-the-fold images | 0/0 lazy |
-| ⚠️ | WebP / AVIF images | no WebP/AVIF found on the home page |
-| ✅ | Images carry width & height (no layout shift) | 1/1 |
-| ✅ | Alt text on images | 0/1 missing alt |
-| ✅ | Descriptive image file names |  |
-| ⚠️ | apple-touch-icon (PNG) |  |
-
-**8. Multilingual SEO**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Language declared (<html lang>) | en |
-| 📝 | hreflang for language versions | none — needed only if the site serves several languages |
-
-**9. Internal linking**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Internal links from the home page | 92 unique |
-| 📝 | Topic clusters: pillar pages + supporting articles |  |
-
-**10. Off-page SEO**
-
-| | Check | Detail |
-|---|---|---|
-| 📝 | Quality, relevant backlinks; no spam/PBN |  |
-| 📝 | Digital PR, brand mentions, official social profiles |  |
-
-**11. Local SEO**
-
-| | Check | Detail |
-|---|---|---|
-| 📝 | Google Business Profile + consistent NAP (if a physical location) |  |
-
-**13. E-E-A-T**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | About page |  |
-| ✅ | Contact page |  |
-| ✅ | Privacy policy |  |
-| ✅ | Terms & conditions |  |
-| 📝 | Author profiles, publish/update dates, sources |  |
-
-**14. Security**
-
-| | Check | Detail |
-|---|---|---|
-| ❌ | HSTS header | missing |
-| ❌ | X-Content-Type-Options: nosniff |  |
-| ❌ | Clickjacking protection (X-Frame-Options / frame-ancestors) |  |
-| ❌ | Referrer-Policy |  |
-| ⚠️ | Permissions-Policy |  |
-| ⚠️ | Content-Security-Policy | none (optional, but recommended) |
-| ✅ | No mixed content |  |
-| ✅ | security.txt (RFC 9116) | HTTP 200 |
-
-**15. Crawl & indexing**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | robots.txt lets crawlers reach the site |  |
-| ✅ | Home page is indexable (no noindex) | index, follow |
-
-**16. Sitemap**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | robots.txt declares the sitemap | https://lie.skin/sitemap.xml |
-| ✅ | XML sitemap | HTTP 200 https://lie.skin/sitemap.xml — 91 URLs |
-| ✅ | Sitemap lists only canonical-host URLs |  |
-
-**17. Social / sharing**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | og:title | Lie — Skincare, evidence-first |
-| ✅ | og:description | Independent, dermatology-informed skincare guides: what the evidence says about ingredient |
-| ✅ | og:image | https://lie.skin/opengraph-image.png?opengraph-image.3mys5z9puz6y8.png |
-| ❌ | og:url | missing |
-| ✅ | og:type | website |
-| ✅ | Twitter / X card | summary_large_image |
-| ✅ | og:image is PNG / JPG / WebP (social apps ignore SVG) | https://lie.skin/opengraph-image.png?opengraph-image.3mys5z9puz6y8.png |
-
-**18. AI / generative search**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | AI / generative-search crawlers allowed |  |
-| ✅ | llms.txt for AI assistants | HTTP 200 |
-
-**19. Analytics & monitoring**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Analytics installed | other analytics |
-| 📝 | Monitor clicks, CTR, position, indexed pages in Search Console |  |
-
-**20. Periodic audit**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Periodic automated SEO audit | this weekly audit |
-
-## oldco.in — 87%
-
-**Not done yet (12):** One canonical host (www ↔ apex redirect); Server response time; WebP / AVIF images; og:url; HSTS header; X-Content-Type-Options: nosniff; Clickjacking protection (X-Frame-Options / frame-ancestors); Referrer-Policy; Permissions-Policy; Content-Security-Policy; apple-touch-icon (PNG); Breadcrumbs on inner pages
+**Not done yet (14):** Server response time; WebP / AVIF images; og:url; HSTS header; X-Content-Type-Options: nosniff; Clickjacking protection (X-Frame-Options / frame-ancestors); Referrer-Policy; Permissions-Policy; Content-Security-Policy; apple-touch-icon (PNG); Breadcrumbs on inner pages; Performance score (mobile); LCP ≤ 2.5 s; INP ≤ 200 ms (TBT as lab proxy)
 
 
 **1. Foundation**
@@ -1464,7 +640,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | HTTPS with a valid SSL certificate | 200 https://oldco.in/ |
 | ✅ | HTTP redirects to HTTPS | 301 http://oldco.in/ → 200 https://oldco.in/ → https://oldco.in/ |
-| ❌ | One canonical host (www ↔ apex redirect) | www.oldco.in → https://www.oldco.in/ |
+| ✅ | One canonical host (www ↔ apex redirect) | www.oldco.in → https://oldco.in/ |
 | ✅ | Google Search Console | Domain property verified |
 | 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
 | ✅ | robots.txt present | 5 lines |
@@ -1480,14 +656,17 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1 |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ⚠️ | Server response time | 882 ms (from a GitHub runner) |
+| ⚠️ | Server response time | 1043 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | s-maxage=31536000 |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
 | ✅ | Web app manifest | /manifest.webmanifest |
 | ✅ | Canonical on every sampled page | 0 without |
 | ✅ | Sitemap URLs load (no broken pages) | 0/8 failing |
-| 📝 | Core Web Vitals (PageSpeed, mobile) | PageSpeed API rate-limited; Lighthouse ran on the first 6 domains of this run only |
+| ⚠️ | Performance score (mobile) | 55/100 — Lighthouse (runner) |
+| ❌ | LCP ≤ 2.5 s | 9.64 s lab |
+| ✅ | CLS ≤ 0.1 | 0.000 lab |
+| ⚠️ | INP ≤ 200 ms (TBT as lab proxy) | TBT 379 ms lab (no field data yet) |
 
 **3. On-page SEO**
 
@@ -1627,9 +806,9 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## profity.in — 87%
+## profity.in — 86%
 
-**Not done yet (11):** One canonical host (www ↔ apex redirect); WebP / AVIF images; og:url; HSTS header; X-Content-Type-Options: nosniff; Clickjacking protection (X-Frame-Options / frame-ancestors); Referrer-Policy; Permissions-Policy; Content-Security-Policy; apple-touch-icon (PNG); Breadcrumbs on inner pages
+**Not done yet (14):** Server response time; WebP / AVIF images; og:url; HSTS header; X-Content-Type-Options: nosniff; Clickjacking protection (X-Frame-Options / frame-ancestors); Referrer-Policy; Permissions-Policy; Content-Security-Policy; apple-touch-icon (PNG); Breadcrumbs on inner pages; Performance score (mobile); LCP ≤ 2.5 s; INP ≤ 200 ms (TBT as lab proxy)
 
 
 **1. Foundation**
@@ -1638,7 +817,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | HTTPS with a valid SSL certificate | 200 https://profity.in/ |
 | ✅ | HTTP redirects to HTTPS | 301 http://profity.in/ → 200 https://profity.in/ → https://profity.in/ |
-| ❌ | One canonical host (www ↔ apex redirect) | www.profity.in → https://www.profity.in/ |
+| ✅ | One canonical host (www ↔ apex redirect) | www.profity.in → https://profity.in/ |
 | ✅ | Google Search Console | Domain property verified |
 | 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
 | ✅ | robots.txt present | 5 lines |
@@ -1654,14 +833,17 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1 |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 662 ms (from a GitHub runner) |
+| ⚠️ | Server response time | 940 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | s-maxage=31536000 |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
 | ✅ | Web app manifest | /manifest.webmanifest |
 | ✅ | Canonical on every sampled page | 0 without |
 | ✅ | Sitemap URLs load (no broken pages) | 0/8 failing |
-| 📝 | Core Web Vitals (PageSpeed, mobile) | PageSpeed API rate-limited; Lighthouse ran on the first 6 domains of this run only |
+| ⚠️ | Performance score (mobile) | 57/100 — Lighthouse (runner) |
+| ❌ | LCP ≤ 2.5 s | 9.30 s lab |
+| ✅ | CLS ≤ 0.1 | 0.000 lab |
+| ⚠️ | INP ≤ 200 ms (TBT as lab proxy) | TBT 346 ms lab (no field data yet) |
 
 **3. On-page SEO**
 
@@ -1801,357 +983,31 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## 1fr.fr — 88%
+## 1fr.fr — unreachable
 
-**Not done yet (12):** Canonical URL on the home page; WebP / AVIF images; Meta description (50–160 chars); Permissions-Policy; Content-Security-Policy; About page; Privacy policy; Terms & conditions; Titles ≤ 60 characters on every sampled page; Descriptions ≤ 160 characters on every sampled page; Canonical on every sampled page; Breadcrumbs on inner pages
-
-
-**1. Foundation**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | HTTPS with a valid SSL certificate | 200 https://1fr.fr/ |
-| ✅ | HTTP redirects to HTTPS | 301 http://1fr.fr/ → 200 https://1fr.fr/ → https://1fr.fr/ |
-| ✅ | One canonical host (www ↔ apex redirect) | www.1fr.fr → https://1fr.fr/ |
-| ✅ | Google Search Console | Domain property verified |
-| 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
-| ✅ | robots.txt present | 27 lines |
-| ✅ | Clean, readable URLs |  |
-| ✅ | Missing pages return a real 404 | HTTP 404 |
-
-**2. Technical SEO**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | No redirect chains (≤1 hop to the final URL) | 1 hop(s) from http://1fr.fr/ |
-| ❌ | Canonical URL on the home page | missing |
-| ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1 |
-| ✅ | GZIP / Brotli compression | br |
-| ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 576 ms (from a GitHub runner) |
-| ✅ | Browser/edge caching headers | no-cache, must-revalidate |
-| ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
-| ✅ | Fonts optimised (preload / font-display: swap) |  |
-| ✅ | Web app manifest | /manifest.webmanifest?locale=fr |
-| ⚠️ | Canonical on every sampled page | 1 without |
-| ✅ | Sitemap URLs load (no broken pages) | 0/8 failing |
-| 📝 | Core Web Vitals (PageSpeed, mobile) | PageSpeed API rate-limited; Lighthouse ran on the first 6 domains of this run only |
-
-**3. On-page SEO**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Title tag (10–60 chars) | 51: One Faith France — Le Portail Islamique en Français |
-| ⚠️ | Meta description (50–160 chars) | 238: One Faith France est une plateforme numérique islamique moderne réunissant le Coran, le ta… |
-| ✅ | Exactly one H1 | 1 H1 |
-| ✅ | H2–H6 structure | 5 H2 |
-| ✅ | Unique title on every page | 9 pages sampled; 0 duplicate, 0 missing |
-| ✅ | Unique meta description on every page | 0 duplicate, 0 missing |
-| ✅ | One H1 on every sampled page | 0 page(s) with 0 or several H1 |
-| ⚠️ | Titles ≤ 60 characters on every sampled page | 2/9, e.g. 72: Textes Islamiques Classiques — Bibliothèque Numérique — One Faith Fran |
-| ⚠️ | Descriptions ≤ 160 characters on every sampled page | 5/9 longer |
-| ⚠️ | Breadcrumbs on inner pages | 0/8 |
-
-**4. Content SEO**
-
-| | Check | Detail |
-|---|---|---|
-| 📝 | Original, useful content that answers search intent |  |
-| 📝 | Old content updated; thin/duplicate content removed |  |
-
-**5. Structured data**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | JSON-LD structured data | WebSite, Organization, SearchAction, EntryPoint |
-| ✅ | Organization schema |  |
-| ✅ | WebSite schema |  |
-
-**6. Image SEO**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Lazy-loading below-the-fold images | 2/3 lazy |
-| ⚠️ | WebP / AVIF images | no WebP/AVIF found on the home page |
-| ✅ | Images carry width & height (no layout shift) | 4/4 |
-| ✅ | Alt text on images | 0/4 missing alt |
-| ✅ | Descriptive image file names |  |
-| ✅ | apple-touch-icon (PNG) |  |
-
-**8. Multilingual SEO**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Language declared (<html lang>) | fr |
-| 📝 | hreflang for language versions | none — needed only if the site serves several languages |
-
-**9. Internal linking**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Internal links from the home page | 38 unique |
-| 📝 | Topic clusters: pillar pages + supporting articles |  |
-
-**10. Off-page SEO**
-
-| | Check | Detail |
-|---|---|---|
-| 📝 | Quality, relevant backlinks; no spam/PBN |  |
-| 📝 | Digital PR, brand mentions, official social profiles |  |
-
-**11. Local SEO**
-
-| | Check | Detail |
-|---|---|---|
-| 📝 | Google Business Profile + consistent NAP (if a physical location) |  |
-
-**13. E-E-A-T**
-
-| | Check | Detail |
-|---|---|---|
-| ❌ | About page |  |
-| ✅ | Contact page |  |
-| ❌ | Privacy policy |  |
-| ❌ | Terms & conditions |  |
-| 📝 | Author profiles, publish/update dates, sources |  |
-
-**14. Security**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | HSTS header | max-age=31536000; includeSubDomains; preload |
-| ✅ | X-Content-Type-Options: nosniff |  |
-| ✅ | Clickjacking protection (X-Frame-Options / frame-ancestors) |  |
-| ✅ | Referrer-Policy | strict-origin-when-cross-origin |
-| ⚠️ | Permissions-Policy |  |
-| ⚠️ | Content-Security-Policy | none (optional, but recommended) |
-| ✅ | No mixed content |  |
-| ✅ | security.txt (RFC 9116) | HTTP 200 |
-
-**15. Crawl & indexing**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | robots.txt lets crawlers reach the site |  |
-| ✅ | Home page is indexable (no noindex) | index, follow |
-
-**16. Sitemap**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | robots.txt declares the sitemap | https://1fr.fr/sitemap.xml |
-| ✅ | XML sitemap | HTTP 200 https://1fr.fr/sitemap.xml — 4 child sitemaps |
-| ✅ | Sitemap lists only canonical-host URLs |  |
-
-**17. Social / sharing**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | og:title | One Faith France — Le Portail Islamique en Français |
-| ✅ | og:description | One Faith France est une plateforme numérique islamique moderne réunissant le Coran, le ta |
-| ✅ | og:image | https://1fr.fr/icon-512.png |
-| ✅ | og:url | https://1fr.fr/fr |
-| ✅ | og:type | website |
-| ✅ | Twitter / X card | summary_large_image |
-| ✅ | og:image is PNG / JPG / WebP (social apps ignore SVG) | https://1fr.fr/icon-512.png |
-
-**18. AI / generative search**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | AI / generative-search crawlers allowed |  |
-| ✅ | llms.txt for AI assistants | HTTP 200 |
-
-**19. Analytics & monitoring**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Analytics installed | other analytics |
-| 📝 | Monitor clicks, CTR, position, indexed pages in Search Console |  |
-
-**20. Periodic audit**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Periodic automated SEO audit | this weekly audit |
-
-## tilawa.de — 88%
-
-**Not done yet (13):** Canonical URL on the home page; Server response time; WebP / AVIF images; Meta description (50–160 chars); Permissions-Policy; Content-Security-Policy; About page; Privacy policy; Terms & conditions; Titles ≤ 60 characters on every sampled page; Descriptions ≤ 160 characters on every sampled page; Canonical on every sampled page; Breadcrumbs on inner pages
+**Not done yet (1):** Site reachable over HTTPS
 
 
 **1. Foundation**
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | HTTPS with a valid SSL certificate | 200 https://tilawa.de/ |
-| ✅ | HTTP redirects to HTTPS | 301 http://tilawa.de/ → 200 https://tilawa.de/ → https://tilawa.de/ |
-| ✅ | One canonical host (www ↔ apex redirect) | www.tilawa.de → https://tilawa.de/ |
-| ✅ | Google Search Console | Domain property verified |
-| 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
-| ✅ | robots.txt present | 27 lines |
-| ✅ | Clean, readable URLs |  |
-| ✅ | Missing pages return a real 404 | HTTP 404 |
+| ❌ | Site reachable over HTTPS | HTTP 429 |
 
-**2. Technical SEO**
+## tilawa.de — unreachable
+
+**Not done yet (1):** Site reachable over HTTPS
+
+
+**1. Foundation**
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | No redirect chains (≤1 hop to the final URL) | 1 hop(s) from http://tilawa.de/ |
-| ❌ | Canonical URL on the home page | missing |
-| ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1 |
-| ✅ | GZIP / Brotli compression | br |
-| ✅ | Served through a CDN | Cloudflare |
-| ⚠️ | Server response time | 1171 ms (from a GitHub runner) |
-| ✅ | Browser/edge caching headers | no-cache, must-revalidate |
-| ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
-| ✅ | Fonts optimised (preload / font-display: swap) |  |
-| ✅ | Web app manifest | /manifest.webmanifest?locale=de |
-| ⚠️ | Canonical on every sampled page | 1 without |
-| ✅ | Sitemap URLs load (no broken pages) | 0/8 failing |
-| 📝 | Core Web Vitals (PageSpeed, mobile) | PageSpeed API rate-limited; Lighthouse ran on the first 6 domains of this run only |
+| ❌ | Site reachable over HTTPS | HTTP 429 |
 
-**3. On-page SEO**
+## byodd.de — 94%
 
-| | Check | Detail |
-|---|---|---|
-| ✅ | Title tag (10–60 chars) | 42: Tilawa — Das islamische Portal auf Deutsch |
-| ⚠️ | Meta description (50–160 chars) | 209: Tilawa ist eine moderne islamische digitale Plattform, die Koran, Tafsir, Hadith, Hörbüche… |
-| ✅ | Exactly one H1 | 1 H1 |
-| ✅ | H2–H6 structure | 5 H2 |
-| ✅ | Unique title on every page | 9 pages sampled; 0 duplicate, 0 missing |
-| ✅ | Unique meta description on every page | 0 duplicate, 0 missing |
-| ✅ | One H1 on every sampled page | 0 page(s) with 0 or several H1 |
-| ⚠️ | Titles ≤ 60 characters on every sampled page | 1/9, e.g. 69: Tägliche Praktiken — Bittgebete, Dhikr, Prophetische Medizin — Tilawa |
-| ⚠️ | Descriptions ≤ 160 characters on every sampled page | 5/9 longer |
-| ⚠️ | Breadcrumbs on inner pages | 0/8 |
-
-**4. Content SEO**
-
-| | Check | Detail |
-|---|---|---|
-| 📝 | Original, useful content that answers search intent |  |
-| 📝 | Old content updated; thin/duplicate content removed |  |
-
-**5. Structured data**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | JSON-LD structured data | WebSite, Organization, SearchAction, EntryPoint |
-| ✅ | Organization schema |  |
-| ✅ | WebSite schema |  |
-
-**6. Image SEO**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Lazy-loading below-the-fold images | 2/3 lazy |
-| ⚠️ | WebP / AVIF images | no WebP/AVIF found on the home page |
-| ✅ | Images carry width & height (no layout shift) | 4/4 |
-| ✅ | Alt text on images | 0/4 missing alt |
-| ✅ | Descriptive image file names |  |
-| ✅ | apple-touch-icon (PNG) |  |
-
-**8. Multilingual SEO**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Language declared (<html lang>) | de |
-| 📝 | hreflang for language versions | none — needed only if the site serves several languages |
-
-**9. Internal linking**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Internal links from the home page | 38 unique |
-| 📝 | Topic clusters: pillar pages + supporting articles |  |
-
-**10. Off-page SEO**
-
-| | Check | Detail |
-|---|---|---|
-| 📝 | Quality, relevant backlinks; no spam/PBN |  |
-| 📝 | Digital PR, brand mentions, official social profiles |  |
-
-**11. Local SEO**
-
-| | Check | Detail |
-|---|---|---|
-| 📝 | Google Business Profile + consistent NAP (if a physical location) |  |
-
-**13. E-E-A-T**
-
-| | Check | Detail |
-|---|---|---|
-| ❌ | About page |  |
-| ✅ | Contact page |  |
-| ❌ | Privacy policy |  |
-| ❌ | Terms & conditions |  |
-| 📝 | Author profiles, publish/update dates, sources |  |
-
-**14. Security**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | HSTS header | max-age=31536000; includeSubDomains; preload |
-| ✅ | X-Content-Type-Options: nosniff |  |
-| ✅ | Clickjacking protection (X-Frame-Options / frame-ancestors) |  |
-| ✅ | Referrer-Policy | strict-origin-when-cross-origin |
-| ⚠️ | Permissions-Policy |  |
-| ⚠️ | Content-Security-Policy | none (optional, but recommended) |
-| ✅ | No mixed content |  |
-| ✅ | security.txt (RFC 9116) | HTTP 200 |
-
-**15. Crawl & indexing**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | robots.txt lets crawlers reach the site |  |
-| ✅ | Home page is indexable (no noindex) | index, follow |
-
-**16. Sitemap**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | robots.txt declares the sitemap | https://tilawa.de/sitemap.xml |
-| ✅ | XML sitemap | HTTP 200 https://tilawa.de/sitemap.xml — 4 child sitemaps |
-| ✅ | Sitemap lists only canonical-host URLs |  |
-
-**17. Social / sharing**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | og:title | Tilawa — Das islamische Portal auf Deutsch |
-| ✅ | og:description | Tilawa ist eine moderne islamische digitale Plattform, die Koran, Tafsir, Hadith, Hörbüche |
-| ✅ | og:image | https://tilawa.de/icon-512.png |
-| ✅ | og:url | https://tilawa.de/de |
-| ✅ | og:type | website |
-| ✅ | Twitter / X card | summary_large_image |
-| ✅ | og:image is PNG / JPG / WebP (social apps ignore SVG) | https://tilawa.de/icon-512.png |
-
-**18. AI / generative search**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | AI / generative-search crawlers allowed |  |
-| ✅ | llms.txt for AI assistants | HTTP 200 |
-
-**19. Analytics & monitoring**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Analytics installed | other analytics |
-| 📝 | Monitor clicks, CTR, position, indexed pages in Search Console |  |
-
-**20. Periodic audit**
-
-| | Check | Detail |
-|---|---|---|
-| ✅ | Periodic automated SEO audit | this weekly audit |
-
-## byodd.de — 93%
-
-**Not done yet (6):** One canonical host (www ↔ apex redirect); WebP / AVIF images; Content-Security-Policy; About page; Privacy policy; Terms & conditions
+**Not done yet (6):** WebP / AVIF images; Content-Security-Policy; About page; Privacy policy; Terms & conditions; LCP ≤ 2.5 s
 
 
 **1. Foundation**
@@ -2160,7 +1016,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | HTTPS with a valid SSL certificate | 200 https://byodd.de/ |
 | ✅ | HTTP redirects to HTTPS | 301 http://byodd.de/ → 200 https://byodd.de/ → https://byodd.de/ |
-| ❌ | One canonical host (www ↔ apex redirect) | www.byodd.de → https://www.byodd.de/ |
+| ✅ | One canonical host (www ↔ apex redirect) | www.byodd.de → https://byodd.de/ |
 | ✅ | Google Search Console | google-site-verification TXT in DNS |
 | 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
 | ✅ | robots.txt present | 10 lines |
@@ -2176,14 +1032,17 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 123 ms (from a GitHub runner) |
+| ✅ | Server response time | 223 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
 | ✅ | Web app manifest | /site.webmanifest |
 | ✅ | Canonical on every sampled page | 0 without |
 | ✅ | Sitemap URLs load (no broken pages) | 0/8 failing |
-| 📝 | Core Web Vitals (PageSpeed, mobile) | PageSpeed API rate-limited; Lighthouse ran on the first 6 domains of this run only |
+| ✅ | Performance score (mobile) | 90/100 — Lighthouse (runner) |
+| ⚠️ | LCP ≤ 2.5 s | 2.85 s lab |
+| ✅ | CLS ≤ 0.1 | 0.046 lab |
+| ✅ | INP ≤ 200 ms (TBT as lab proxy) | TBT 0 ms lab (no field data yet) |
 
 **3. On-page SEO**
 
@@ -2323,9 +1182,9 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## byoxy.de — 93%
+## byoxy.de — 94%
 
-**Not done yet (6):** One canonical host (www ↔ apex redirect); WebP / AVIF images; Content-Security-Policy; About page; Privacy policy; Terms & conditions
+**Not done yet (5):** WebP / AVIF images; Content-Security-Policy; About page; Privacy policy; Terms & conditions
 
 
 **1. Foundation**
@@ -2334,7 +1193,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | HTTPS with a valid SSL certificate | 200 https://byoxy.de/ |
 | ✅ | HTTP redirects to HTTPS | 301 http://byoxy.de/ → 200 https://byoxy.de/ → https://byoxy.de/ |
-| ❌ | One canonical host (www ↔ apex redirect) | www.byoxy.de → https://www.byoxy.de/ |
+| ✅ | One canonical host (www ↔ apex redirect) | www.byoxy.de → https://byoxy.de/ |
 | ✅ | Google Search Console | google-site-verification TXT in DNS |
 | 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
 | ✅ | robots.txt present | 10 lines |
@@ -2350,7 +1209,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 159 ms (from a GitHub runner) |
+| ✅ | Server response time | 127 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -2497,9 +1356,9 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## byoy.de — 93%
+## byoy.de — 94%
 
-**Not done yet (6):** One canonical host (www ↔ apex redirect); WebP / AVIF images; Content-Security-Policy; About page; Privacy policy; Terms & conditions
+**Not done yet (5):** WebP / AVIF images; Content-Security-Policy; About page; Privacy policy; Terms & conditions
 
 
 **1. Foundation**
@@ -2508,7 +1367,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | HTTPS with a valid SSL certificate | 200 https://byoy.de/ |
 | ✅ | HTTP redirects to HTTPS | 301 http://byoy.de/ → 200 https://byoy.de/ → https://byoy.de/ |
-| ❌ | One canonical host (www ↔ apex redirect) | www.byoy.de → https://www.byoy.de/ |
+| ✅ | One canonical host (www ↔ apex redirect) | www.byoy.de → https://byoy.de/ |
 | ✅ | Google Search Console | google-site-verification TXT in DNS |
 | 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
 | ✅ | robots.txt present | 10 lines |
@@ -2524,7 +1383,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 100 ms (from a GitHub runner) |
+| ✅ | Server response time | 145 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -2671,9 +1530,9 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## nexvilo.de — 93%
+## nexvilo.de — 94%
 
-**Not done yet (6):** One canonical host (www ↔ apex redirect); WebP / AVIF images; Content-Security-Policy; About page; Privacy policy; Terms & conditions
+**Not done yet (5):** WebP / AVIF images; Content-Security-Policy; About page; Privacy policy; Terms & conditions
 
 
 **1. Foundation**
@@ -2682,7 +1541,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | HTTPS with a valid SSL certificate | 200 https://nexvilo.de/ |
 | ✅ | HTTP redirects to HTTPS | 301 http://nexvilo.de/ → 200 https://nexvilo.de/ → https://nexvilo.de/ |
-| ❌ | One canonical host (www ↔ apex redirect) | www.nexvilo.de → https://www.nexvilo.de/ |
+| ✅ | One canonical host (www ↔ apex redirect) | www.nexvilo.de → https://nexvilo.de/ |
 | ✅ | Google Search Console | Domain property verified |
 | 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
 | ✅ | robots.txt present | 10 lines |
@@ -2698,7 +1557,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 146 ms (from a GitHub runner) |
+| ✅ | Server response time | 236 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -2845,9 +1704,9 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## qarf.de — 93%
+## qarf.de — 94%
 
-**Not done yet (6):** One canonical host (www ↔ apex redirect); WebP / AVIF images; Content-Security-Policy; About page; Privacy policy; Terms & conditions
+**Not done yet (5):** WebP / AVIF images; Content-Security-Policy; About page; Privacy policy; Terms & conditions
 
 
 **1. Foundation**
@@ -2856,7 +1715,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | HTTPS with a valid SSL certificate | 200 https://qarf.de/ |
 | ✅ | HTTP redirects to HTTPS | 301 http://qarf.de/ → 200 https://qarf.de/ → https://qarf.de/ |
-| ❌ | One canonical host (www ↔ apex redirect) | www.qarf.de → https://www.qarf.de/ |
+| ✅ | One canonical host (www ↔ apex redirect) | www.qarf.de → https://qarf.de/ |
 | ✅ | Google Search Console | google-site-verification TXT in DNS |
 | 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
 | ✅ | robots.txt present | 10 lines |
@@ -2872,7 +1731,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 147 ms (from a GitHub runner) |
+| ✅ | Server response time | 183 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -3019,9 +1878,9 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## qulen.de — 93%
+## qulen.de — 94%
 
-**Not done yet (6):** One canonical host (www ↔ apex redirect); WebP / AVIF images; Content-Security-Policy; About page; Privacy policy; Terms & conditions
+**Not done yet (5):** WebP / AVIF images; Content-Security-Policy; About page; Privacy policy; Terms & conditions
 
 
 **1. Foundation**
@@ -3030,7 +1889,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | HTTPS with a valid SSL certificate | 200 https://qulen.de/ |
 | ✅ | HTTP redirects to HTTPS | 301 http://qulen.de/ → 200 https://qulen.de/ → https://qulen.de/ |
-| ❌ | One canonical host (www ↔ apex redirect) | www.qulen.de → https://www.qulen.de/ |
+| ✅ | One canonical host (www ↔ apex redirect) | www.qulen.de → https://qulen.de/ |
 | ✅ | Google Search Console | google-site-verification TXT in DNS |
 | 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
 | ✅ | robots.txt present | 10 lines |
@@ -3046,7 +1905,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 160 ms (from a GitHub runner) |
+| ✅ | Server response time | 203 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -3193,9 +2052,9 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## qurm.de — 93%
+## qurm.de — 94%
 
-**Not done yet (6):** One canonical host (www ↔ apex redirect); WebP / AVIF images; Content-Security-Policy; About page; Privacy policy; Terms & conditions
+**Not done yet (5):** WebP / AVIF images; Content-Security-Policy; About page; Privacy policy; Terms & conditions
 
 
 **1. Foundation**
@@ -3204,7 +2063,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | HTTPS with a valid SSL certificate | 200 https://qurm.de/ |
 | ✅ | HTTP redirects to HTTPS | 301 http://qurm.de/ → 200 https://qurm.de/ → https://qurm.de/ |
-| ❌ | One canonical host (www ↔ apex redirect) | www.qurm.de → https://www.qurm.de/ |
+| ✅ | One canonical host (www ↔ apex redirect) | www.qurm.de → https://qurm.de/ |
 | ✅ | Google Search Console | google-site-verification TXT in DNS |
 | 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
 | ✅ | robots.txt present | 10 lines |
@@ -3220,7 +2079,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 178 ms (from a GitHub runner) |
+| ✅ | Server response time | 182 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -3367,9 +2226,9 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## rubiy.de — 93%
+## rubiy.de — 94%
 
-**Not done yet (6):** One canonical host (www ↔ apex redirect); WebP / AVIF images; Content-Security-Policy; About page; Privacy policy; Terms & conditions
+**Not done yet (5):** WebP / AVIF images; Content-Security-Policy; About page; Privacy policy; Terms & conditions
 
 
 **1. Foundation**
@@ -3378,7 +2237,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | HTTPS with a valid SSL certificate | 200 https://rubiy.de/ |
 | ✅ | HTTP redirects to HTTPS | 301 http://rubiy.de/ → 200 https://rubiy.de/ → https://rubiy.de/ |
-| ❌ | One canonical host (www ↔ apex redirect) | www.rubiy.de → https://www.rubiy.de/ |
+| ✅ | One canonical host (www ↔ apex redirect) | www.rubiy.de → https://rubiy.de/ |
 | ✅ | Google Search Console | google-site-verification TXT in DNS |
 | 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
 | ✅ | robots.txt present | 10 lines |
@@ -3394,7 +2253,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 159 ms (from a GitHub runner) |
+| ✅ | Server response time | 168 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -3455,7 +2314,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | Internal links from the home page | 60 unique |
+| ✅ | Internal links from the home page | 66 unique |
 | 📝 | Topic clusters: pillar pages + supporting articles |  |
 
 **10. Off-page SEO**
@@ -3506,7 +2365,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | robots.txt declares the sitemap | https://rubiy.de/sitemap.xml |
-| ✅ | XML sitemap | HTTP 200 https://rubiy.de/sitemap.xml — 116 URLs |
+| ✅ | XML sitemap | HTTP 200 https://rubiy.de/sitemap.xml — 128 URLs |
 | ✅ | Sitemap lists only canonical-host URLs |  |
 
 **17. Social / sharing**
@@ -3541,9 +2400,9 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## velnixo.de — 93%
+## velnixo.de — 94%
 
-**Not done yet (6):** One canonical host (www ↔ apex redirect); WebP / AVIF images; Content-Security-Policy; About page; Privacy policy; Terms & conditions
+**Not done yet (5):** WebP / AVIF images; Content-Security-Policy; About page; Privacy policy; Terms & conditions
 
 
 **1. Foundation**
@@ -3552,7 +2411,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | HTTPS with a valid SSL certificate | 200 https://velnixo.de/ |
 | ✅ | HTTP redirects to HTTPS | 301 http://velnixo.de/ → 200 https://velnixo.de/ → https://velnixo.de/ |
-| ❌ | One canonical host (www ↔ apex redirect) | www.velnixo.de → https://www.velnixo.de/ |
+| ✅ | One canonical host (www ↔ apex redirect) | www.velnixo.de → https://velnixo.de/ |
 | ✅ | Google Search Console | Domain property verified |
 | 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
 | ✅ | robots.txt present | 10 lines |
@@ -3568,7 +2427,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 176 ms (from a GitHub runner) |
+| ✅ | Server response time | 218 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -3715,9 +2574,9 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## zavik.de — 93%
+## zavik.de — 94%
 
-**Not done yet (6):** One canonical host (www ↔ apex redirect); WebP / AVIF images; Content-Security-Policy; About page; Privacy policy; Terms & conditions
+**Not done yet (5):** WebP / AVIF images; Content-Security-Policy; About page; Privacy policy; Terms & conditions
 
 
 **1. Foundation**
@@ -3726,7 +2585,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | HTTPS with a valid SSL certificate | 200 https://zavik.de/ |
 | ✅ | HTTP redirects to HTTPS | 301 http://zavik.de/ → 200 https://zavik.de/ → https://zavik.de/ |
-| ❌ | One canonical host (www ↔ apex redirect) | www.zavik.de → https://www.zavik.de/ |
+| ✅ | One canonical host (www ↔ apex redirect) | www.zavik.de → https://zavik.de/ |
 | ✅ | Google Search Console | google-site-verification TXT in DNS |
 | 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
 | ✅ | robots.txt present | 10 lines |
@@ -3742,7 +2601,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 196 ms (from a GitHub runner) |
+| ✅ | Server response time | 173 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -3889,9 +2748,9 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## zevok.de — 93%
+## zevok.de — 94%
 
-**Not done yet (6):** One canonical host (www ↔ apex redirect); WebP / AVIF images; Content-Security-Policy; About page; Privacy policy; Terms & conditions
+**Not done yet (5):** WebP / AVIF images; Content-Security-Policy; About page; Privacy policy; Terms & conditions
 
 
 **1. Foundation**
@@ -3900,7 +2759,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | HTTPS with a valid SSL certificate | 200 https://zevok.de/ |
 | ✅ | HTTP redirects to HTTPS | 301 http://zevok.de/ → 200 https://zevok.de/ → https://zevok.de/ |
-| ❌ | One canonical host (www ↔ apex redirect) | www.zevok.de → https://www.zevok.de/ |
+| ✅ | One canonical host (www ↔ apex redirect) | www.zevok.de → https://zevok.de/ |
 | ✅ | Google Search Console | google-site-verification TXT in DNS |
 | 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
 | ✅ | robots.txt present | 10 lines |
@@ -3916,7 +2775,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 230 ms (from a GitHub runner) |
+| ✅ | Server response time | 182 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -4063,9 +2922,9 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## zoevian.de — 93%
+## zoevian.de — 94%
 
-**Not done yet (6):** One canonical host (www ↔ apex redirect); WebP / AVIF images; Content-Security-Policy; About page; Privacy policy; Terms & conditions
+**Not done yet (5):** WebP / AVIF images; Content-Security-Policy; About page; Privacy policy; Terms & conditions
 
 
 **1. Foundation**
@@ -4074,7 +2933,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | HTTPS with a valid SSL certificate | 200 https://zoevian.de/ |
 | ✅ | HTTP redirects to HTTPS | 301 http://zoevian.de/ → 200 https://zoevian.de/ → https://zoevian.de/ |
-| ❌ | One canonical host (www ↔ apex redirect) | www.zoevian.de → https://www.zoevian.de/ |
+| ✅ | One canonical host (www ↔ apex redirect) | www.zoevian.de → https://zoevian.de/ |
 | ✅ | Google Search Console | Domain property verified |
 | 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
 | ✅ | robots.txt present | 10 lines |
@@ -4090,7 +2949,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 299 ms (from a GitHub runner) |
+| ✅ | Server response time | 180 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -4237,9 +3096,9 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## zolun.de — 93%
+## zolun.de — 94%
 
-**Not done yet (6):** One canonical host (www ↔ apex redirect); WebP / AVIF images; Content-Security-Policy; About page; Privacy policy; Terms & conditions
+**Not done yet (5):** WebP / AVIF images; Content-Security-Policy; About page; Privacy policy; Terms & conditions
 
 
 **1. Foundation**
@@ -4248,7 +3107,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | HTTPS with a valid SSL certificate | 200 https://zolun.de/ |
 | ✅ | HTTP redirects to HTTPS | 301 http://zolun.de/ → 200 https://zolun.de/ → https://zolun.de/ |
-| ❌ | One canonical host (www ↔ apex redirect) | www.zolun.de → https://www.zolun.de/ |
+| ✅ | One canonical host (www ↔ apex redirect) | www.zolun.de → https://zolun.de/ |
 | ✅ | Google Search Console | google-site-verification TXT in DNS |
 | 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
 | ✅ | robots.txt present | 10 lines |
@@ -4264,7 +3123,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 103 ms (from a GitHub runner) |
+| ✅ | Server response time | 106 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -4411,9 +3270,9 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## zufiq.de — 93%
+## zufiq.de — 94%
 
-**Not done yet (6):** One canonical host (www ↔ apex redirect); WebP / AVIF images; Content-Security-Policy; About page; Privacy policy; Terms & conditions
+**Not done yet (5):** WebP / AVIF images; Content-Security-Policy; About page; Privacy policy; Terms & conditions
 
 
 **1. Foundation**
@@ -4422,7 +3281,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | HTTPS with a valid SSL certificate | 200 https://zufiq.de/ |
 | ✅ | HTTP redirects to HTTPS | 301 http://zufiq.de/ → 200 https://zufiq.de/ → https://zufiq.de/ |
-| ❌ | One canonical host (www ↔ apex redirect) | www.zufiq.de → https://www.zufiq.de/ |
+| ✅ | One canonical host (www ↔ apex redirect) | www.zufiq.de → https://zufiq.de/ |
 | ✅ | Google Search Console | google-site-verification TXT in DNS |
 | 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
 | ✅ | robots.txt present | 10 lines |
@@ -4438,7 +3297,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 245 ms (from a GitHub runner) |
+| ✅ | Server response time | 108 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -4585,9 +3444,9 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## zuvik.de — 93%
+## zuvik.de — 94%
 
-**Not done yet (6):** One canonical host (www ↔ apex redirect); WebP / AVIF images; Content-Security-Policy; About page; Privacy policy; Terms & conditions
+**Not done yet (5):** WebP / AVIF images; Content-Security-Policy; About page; Privacy policy; Terms & conditions
 
 
 **1. Foundation**
@@ -4596,7 +3455,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | HTTPS with a valid SSL certificate | 200 https://zuvik.de/ |
 | ✅ | HTTP redirects to HTTPS | 301 http://zuvik.de/ → 200 https://zuvik.de/ → https://zuvik.de/ |
-| ❌ | One canonical host (www ↔ apex redirect) | www.zuvik.de → https://www.zuvik.de/ |
+| ✅ | One canonical host (www ↔ apex redirect) | www.zuvik.de → https://zuvik.de/ |
 | ✅ | Google Search Console | google-site-verification TXT in DNS |
 | 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
 | ✅ | robots.txt present | 10 lines |
@@ -4612,7 +3471,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 279 ms (from a GitHub runner) |
+| ✅ | Server response time | 199 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -4759,9 +3618,9 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## crone.skin — 97%
+## crone.skin — 99%
 
-**Not done yet (3):** One canonical host (www ↔ apex redirect); WebP / AVIF images; Content-Security-Policy
+**Not done yet (2):** WebP / AVIF images; Content-Security-Policy
 
 
 **1. Foundation**
@@ -4770,7 +3629,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | HTTPS with a valid SSL certificate | 200 https://crone.skin/ |
 | ✅ | HTTP redirects to HTTPS | 301 http://crone.skin/ → 200 https://crone.skin/ → https://crone.skin/ |
-| ❌ | One canonical host (www ↔ apex redirect) | www.crone.skin → https://www.crone.skin/ |
+| ✅ | One canonical host (www ↔ apex redirect) | www.crone.skin → https://crone.skin/ |
 | ✅ | Google Search Console | google-site-verification TXT in DNS |
 | 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
 | ✅ | robots.txt present | 10 lines |
@@ -4786,7 +3645,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 95 ms (from a GitHub runner) |
+| ✅ | Server response time | 93 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -4933,9 +3792,9 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## dai.lat — 97%
+## dai.lat — 99%
 
-**Not done yet (3):** One canonical host (www ↔ apex redirect); WebP / AVIF images; Content-Security-Policy
+**Not done yet (2):** WebP / AVIF images; Content-Security-Policy
 
 
 **1. Foundation**
@@ -4944,7 +3803,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | HTTPS with a valid SSL certificate | 200 https://dai.lat/ |
 | ✅ | HTTP redirects to HTTPS | 301 http://dai.lat/ → 200 https://dai.lat/ → https://dai.lat/ |
-| ❌ | One canonical host (www ↔ apex redirect) | www.dai.lat → https://www.dai.lat/ |
+| ✅ | One canonical host (www ↔ apex redirect) | www.dai.lat → https://dai.lat/ |
 | ✅ | Google Search Console | google-site-verification TXT in DNS |
 | 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
 | ✅ | robots.txt present | 10 lines |
@@ -4960,7 +3819,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 213 ms (from a GitHub runner) |
+| ✅ | Server response time | 223 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -5107,9 +3966,9 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## pab.lat — 97%
+## pab.lat — 99%
 
-**Not done yet (3):** One canonical host (www ↔ apex redirect); WebP / AVIF images; Content-Security-Policy
+**Not done yet (2):** WebP / AVIF images; Content-Security-Policy
 
 
 **1. Foundation**
@@ -5118,7 +3977,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | HTTPS with a valid SSL certificate | 200 https://pab.lat/ |
 | ✅ | HTTP redirects to HTTPS | 301 http://pab.lat/ → 200 https://pab.lat/ → https://pab.lat/ |
-| ❌ | One canonical host (www ↔ apex redirect) | www.pab.lat → https://www.pab.lat/ |
+| ✅ | One canonical host (www ↔ apex redirect) | www.pab.lat → https://pab.lat/ |
 | ✅ | Google Search Console | google-site-verification TXT in DNS |
 | 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
 | ✅ | robots.txt present | 10 lines |
@@ -5134,7 +3993,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 103 ms (from a GitHub runner) |
+| ✅ | Server response time | 194 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -5281,9 +4140,9 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## rough.lat — 97%
+## rough.lat — 99%
 
-**Not done yet (3):** One canonical host (www ↔ apex redirect); WebP / AVIF images; Content-Security-Policy
+**Not done yet (2):** WebP / AVIF images; Content-Security-Policy
 
 
 **1. Foundation**
@@ -5292,7 +4151,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | HTTPS with a valid SSL certificate | 200 https://rough.lat/ |
 | ✅ | HTTP redirects to HTTPS | 301 http://rough.lat/ → 200 https://rough.lat/ → https://rough.lat/ |
-| ❌ | One canonical host (www ↔ apex redirect) | www.rough.lat → https://www.rough.lat/ |
+| ✅ | One canonical host (www ↔ apex redirect) | www.rough.lat → https://rough.lat/ |
 | ✅ | Google Search Console | google-site-verification TXT in DNS |
 | 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
 | ✅ | robots.txt present | 10 lines |
@@ -5308,7 +4167,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 182 ms (from a GitHub runner) |
+| ✅ | Server response time | 209 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -5369,7 +4228,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 
 | | Check | Detail |
 |---|---|---|
-| ✅ | Internal links from the home page | 83 unique |
+| ✅ | Internal links from the home page | 89 unique |
 | 📝 | Topic clusters: pillar pages + supporting articles |  |
 
 **10. Off-page SEO**
@@ -5420,7 +4279,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | | Check | Detail |
 |---|---|---|
 | ✅ | robots.txt declares the sitemap | https://rough.lat/sitemap.xml |
-| ✅ | XML sitemap | HTTP 200 https://rough.lat/sitemap.xml — 162 URLs |
+| ✅ | XML sitemap | HTTP 200 https://rough.lat/sitemap.xml — 174 URLs |
 | ✅ | Sitemap lists only canonical-host URLs |  |
 
 **17. Social / sharing**
@@ -5455,9 +4314,9 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## saved.lat — 97%
+## saved.lat — 99%
 
-**Not done yet (3):** One canonical host (www ↔ apex redirect); WebP / AVIF images; Content-Security-Policy
+**Not done yet (2):** WebP / AVIF images; Content-Security-Policy
 
 
 **1. Foundation**
@@ -5466,7 +4325,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | HTTPS with a valid SSL certificate | 200 https://saved.lat/ |
 | ✅ | HTTP redirects to HTTPS | 301 http://saved.lat/ → 200 https://saved.lat/ → https://saved.lat/ |
-| ❌ | One canonical host (www ↔ apex redirect) | www.saved.lat → https://www.saved.lat/ |
+| ✅ | One canonical host (www ↔ apex redirect) | www.saved.lat → https://saved.lat/ |
 | ✅ | Google Search Console | google-site-verification TXT in DNS |
 | 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
 | ✅ | robots.txt present | 10 lines |
@@ -5482,7 +4341,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 143 ms (from a GitHub runner) |
+| ✅ | Server response time | 152 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -5629,9 +4488,9 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## dawo.es — 97%
+## dawo.es — 99%
 
-**Not done yet (3):** One canonical host (www ↔ apex redirect); WebP / AVIF images; Content-Security-Policy
+**Not done yet (2):** WebP / AVIF images; Content-Security-Policy
 
 
 **1. Foundation**
@@ -5640,7 +4499,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | HTTPS with a valid SSL certificate | 200 https://dawo.es/ |
 | ✅ | HTTP redirects to HTTPS | 301 http://dawo.es/ → 200 https://dawo.es/ → https://dawo.es/ |
-| ❌ | One canonical host (www ↔ apex redirect) | www.dawo.es → https://www.dawo.es/ |
+| ✅ | One canonical host (www ↔ apex redirect) | www.dawo.es → https://dawo.es/ |
 | ✅ | Google Search Console | google-site-verification TXT in DNS |
 | 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
 | ✅ | robots.txt present | 10 lines |
@@ -5656,7 +4515,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 103 ms (from a GitHub runner) |
+| ✅ | Server response time | 121 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -5803,9 +4662,9 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## qkb.es — 97%
+## qkb.es — 99%
 
-**Not done yet (3):** One canonical host (www ↔ apex redirect); WebP / AVIF images; Content-Security-Policy
+**Not done yet (2):** WebP / AVIF images; Content-Security-Policy
 
 
 **1. Foundation**
@@ -5814,7 +4673,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | HTTPS with a valid SSL certificate | 200 https://qkb.es/ |
 | ✅ | HTTP redirects to HTTPS | 301 http://qkb.es/ → 200 https://qkb.es/ → https://qkb.es/ |
-| ❌ | One canonical host (www ↔ apex redirect) | www.qkb.es → https://www.qkb.es/ |
+| ✅ | One canonical host (www ↔ apex redirect) | www.qkb.es → https://qkb.es/ |
 | ✅ | Google Search Console | google-site-verification TXT in DNS |
 | 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
 | ✅ | robots.txt present | 10 lines |
@@ -5830,7 +4689,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 134 ms (from a GitHub runner) |
+| ✅ | Server response time | 162 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -5977,9 +4836,9 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## rough.es — 97%
+## rough.es — 99%
 
-**Not done yet (3):** One canonical host (www ↔ apex redirect); WebP / AVIF images; Content-Security-Policy
+**Not done yet (2):** WebP / AVIF images; Content-Security-Policy
 
 
 **1. Foundation**
@@ -5988,7 +4847,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | HTTPS with a valid SSL certificate | 200 https://rough.es/ |
 | ✅ | HTTP redirects to HTTPS | 301 http://rough.es/ → 200 https://rough.es/ → https://rough.es/ |
-| ❌ | One canonical host (www ↔ apex redirect) | www.rough.es → https://www.rough.es/ |
+| ✅ | One canonical host (www ↔ apex redirect) | www.rough.es → https://rough.es/ |
 | ✅ | Google Search Console | google-site-verification TXT in DNS |
 | 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
 | ✅ | robots.txt present | 10 lines |
@@ -6004,7 +4863,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 90 ms (from a GitHub runner) |
+| ✅ | Server response time | 107 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -6151,9 +5010,9 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## xko.es — 97%
+## xko.es — 99%
 
-**Not done yet (3):** One canonical host (www ↔ apex redirect); WebP / AVIF images; Content-Security-Policy
+**Not done yet (2):** WebP / AVIF images; Content-Security-Policy
 
 
 **1. Foundation**
@@ -6162,7 +5021,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | HTTPS with a valid SSL certificate | 200 https://xko.es/ |
 | ✅ | HTTP redirects to HTTPS | 301 http://xko.es/ → 200 https://xko.es/ → https://xko.es/ |
-| ❌ | One canonical host (www ↔ apex redirect) | www.xko.es → https://www.xko.es/ |
+| ✅ | One canonical host (www ↔ apex redirect) | www.xko.es → https://xko.es/ |
 | ✅ | Google Search Console | google-site-verification TXT in DNS |
 | 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
 | ✅ | robots.txt present | 10 lines |
@@ -6178,7 +5037,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 151 ms (from a GitHub runner) |
+| ✅ | Server response time | 136 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -6325,9 +5184,9 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## odaily.xyz — 97%
+## odaily.xyz — 99%
 
-**Not done yet (3):** One canonical host (www ↔ apex redirect); WebP / AVIF images; Content-Security-Policy
+**Not done yet (2):** WebP / AVIF images; Content-Security-Policy
 
 
 **1. Foundation**
@@ -6336,7 +5195,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | HTTPS with a valid SSL certificate | 200 https://odaily.xyz/ |
 | ✅ | HTTP redirects to HTTPS | 301 http://odaily.xyz/ → 200 https://odaily.xyz/ → https://odaily.xyz/ |
-| ❌ | One canonical host (www ↔ apex redirect) | www.odaily.xyz → https://www.odaily.xyz/ |
+| ✅ | One canonical host (www ↔ apex redirect) | www.odaily.xyz → https://odaily.xyz/ |
 | ✅ | Google Search Console | Domain property verified |
 | 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
 | ✅ | robots.txt present | 10 lines |
@@ -6352,7 +5211,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 145 ms (from a GitHub runner) |
+| ✅ | Server response time | 238 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
@@ -6499,9 +5358,9 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | Periodic automated SEO audit | this weekly audit |
 
-## xdaily.xyz — 97%
+## xdaily.xyz — 99%
 
-**Not done yet (3):** One canonical host (www ↔ apex redirect); WebP / AVIF images; Content-Security-Policy
+**Not done yet (2):** WebP / AVIF images; Content-Security-Policy
 
 
 **1. Foundation**
@@ -6510,7 +5369,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 |---|---|---|
 | ✅ | HTTPS with a valid SSL certificate | 200 https://xdaily.xyz/ |
 | ✅ | HTTP redirects to HTTPS | 301 http://xdaily.xyz/ → 200 https://xdaily.xyz/ → https://xdaily.xyz/ |
-| ❌ | One canonical host (www ↔ apex redirect) | www.xdaily.xyz → https://www.xdaily.xyz/ |
+| ✅ | One canonical host (www ↔ apex redirect) | www.xdaily.xyz → https://xdaily.xyz/ |
 | ✅ | Google Search Console | Domain property verified |
 | 📝 | Bing Webmaster Tools verification | No meta/BingSiteAuth.xml — import the site from Search Console in Bing Webmaster Tools (DNS verification also works) |
 | ✅ | robots.txt present | 10 lines |
@@ -6526,7 +5385,7 @@ Generated 2026-11-30T13:20:39.691Z by `scripts/seo-audit.mjs` (weekly, GitHub Ac
 | ✅ | Mobile-friendly viewport | width=device-width, initial-scale=1, viewport-fit=cover |
 | ✅ | GZIP / Brotli compression | br |
 | ✅ | Served through a CDN | Cloudflare |
-| ✅ | Server response time | 390 ms (from a GitHub runner) |
+| ✅ | Server response time | 186 ms (from a GitHub runner) |
 | ✅ | Browser/edge caching headers | public, max-age=0, must-revalidate |
 | ✅ | No render-blocking scripts in <head> | 0 blocking script(s) |
 | ✅ | Fonts optimised (preload / font-display: swap) |  |
