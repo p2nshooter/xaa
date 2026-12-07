@@ -3,14 +3,19 @@ on:
   push:
     branches: [main]
   workflow_dispatch: {}
+  # Pemilik, 7 Des 2026: „CF mandiri hanya 3 … sisanya gabung dengan CF di repo ulyah.con“. Repo ini tidak lagi punya
+  # secret Cloudflare; ulyah.com memanggil workflow ini (deploy-xaa.yml, `secrets: inherit`) dengan akun CF barunya.
+  workflow_call: {}
 concurrency:
-  group: deploy-production
+  group: deploy-xaa-es
   cancel-in-progress: false
 jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          repository: p2nshooter/xaa # juga saat dipanggil dari ulyah.com
       - uses: actions/setup-node@v4
         with:
           node-version: 22
