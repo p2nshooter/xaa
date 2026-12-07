@@ -14,12 +14,7 @@
 // lima akun: 6560360898389273, 4906992051458194, 5928074389292014, 6701063918838796, 5092800160376210 (baru).
 import { SITE } from './site';
 
-export const ADSENSE_STACK = [
-  'ca-pub-6560360898389273',
-  'ca-pub-4906992051458194',
-  'ca-pub-5928074389292014',
-  'ca-pub-6701063918838796',
-  'ca-pub-5092800160376210',
-] as const;
+// 7 Des 2026 (pemilik): „cukup 1 kode adsense aja di setiap domain yg tercantum“ — xaa.es = ca-pub-5928074389292014 saja.
+export const ADSENSE_STACK: readonly string[] = [];
 
 export const AD_ACCOUNTS: readonly string[] = [...new Set<string>([SITE.adClient, ...ADSENSE_STACK])];
